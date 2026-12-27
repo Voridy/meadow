@@ -110,7 +110,14 @@ def verify_reports():
     checks.append('Independent rank checks passed    360 combat groups, 763 worker rows, 72 partner scenarios')
 
 def smoke(directory):
-    run(str(directory/'Meadow.exe'),'--smoke',cwd=directory,timeout=145)
+    try:
+        run(str(directory/'Meadow.exe'),'--smoke',cwd=directory,timeout=145)
+    except (RuntimeError, subprocess.TimeoutExpired):
+        # Only read the isolated test build's diagnostic log before cleanup.
+        diagnostic=directory/'App'/'meadow.log'
+        if diagnostic.is_file():
+            print(diagnostic.read_text(encoding='utf-8-sig',errors='replace')[-4000:],flush=True)
+        raise
 
 def stage_app(location,qa=False):
     flags=['-r','win-x64','--self-contained','true','-p:Platform=x64','-o',str(location)]

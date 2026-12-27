@@ -20,9 +20,8 @@ internal partial class Planner {
             Directory.SetCurrentDirectory(temp.FullName);
             File.Copy(Path.Combine(app,"Fieldbook.meadow"),"Fieldbook.meadow");
             foreach(var n in new[]{"sp","items","rec"})File.Copy(Path.Combine(data,n+".json"),n+".json");
-            foreach(var dll in new[]{"ICSharpCode.SharpZipLib","PalCalc.SaveReader","PalCalc.UI"})File.Copy(Path.Combine(app,dll+".dll"),dll+".dll");
             Souls();Ranks();Import().GetAwaiter().GetResult();
-            Profile();Work();RosterAndProfiles();CombatChecksExtra();Supply();PlayerDiscovery();CatalogAudit();Routes();Sweep();Shipped(app);
+            Profile();Work();RosterAndProfiles();CombatChecksExtra();Supply();PlayerDiscovery(app);CatalogAudit();Routes();Sweep();Shipped(app);
             Say("PASS | Meadow 9.6 stability and accuracy regression run complete.");
         }finally{
             Directory.SetCurrentDirectory(original);
@@ -279,10 +278,12 @@ internal partial class Planner {
         Expect((double)qty.GetValue(row)==10,"binary supply redistribution");
         Say($"PASS | Published 9.6 UI DLL. Profile recovery, supply redistribution, {checks} power and station comparisons.");
     }
-    void PlayerDiscovery(){
+    void PlayerDiscovery(string app){
         try{
-            Assembly.LoadFrom(Path.GetFullPath("ICSharpCode.SharpZipLib.dll"));
-            var lib=Assembly.LoadFrom(Path.GetFullPath("PalCalc.SaveReader.dll"));var ty=lib.GetType("PalCalc.SaveReader.StandardSaveGame",true);
+            // Windows keeps loaded DLLs locked until exit. Only the synthetic world
+            // should live in the scratch folder that we delete before returning.
+            Assembly.LoadFrom(Path.Combine(app,"ICSharpCode.SharpZipLib.dll"));
+            var lib=Assembly.LoadFrom(Path.Combine(app,"PalCalc.SaveReader.dll"));var ty=lib.GetType("PalCalc.SaveReader.StandardSaveGame",true);
             var folder=Path.GetFullPath("synthetic-world");string people=Path.Combine(folder,"Players");
             Directory.CreateDirectory(people);
             string file=Path.Combine(people,"00000000000000000000000000000001.sav");
