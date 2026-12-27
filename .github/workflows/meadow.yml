@@ -1,0 +1,61 @@
+name: Meadow Windows verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['meadow-v*']
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: meadow-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  portable:
+    name: Build and test Meadow 9.6
+    runs-on: windows-2025
+    timeout-minutes: 45
+    env:
+      PYTHONUTF8: '1'
+      DOTNET_CLI_UI_LANGUAGE: en-US
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6
+        with:
+          dotnet-version: '10.0.405'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Build, test and launch the extracted Windows package
+        run: python Meadow.Portable/package.py --windows-checks
+      - name: Check the release checksum and report the source commit
+        shell: python
+        run: |
+          import hashlib, os, pathlib, zipfile
+          path = pathlib.Path('output/PalCalc-Meadow-9.6.zip')
+          with path.open('rb') as f:
+              digest = hashlib.file_digest(f, 'sha256').hexdigest()
+          expected = path.with_suffix('.zip.sha256').read_text().split()[0]
+          sha = os.environ['GITHUB_SHA']
+          repo = os.environ['GITHUB_REPOSITORY']
+          with zipfile.ZipFile(path) as z:
+              details = z.read(path.stem + '/Test-results.txt').decode()
+          if digest != expected or 'GitHub commit    ' + sha not in details:
+              raise SystemExit('Archive or source revision mismatch')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              print('## Meadow 9.6 for Windows x64', file=f)
+              print('Based on [PalCalc by Tyler Camp and contributors](https://github.com/tylercamp/palcalc).', file=f)
+              print('AI wrote every Meadow-specific code change. Voridy directed the work through prompts.\n', file=f)
+              print(f'[Browse the source at {sha}](https://github.com/{repo}/tree/{sha})\n', file=f)
+              print(f'**SHA-256 of `{path.name}`**\n\n`{digest}`\n', file=f)
+              print('~~~text\n' + details + '\n~~~', file=f)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: Meadow-9.6-${{ github.sha }}
+          path: output/*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14

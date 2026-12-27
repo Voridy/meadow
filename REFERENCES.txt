@@ -1,4 +1,4 @@
-MEADOW 9.5    /    Sources and adaptations
+MEADOW 9.6    /    Sources and adaptations
 
 CREDITS.txt lists the people and projects behind this build. LICENSE.txt
 and Notices/Libraries/INDEX.txt identify the original terms. This file
@@ -50,7 +50,7 @@ the older planning assumptions and job-by-job sources. Notices/Strategy.txt
 and Notices/Changes-9.0.txt cover combat, encounters, expeditions, chest
 pools and related references. Notices/Changes-9.4.txt covers compatibility,
 passive skills and Trust. For current worker behavior, use
-Notices/Changes-9.5.txt. Earlier worker defaults are historical.
+Notices/Changes-9.6.txt with the base formulas in Notices/Changes-9.5.txt.
 
 Attribution of icon files
 
@@ -70,6 +70,33 @@ https://github.com/tylercamp/palcalc/tree/v1.23.2
 Direct runtime references and component versions come from
 App/PalCalc.UI.deps.json, the distributed binaries and the original
 packages. Reports/Component-inventory.csv distinguishes matched packages,
-retained binaries and the newly compiled desktop. Dependency sources and
+the native library and the projects compiled for this build. Dependency sources and
 licenses are indexed in Notices/Libraries/INDEX.txt. Native source versions
 and hashes appear in Notices/Native/README.txt.
+
+
+9.6 audit comparisons    /    Palworld 1.1    /    27 December 2026
+
+https://paldb.cc/en/Kindling
+https://paldb.cc/en/Watering
+https://paldb.cc/en/Planting
+https://paldb.cc/en/Generating_Electricity
+https://paldb.cc/en/Handiwork
+https://paldb.cc/en/Gathering
+https://paldb.cc/en/Lumbering
+https://paldb.cc/en/Mining
+https://paldb.cc/en/Medicine_Production
+https://paldb.cc/en/Cooling
+https://paldb.cc/en/Transporting
+https://paldb.cc/en/Farming
+https://paldb.cc/en/Prunelia
+https://paldb.cc/en/Lullu
+https://paldb.cc/en/Shroomer_Noct
+https://paldb.cc/en/Woolipop
+https://paldb.cc/en/Woolipop_Terra
+https://paldb.cc/en/Jellroy
+https://paldb.cc/en/Sekhmet
+https://palworld.wiki.gg/wiki/Alpha_Pal
+https://palworld.wiki.gg/wiki/Pal_Stats
+
+Table comparisons are independent of observed in-game results. Alpha health and extended station behavior remain estimates.

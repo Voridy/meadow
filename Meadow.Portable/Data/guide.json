@@ -1,0 +1,238 @@
+[
+  {
+    "Id": "guide-15",
+    "Name": "Golden Eggs and storage",
+    "Group": "Ranching",
+    "Note": "Golden Chikipi is a distinct Ranch producer. Its shiny eggs have a separate item ID from the ordinary Eggs used for Cake. If you have a Chikipi with a gold model, open the finder for that form and compare the result to the ordinary entry. A gold egg icon in the hatchery is a separate breeding item.\n\nIn Items, search for Golden Egg to see stacks in physical storage and the shared Guild Chest. Record the quantity, allow the Ranch to run for a time you measure, then refresh the same save. Subtract the first count from the second and account for any sales. This gives your actual output across food breaks and transport delays.",
+    "Links": [
+      "Golden Egg",
+      "Golden Chikipi",
+      "Egg",
+      "Cake",
+      "Storage and transport"
+    ]
+  },
+  {
+    "Id": "guide-16",
+    "Name": "Base maps and floors",
+    "Group": "Reference",
+    "Note": "Choose Bases in Map to find the centers for the selected players’ guilds. Pick one and choose Inspect storage. The gold point is the origin of a five-meter grid. North is up. Select an individual container to inspect its contents. The location line also gives east or west, north or south and height relative to the center.\n\nTwo chests can share the same rounded coordinates. Compare the vertical offset and slots in Items to separate floors. Move the pointer to a pin to identify it. A Guild Chest uses one shared inventory and has no unique physical position.",
+    "Links": [
+      "Storage and transport",
+      "Fast travel and coordinates",
+      "Crafting a large order"
+    ]
+  },
+  {
+    "Id": "guide-17",
+    "Name": "Crafting a large order",
+    "Group": "Production",
+    "Note": "Set the result amount before choosing how to make each material. For a new order, leave Subtract finished items too off. Enable it when the amount is a target balance. The ingredient dropdown lets you stop at a purchase or substitute an alternate recipe. Cycle warnings identify recipes that would require their own output.\n\nStock belongs to the whole order. If an ingredient is needed twice, the second branch receives only what is left. Extra units from a completed batch can be used later in the same tree. The shopping list shows the remainder to bring in. If storage contains finished output that you want to keep, override its available quantity.",
+    "Links": [
+      "Cake",
+      "Flour",
+      "Calibrating a production line",
+      "Base maps and floors"
+    ]
+  },
+  {
+    "Id": "guide-18",
+    "Name": "Calibrating a production line",
+    "Group": "Production",
+    "Note": "Use a short batch of a single recipe and begin with all its inputs in stock. Note the batch count and work cost from the item card. Divide total work by elapsed seconds to get the effective rate, then enter that in Craft. A sample taken over several minutes can include actual breaks, trips and job changes.\n\nThe displayed time combines the work of the whole order at one rate. For a line with separate stations, plan the upstream products separately and enter their measured stock before timing the final product. Two independent queues can work in parallel. Reserve extra time for any stage that must wait for another.",
+    "Links": [
+      "Crafting a large order",
+      "Flour and the mill",
+      "Night shift and SAN"
+    ]
+  },
+  {
+    "Id": "guide-19",
+    "Name": "Picking a route objective",
+    "Group": "Exploration",
+    "Note": "Yield per second considers both travel and the time spent at each stop. For tokens it discounts a reward larger than the amount still needed. Quickest next stop minimizes time for the next leg. Shortest flight ignores warps and compares straight-line distances. Nearby stops can change order during the final pass to shorten the trip.\n\nFor mixed resources, the target is a combined total. If you need a specific amount of each ore, compute one route per ore and start the next run where you finished. Set your expected collection per stop from an observed sample. A saved route is a snapshot of the directions at calculation time.",
+    "Links": [
+      "Bounty circuits",
+      "Mimog and Dog Coins",
+      "World Tree relics",
+      "Fast travel and coordinates"
+    ]
+  },
+  {
+    "Id": "guide-20",
+    "Name": "Managing the offline library",
+    "Group": "Reference",
+    "Note": "The included tables run locally. The Data Center can check the current pack, install a complete pack or apply a patch for its exact revision. Restart to use a new edition in every open workspace. Roll back reopens the copy made just before installation. Restore bundled returns to the initial edition.\n\nThe Wiki can also index an English MediaWiki XML export. Article text is simplified for offline reading. Pages retain a source link. Online synchronization is optional. If the API is unavailable, the existing pages and the included guides stay searchable.",
+    "Links": [
+      "How to read the field guide"
+    ]
+  },
+  {
+    "Id": "guide-0",
+    "Name": "Bounty circuits",
+    "Group": "Hunting",
+    "Note": "Use Routes → Bounties. Enter the total price of the reward and tokens already in hand. An efficient circuit can skip a nearby low-yield fight if another group pays better per minute. Set the time per fight to include recovery and looting. Mark each defeat to remove that target from your next circuit until your chosen cooldown expires.\n\nThe route counts Successful Bounty Tokens from named human enemies. Alpha Pal tokens, hard bounty currency and Dog Coins have separate uses. Look for the PIDF officer near Small Settlement to exchange normal tokens. The return leg ends at the travel point, so allow for the last walk.",
+    "Links": [
+      "Successful Bounty Token",
+      "Small Settlement",
+      "Pal Reverser"
+    ]
+  },
+  {
+    "Id": "guide-1",
+    "Name": "Mimog and Dog Coins",
+    "Group": "Hunting",
+    "Note": "Search for Mimog on the map and select Habitats. The circles are possible spawn areas. They can overlap, and visiting a center does not guarantee a Mimog. Sweep several distinct areas on a fast mount, check chest spawns and log the areas that actually pay out.\n\nA shorter loop can be worse if the same area is still loaded. Multiplayer activity, travel speed and world settings all matter. Avoid assuming a fixed respawn timer or counting a coin drop for every encounter.",
+    "Links": [
+      "Mimog",
+      "Dog Coin",
+      "Treasure chests"
+    ]
+  },
+  {
+    "Id": "guide-2",
+    "Name": "Treasure chests",
+    "Group": "Exploration",
+    "Note": "The Chest layer shows candidate locations. Pins do not reveal a rolled item, lock state or whether another player already opened the chest. Check both the terrain above you and nearby entrances when a pin seems unreachable.\n\nKeep copper, silver and gold keys for locked chests. Treasure grade and region affect the reward pool. In snowy areas, high-grade locked chests can include refined metal gear or weapon schematics. Dungeon ends and faction bases have their own reward pools. A chest-shaped object can also turn out to be a Mimog.",
+    "Links": [
+      "Mimog",
+      "Glistening Ancient Relic",
+      "Small Settlement"
+    ]
+  },
+  {
+    "Id": "guide-3",
+    "Name": "World Tree relics",
+    "Group": "Exploration",
+    "Note": "Switch the map to World Tree before planning a circuit. Try the chest layer for potential relic sites or use a species page to locate its habitats. Spawn records marked WorldTreeAura are useful leads for an aura hunt. They describe encounter zones, without a guarantee of finding a particular rarity.\n\nTreat a chest run and a combat run as separate experiments. Record actual relics collected and include travel, fights and return time before comparing the two. Expedition rewards can supplement the run while you are away.",
+    "Links": [
+      "Glistening Ancient Relic",
+      "Aegidron",
+      "Treasure chests"
+    ]
+  },
+  {
+    "Id": "guide-4",
+    "Name": "Flour and the mill",
+    "Group": "Production",
+    "Note": "The mill uses Watering to turn three Wheat into one Flour. Work backward from a cake order before assigning extra farmers. For 100 ordinary Cakes starting from nothing you need 500 Flour, which costs 1,500 Wheat. Existing Flour reduces the mill order before Wheat is deducted.\n\nIf Wheat accumulates, check the mill queue, assigned watering Pal, access to food and transport of finished goods. If the mill sits empty, check the planting, watering and harvest stages instead. A short burst of flour production measures the mill, not your sustained farming rate.",
+    "Links": [
+      "Wheat",
+      "Flour",
+      "Cake",
+      "Jellroy",
+      "Jelliette"
+    ]
+  },
+  {
+    "Id": "guide-5",
+    "Name": "Breeding supplies",
+    "Group": "Production",
+    "Note": "Start with the exact cake type. Search Cake to compare ingredients, then choose Craft to expand the quantities for the entire order. Regular Cake uses flour, berries, milk, eggs and honey. An alternate cake can have a different facility and a different bottleneck.\n\nKeep a reserve for the breeding farms that are already running. In the calculator, enter only the stock you are willing to spend. If a resource is farmed directly, mark it as a raw purchase in the production tree instead of following a recycling recipe.",
+    "Links": [
+      "Cake",
+      "Special Cake",
+      "Honey",
+      "Flour",
+      "Beegarde"
+    ]
+  },
+  {
+    "Id": "guide-6",
+    "Name": "Medicine and sanitation",
+    "Group": "Base work",
+    "Note": "Separate medicine production from clinic coverage. A batch of medicine has a work requirement. A staffed clinic supplies sanitation while the worker stays on duty. Check the building tier before spending extra handbooks. Medicine Production 10 satisfies the maximum sanitation requirement at an Ancient Clinic.\n\nWistella works through the night naturally. If a helper like Mycora would only raise a worker who is already capped, review the other workers before using another base slot. Keep the medicine rack stocked for treatments and check that workers can reach food and recovery areas.",
+    "Links": [
+      "Wistella",
+      "Mycora",
+      "Insomnia"
+    ]
+  },
+  {
+    "Id": "guide-7",
+    "Name": "Night shift and SAN",
+    "Group": "Base work",
+    "Note": "Open a Pal profile and check Nocturnal first. For a natural night worker, another stay-awake effect is redundant. Remaining slots can address work speed, appetite or SAN. Food rating and food capacity are different measurements. Neither alone tells you how many minutes the Pal spends away from a station.\n\nCompare two workers on the same assignment, with identical food, work mode and base layout. Track output across a complete day and night. Frequent trips to food can be a pathing problem, while a drop in SAN can indicate excessive work intensity or insufficient recovery.",
+    "Links": [
+      "Insomnia",
+      "Wistella",
+      "Mastery of Fasting",
+      "Workaholic"
+    ]
+  },
+  {
+    "Id": "guide-8",
+    "Name": "Storage and transport",
+    "Group": "Base work",
+    "Note": "Scan a world in Items. The selection follows the players chosen in Meadow. Base containers can be shared by an entire guild. A guild inventory contributes once even if multiple players belong to it. Look for the slot number and the map pin, then compare height if two floors overlap.\n\nFor a busy base, test short delivery paths first. Compare carried quantity per trip and time spent walking back empty. Restrictive item filters near production can route output to the right container. Item Finder reflects the last successful scan, so refresh after moving stacks.",
+    "Links": [
+      "Mimog",
+      "Flour",
+      "Fast travel and coordinates"
+    ]
+  },
+  {
+    "Id": "guide-9",
+    "Name": "Fast travel and coordinates",
+    "Group": "Exploration",
+    "Note": "Map labels use the in-game order X, Y. The pointer readout follows the cursor as you pan. Elevation, when available, is relative to the game's world origin. A marker can sit above a cave, beneath a cliff or at a different level of a base.\n\nRight-click the map to save a pin. Use a base, travel point or custom pin as a route start. Flight estimates use straight segments in meters. Terrain, mount stamina and doors can increase the actual time. Only allow fast travel if you can use the relevant travel points.",
+    "Links": [
+      "Small Settlement",
+      "Treasure chests"
+    ]
+  },
+  {
+    "Id": "guide-10",
+    "Name": "Reading a breeding path",
+    "Group": "Breeding",
+    "Note": "Choose the player first. An owned parent can be in the Palbox, party, a base or another storage type available to the selected save. Right-click the parent in a breeding result and choose Find Pal to locate that individual.\n\nSpecify only passives that must appear on the final Pal as required. If no path appears, check sex restrictions, allowed species, wild catches, surgery and step limits. A shorter chain can still take longer if it needs more eggs to inherit the desired traits.",
+    "Links": [
+      "Cake",
+      "Special Cake",
+      "Passive skills and implants"
+    ]
+  },
+  {
+    "Id": "guide-11",
+    "Name": "Passive skills and implants",
+    "Group": "Breeding",
+    "Note": "Check whether a passive is already present in your player’s roster before lengthening a breeding path. A reusable surgery implant can remove the need for an additional donor. A Pal that merely carries the trait does not establish implant ownership.\n\nReview both the positives and penalties of a combination. An increase to crafting speed does not guarantee shorter trips to the food box. Party-only effects need the stated party conditions and do not automatically apply to base workers.",
+    "Links": [
+      "Artisan",
+      "Insomnia",
+      "Wistella"
+    ]
+  },
+  {
+    "Id": "guide-12",
+    "Name": "Eggs and unusual variants",
+    "Group": "Breeding",
+    "Note": "An egg’s name, size, color and rarity label are distinct observations. Log those alongside the parents, facility and hatch result. A single rare hatch establishes a possible outcome, but it cannot establish an exact probability.\n\nGolden Chikipi and Flower Gumoss have separate entries here. Search by the variant’s display name or its internal identifier. A habitat for the ordinary species alone does not establish a wild source for its variant.",
+    "Links": [
+      "Golden Chikipi",
+      "Flower Gumoss",
+      "Chikipi"
+    ]
+  },
+  {
+    "Id": "guide-13",
+    "Name": "Souls and condensation",
+    "Group": "Upgrades",
+    "Note": "Check the individual’s current enhancement ranks in Pal Finder. Send selected Pals to the Soul Calculator so already-applied ranks are excluded from the quote. Enter stock at all tiers before converting anything. A shared stockpile should be entered once.\n\nCondensation, work handbooks and soul enhancements are different investments. A suitability level changes the jobs a Pal qualifies for. Work speed influences production at applicable stations. Compare your actual saved individual with the species baseline before spending a handbook.",
+    "Links": [
+      "Giant Pal Soul",
+      "Large Pal Soul",
+      "Small Pal Soul"
+    ]
+  },
+  {
+    "Id": "guide-14",
+    "Name": "How to read the field guide",
+    "Group": "Reference",
+    "Note": "Profiles combine the shipped PalCalc v29 database with the PalSphere 1.1 export. Base work levels come from PalCalc when available. Ability text and ingredients are reference data, and some station lists are generic. Confirm multi-worker requirements on the building in your game. Drop lists are reported possibilities, not proof that every variant drops an item.\n\nThe field notes are original Meadow explanations. The wiki reader also accepts exported English MediaWiki pages for offline reading. Source coverage varies with the patch. Open Data Center to inspect the installed counts and sources.",
+    "Links": [
+      "Fast travel and coordinates",
+      "Reading a breeding path"
+    ]
+  }
+]

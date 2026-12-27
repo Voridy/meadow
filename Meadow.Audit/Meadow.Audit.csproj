@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AppDir Condition="'$(AppDir)'==''">$(MSBuildThisFileDirectory)../../App</AppDir>
+    <Shell>../PalCalc.UI/Meadow</Shell>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="WorkerReference.json" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="../PalCalc.Model/PalCalc.Model.csproj" />
+    <Compile Include="../PalCalc.SaveReader/FArchive/**/*.cs" />
+    <PackageReference Include="Serilog" Version="3.1.1" />
+    <Compile Include="$(Shell)/StockReader.cs" />
+    <None Include="$(AppDir)/Fieldbook.meadow" Link="Fieldbook.meadow" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="$(Shell)/BattleModel.cs;$(Shell)/BattleEffects.cs;$(Shell)/BattleTiming.cs;$(Shell)/BattleStats.cs;$(Shell)/BattleSearch.cs;$(Shell)/TrustGrowth.cs;$(Shell)/PassiveAccess.cs;$(Shell)/WorkEngine.cs;$(Shell)/Workforce.cs;$(Shell)/WorkLevels.cs;$(Shell)/FieldData.cs" />
+    <Compile Include="$(Shell)/CoreModels.cs;$(Shell)/ProfileGuard.cs;$(Shell)/Workspace.cs;$(Shell)/FieldPlans.cs;$(Shell)/SupplyNetwork.cs;$(Shell)/DiskBudget.cs;$(Shell)/RefreshCore.cs;$(Shell)/RosterDelta.cs;$(Shell)/SoulMath.cs;$(Shell)/CatalogInstall.cs;../PalCalc.SaveReader/SaveFile/IncrementalSaveParts.cs" />
+  </ItemGroup>
+</Project>

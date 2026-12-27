@@ -1,0 +1,38 @@
+﻿PalCalc Meadow 9.4    /    Windows x64    /    December 23, 2026
+=================================================================
+
+Both desktop configurations compiled with the .NET 10 compiler against
+the 9.3 Windows runtime and assemblies. Only the release DLL ships.
+
+PASS   Model tests         30 passed, 0 failed, 0 skipped
+PASS   Solver tests       455 passed, 0 failed, 0 skipped
+
+Meadow.Audit    /    Production calculation code with fixture inputs
+-------------------------------------------------------------------
+
+PASS   37,625 species/passive checks, 33,966 supported and 3,659 unavailable in the reference view.
+PASS   54 surgeries. Checked all 14 merchant prices and currencies, 21 disposable sources, 19 gold-only traits and 33 excluded item rows. 66 combat effect records.
+PASS   Learned, donor-first, incompatible, absent, reversed, solo, expedition, limited, excluded and multi-step cases. Invader can reach 272 species with the complete parent pool.
+PASS   3,612 worker and transport cases, including slot alternatives.
+PASS   Synthetic bag links, player isolation, missing files, 35 implant IDs in UTF-8 and UTF-16, truncated stack rejection, quantities and source hints.
+PASS   800 randomized move pools match independent enumeration of every triple.
+PASS   64 × 495 four-passive sets verified against an unpruned search across the four scoring modes.
+PASS   Synthetic current/projected roster, expeditions, same-species individuals, HP penalty, negative cooldown, empty and stocked direct upgrades.
+PASS   365 full-roster runs, 109,865 builds, 12,846,089,926 sets considered. 108,360 rows exported in 131.6 s.
+PASS   All 39 encounter profiles and all shifts. Four ranking modes with and without fruit in every phase. Five additional preset runs.
+
+The set counter includes candidates eliminated by the scoring upper
+bound. Reports contain the 360 unrestricted projections. Five extra
+runs exercise the constrained presets. The CSV check requires 301 unique
+IDs for each projection and consecutive ranks among deployable Pals.
+
+The checks ran on Linux. Inventory cases use simulated archive events and
+synthetic item stacks. The graphical Windows interface, a live game save
+and measured game-engine damage were not tested here. The MEADOW_QA build
+was compiled only. The 9.3 Windows results are historical.
+
+See Notices\Changes-9.4.txt for model assumptions. The reproduction command
+is in Meadow-src\Meadow.Portable\README.md inside Source.zip.
+
+Release Meadow.Desktop.dll SHA-256
+f0ac9b922a472a76d5782cf66a07cf929d3521c3deec116ddbefe5b8a2d48024

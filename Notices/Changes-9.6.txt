@@ -1,0 +1,71 @@
+MEADOW 9.6    /    Stability and accuracy
+27 December 2026    /    Windows x64    /    Palworld 1.1 snapshot
+
+Before upgrading
+
+Close both versions. Extract to a new writable directory. Keep the old
+copy. Copy App\data, App\meadow.defaults and App\meadow.order when present
+from 9.5 to the new App directory. Leave the old executables and DLLs in
+place. Do not extract on top of an existing installation.
+
+Profile protection
+
+A settings error no longer clears unrelated goals. Invalid individual
+worker settings are repaired or bounded separately. The workspace and
+field notes keep the previous saved version next to each file, ending
+in .previous. Before accepting a repair Meadow preserves the original
+bytes in a dated .damaged-* file, then asks you to confirm. Choose No to
+keep the session read-only. Failed reads, including file locks, block
+automatic writes. Changes made by a different session are protected too.
+
+To restore a profile, close Meadow, keep a separate copy of App\data,
+then copy the matching good .previous file over its original JSON name.
+A .damaged-* file contains the raw damaged input for manual recovery.
+These files contain your own planning information. Keep them private.
+
+Roster and refresh
+
+Both owned worker modes exclude Pals on expeditions from seats and
+support. Finder still shows them. The standard save reader rechecks
+incomplete players and refreshes the file list on F5. Automatic and
+component-level checks now compare content as well as metadata. This
+adds sequential disk reads, particularly for large remote worlds.
+Use a longer polling interval if disk or network use becomes noticeable.
+
+Accuracy
+
+* Prunelia, Woolipop, Woolipop Terra and Shroomer Noct use all five
+  rank values. When both hunger helpers are available, forecasts score
+  both choices with your actual meal timing.
+* Four-star estimates before books use the reference values for Sootseer,
+  Surfent, Dumud, Vaelet, Caprity, Caprity Noct, Cawgnito, Dandilord
+  and Foxcicle. Stars 1 to 3 remain estimates. Keep the in-game panel
+  as the final check. Worker ranking, Finder and book planning share
+  the same calculation. The saved handbook and ranch bonuses still apply.
+* The 4-star extended Alpha Sekhmet effect at a mine remains a reported
+  behavior. Compare the conservative ranking by turning off the separate
+  Alpha setting. This is a personal skill, independent of base partners.
+* Combat comparisons can include an estimated 20% HP adjustment for
+  owned Alphas. Disable the estimate under Damage assumptions to compare.
+  Expedition estimates use the same default. These are estimates, and
+  live stat rounding and actual damage have not been calibrated here.
+* Shared recipe inputs left unused by a blocked line can feed another
+  line in the same forecast. External demand retains priority.
+* The data installer checks the roster against the embedded game database
+  before replacing the active catalog. Incompatible worker builds show
+  an explanation. Reference imports keep canonical material IDs.
+* Crew assignment and combat combination searches run in the background
+  with cancellation when a new comparison supersedes the prior one.
+
+Build and verification
+
+The Windows app now builds from source without a previous App directory.
+The desktop is integrated into PalCalc.UI.dll. App\Meadow.exe is its SDK
+host. The portable release contains the full source, tests, map inputs,
+attribution, and a packaged Windows workflow under .github/workflows.
+Release binaries are unsigned. See Test-results.txt for the checks
+actually run. Reports\Stability.txt contains the regression measurements.
+
+See Changes-9.5.txt for the base model and assumptions. REFERENCES.txt
+lists the data sources. All comparisons are relative estimates. Test
+on your own server before treating a forecast as a measured rate.

@@ -1,10 +1,10 @@
-MEADOW 9.5    /    Component credits and license index
+MEADOW 9.6    /    Component credits and license index
 =====================================================
 
 Open CREDITS.txt for contributors, art, references and data. The release
 inventory gives the package, license path, file hash and verification for
 every EXE and DLL. The names and versions below follow the runtime manifest.
-The desktop keeps assembly identity 3.0.0.0 and has file version 9.5.0.0.
+The desktop is built into PalCalc.UI.dll with file version 9.6.0.0.
 All paths in this index start in Notices/Libraries.
 
 Windows desktop and save support
@@ -65,12 +65,12 @@ SKProCH
 MIT    /    Material.Icons.txt + MaterialDesignIcons.txt + Apache-2.0.txt
 https://github.com/SKProCH/Material.Icons
 
-Meadow launcher  9.5 package
-Meadow launcher and Windows apphost from 9.4
+Meadow launcher  9.6 package
+Rebuilt launcher and .NET SDK Windows apphost
 See release scope and runtime terms    /    ../../LICENSE.txt
 See Meadow.Launcher in Source.zip
 
-Meadow.Desktop  3.0.0
+Meadow integrated desktop  9.6.0
 Meadow community revision, built with ChatGPT and Codex
 See scope in LICENSE.txt    /    ../../LICENSE.txt
 Local source in Source.zip
@@ -105,7 +105,7 @@ Tyler Camp and contributors
 MIT for PalCalc code, embedded components separately    /    PalCalc-MIT.txt
 https://github.com/tylercamp/palcalc
 
-PalCalc.UI  2.0.6
+PalCalc.UI  9.6.0
 Tyler Camp and contributors
 MIT for PalCalc code, embedded components separately    /    PalCalc-MIT.txt
 https://github.com/tylercamp/palcalc

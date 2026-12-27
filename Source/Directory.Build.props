@@ -1,9 +1,0 @@
-<Project>
- <PropertyGroup>
-    <EnableWindowsTargeting>true</EnableWindowsTargeting>
-    <DisableFody>true</DisableFody>
-    <NuGetAudit>false</NuGetAudit>
-    <Deterministic>true</Deterministic>
-    <Optimize Condition="'$(Configuration)'=='Release_NoBundle'">true</Optimize>
- </PropertyGroup>
-</Project>

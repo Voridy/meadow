@@ -1,0 +1,1076 @@
+﻿PalCalc Meadow 9.3     /     December 23, 2026     /     Windows x64
+=====================================================================
+
+The clean release opened the world picker through the outer launcher.
+The included source archive was extracted into a fresh copy. The bundled
+runtime served as input to the offline test rebuild. The standalone
+tests opened all 18 offline tabs without a world. The desktop run below
+also covers reopening the selected player. The tests used a private
+local working copy. No game fixture or personal settings are distributed.
+
+The catalog patch test used the supplied PalSphere snapshots.
+Some player progress properties and partial star credits were checked
+with synthetic records. Browser actions were intercepted before launch.
+The imported XML and gzip fixtures contain example articles only.
+
+A copy of Level.sav was available for the storage test. Separate player bags
+were unavailable. Timing, end-to-end hatch odds, support stacking, server
+configuration, chest loot, Xbox storage and physical GPU behavior were
+not tested inside the game. The app checks its own model and UI. It
+cannot certify the game's undisclosed internals. Model, solver and UI library tests ran under
+the included offline harness with the existing .NET assemblies. Benchmarks.txt refers to the earlier 3.0 release.
+The measurements below are single-run samples of the ranking functions.
+They exclude save loading, display rendering and the breeding solver.
+Working set is one process sample after opening the tools. It is not a
+peak. Durations vary by machine, roster and active settings.
+
+Combat rankings, one warm run in ms
+Natural  6
+With fruit  39
+Imported  8  (454 eligible)
+Tracker entries  2697
+Working set at sample  1342 MiB
+
+The 9.3 checks use real WPF controls for worker, crew and combat targets,
+controlled donor and inventory examples and the local solver for queued
+searches. They verify inventory accounting and route storage. They do
+not establish global optimality across all possible breeding routes.
+
+Worker ranking sample   /   9.3
+All species, Min/Max, default meal and timing, Base Pal Bonuses enabled.
+Automatic facility, 4-star extensions enabled, multiplicative skills.
+Indexes are modeled within each role. Ties use movement then natural tier.
+Extended Mining is a reported interaction. Disable the extension to compare.
+
+Kindling  /  44 entries
+  1. Sootseer                  100.00   Lv 3 -> 10   3.20 meals/h   98.82% active   800 movement
+  2. Loomen                    100.00   Lv 4 -> 10   3.20 meals/h   98.82% active   300 movement
+  3. Majex                      99.96   Lv 4 -> 10   3.66 meals/h   98.78% active   500 movement
+  4. Blazehowl Noct             99.90   Lv 5 -> 10   2.74 meals/h   98.72% active   800 movement
+  5. Kitsun Noct                99.80   Lv 4 -> 10   2.28 meals/h   98.62% active   700 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+
+Watering  /  46 entries
+  1. Jellroy                   100.00   Lv 2 -> 10   2.02 meals/h   98.56% active   400 movement
+  2. Jelliette                  91.30   Lv 2 -> 10   2.02 meals/h   98.56% active   240 movement
+  3. Ghangler                   45.57   Lv 5 -> 10   3.20 meals/h   98.82% active   500 movement
+  4. Killamari                  45.45   Lv 1 -> 10   1.97 meals/h   98.55% active   400 movement
+  5. Croajiro Noct              45.45   Lv 1 -> 10   1.97 meals/h   98.55% active   300 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+  Support   Jelliette
+
+Planting  /  46 entries
+  1. Dualith Noct              100.00   Lv 3 -> 10   3.66 meals/h   98.78% active   600 movement
+  2. Dandilord                  99.85   Lv 8 -> 10   4.11 meals/h   98.63% active   1000 movement
+  3. Shroomer Noct              99.83   Lv 3 -> 10   2.28 meals/h   98.62% active   740 movement
+  4. Prunelia                   99.83   Lv 3 -> 10   2.28 meals/h   98.62% active   550 movement
+  5. Needoll Noct               99.77   Lv 3 -> 10   1.97 meals/h   98.55% active   525 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+
+Generating Electricity  /  25 entries
+  1. Helzephyr Lux             100.00   Lv 4 -> 10   3.20 meals/h   98.82% active   700 movement
+  2. Dazzi Noct                 99.73   Lv 1 -> 10   1.97 meals/h   98.55% active   400 movement
+  3. Relaxaurus Lux             91.30   Lv 4 -> 10   3.20 meals/h   98.82% active   650 movement
+  4. Azurmane                   91.27   Lv 5 -> 10   3.66 meals/h   98.78% active   900 movement
+  5. Dynamoff                   91.21   Lv 6 -> 10   2.74 meals/h   98.72% active   700 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+
+Handiwork  /  110 entries
+  1. Alpha Sekhmet             100.00   Lv 6 -> 10   3.20 meals/h   98.82% active   600 movement
+  2. Sekhmet                    32.00   Lv 6 -> 10   3.20 meals/h   98.82% active   600 movement
+  3. Anubis                     27.99   Lv 6 -> 10   3.66 meals/h   98.78% active   800 movement
+  4. Sootseer                   21.90   Lv 3 -> 10   3.20 meals/h   98.82% active   800 movement
+  5. Astegon                    21.90   Lv 3 -> 10   3.20 meals/h   98.82% active   700 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Insomnia
+
+Gathering  /  111 entries
+  1. Sootseer                  100.00   Lv 2 -> 10   3.20 meals/h   98.82% active   800 movement
+  2. Roujay                     99.96   Lv 5 -> 10   3.66 meals/h   98.78% active   950 movement
+  3. Shadowbeak                 99.96   Lv 2 -> 10   3.66 meals/h   98.78% active   850 movement
+  4. Celesdir Noct              99.96   Lv 4 -> 10   3.66 meals/h   98.78% active   800 movement
+  5. Dualith Noct               99.96   Lv 3 -> 10   3.66 meals/h   98.78% active   600 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+  Support   Prunelia
+
+Lumbering  /  64 entries
+  1. Splatterina               100.00   Lv 3 -> 10   3.20 meals/h   98.82% active   550 movement
+  2. Celesdir Noct              99.96   Lv 8 -> 10   3.66 meals/h   98.78% active   800 movement
+  3. Dualith Noct               99.96   Lv 5 -> 10   3.66 meals/h   98.78% active   600 movement
+  4. Menasting                  99.90   Lv 3 -> 10   2.74 meals/h   98.72% active   1000 movement
+  5. Blazehowl Noct             99.90   Lv 3 -> 10   2.74 meals/h   98.72% active   800 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+
+Mining  /  58 entries
+  1. Alpha Sekhmet             100.00   Lv 3 -> 10   3.20 meals/h   98.82% active   600 movement
+  2. Anubis                     27.99   Lv 6 -> 10   3.66 meals/h   98.78% active   800 movement
+  3. Sootseer                   21.90   Lv 3 -> 10   3.20 meals/h   98.82% active   800 movement
+  4. Astegon                    21.90   Lv 7 -> 10   3.20 meals/h   98.82% active   700 movement
+  5. Dualith Noct               21.90   Lv 6 -> 10   3.66 meals/h   98.78% active   600 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Insomnia
+
+Medicine Production  /  43 entries
+  1. Bellanoir Libero          100.00   Lv 7 -> 10   3.20 meals/h   98.82% active   600 movement
+  2. Bellanoir                 100.00   Lv 5 -> 10   3.20 meals/h   98.82% active   600 movement
+  3. Splatterina               100.00   Lv 5 -> 10   3.20 meals/h   98.82% active   550 movement
+  4. Felbat                    100.00   Lv 3 -> 10   3.20 meals/h   98.82% active   550 movement
+  5. Loomen                    100.00   Lv 4 -> 10   3.20 meals/h   98.82% active   300 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+
+Cooling  /  38 entries
+  1. Smokie Cryst              100.00   Lv 2 -> 10   2.61 meals/h   98.69% active   550 movement
+  2. Vanwyrm Cryst              99.93   Lv 2 -> 10   2.28 meals/h   98.62% active   700 movement
+  3. Cryolinx                   91.42   Lv 4 -> 10   3.20 meals/h   98.82% active   720 movement
+  4. Wumpo                      91.42   Lv 5 -> 10   3.20 meals/h   98.82% active   600 movement
+  5. Reptyro Cryst              91.42   Lv 5 -> 10   3.20 meals/h   98.82% active   550 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+
+Transporting  /  148 entries
+  1. Eye of Cthulhu            100.00   Lv 4 -> 10   0.62 meals/h   99.79% active   600 movement
+  2. Demon Eye                  99.98   Lv 1 -> 10   0.68 meals/h   99.77% active   275 movement
+  3. Daedream                   99.96   Lv 1 -> 10   0.75 meals/h   99.75% active   220 movement
+  4. Depresso                   99.96   Lv 1 -> 10   0.75 meals/h   99.75% active   100 movement
+  5. Gloopie                    99.94   Lv 2 -> 10   0.80 meals/h   99.73% active   210 movement
+  Leader traits   World Tree's Bounty, Hermit Sage, Heart of the Immovable King, Workaholic
+
+Ranching  /  30 entries
+  1. Sootseer                  100.00   Lv 2 -> 10   3.20 meals/h   98.82% active   800 movement
+  2. Cawgnito                   99.76   Lv 1 -> 10   2.11 meals/h   98.58% active   920 movement
+  3. Caprity Noct               99.73   Lv 1 -> 10   1.97 meals/h   98.55% active   400 movement
+  4. Mau                        99.62   Lv 1 -> 10   1.48 meals/h   98.44% active   475 movement
+  5. Depresso                   99.62   Lv 1 -> 10   1.48 meals/h   98.44% active   300 movement
+  Leader traits   Demon’s Hand, Remarkable Craftsmanship, Artisan, Work Slave
+
+
+For the 9.3 wiki tests the desktop harness captured the exact Windows
+shell requests at the point where the release would open the default
+browser. The tests verify the HTTPS destination, target, verb, arguments
+and UI state without opening a browser. They do not check the user's
+browser associations, live website responses or every article's existence.
+
+The clean rebuild passed 272 desktop, 490 core and 145 UI library checks. The additional
+resume check uses an existing player selection in the original test run.
+
+273 desktop checks
+---------------------
+PASS Current-version save loaded and all records have four enhancement ranks
+PASS All enhancement ranks within range
+PASS Player, Alpha, work and enhancement records enumerated
+PASS Reopened selected player without prompting
+PASS Only player and visible roster match
+PASS Unresolved and empty selections stay empty
+PASS Fieldbook loaded
+PASS Catalog depth and locations
+PASS Wistella base fields
+PASS Mill corrected
+PASS 100 cakes from scratch
+PASS Nested inventory before expansion
+PASS Stop at bought intermediates
+PASS Shared stock and surplus batches
+PASS Circular recipe guard
+PASS Expanded every craftable product
+PASS 32 normal bounties with reward data
+PASS Token goal and return
+PASS No duplicate targets
+PASS Shortfall
+PASS Mimog habitats
+PASS Wiki gzip imports match plain XML
+PASS Offline XML and link label
+PASS Every catalog and handbook target uses the HTTPS wiki origin
+PASS Unsafe titles stay inside wiki searches
+PASS Wiki search escapes punctuation as one query
+PASS Only matching wiki revisions with positive numeric IDs are offered
+PASS Private map labels and coordinates have no external action
+PASS Habitat uses species name
+PASS Special variants open parent species
+PASS Wiki remains usable with zero local matches
+PASS Card offers a full-text fallback
+PASS Palpedia browser action preserves selection
+PASS Item lookup uses MediaWiki article matching
+PASS Skill and guide buttons resolve to game topics
+PASS Imported article opens latest or exact revision and retains text
+PASS Corrupt pack rejected
+PASS Rebuilt and validated the catalog patch from a recorded PalSphere response
+PASS Reject patches built against a different release
+PASS One-table update preserves other tables
+PASS Rollback matches original bytes
+PASS Bundled copy preserved
+PASS Species link shows only selected habitats
+PASS Night availability refines the selected species
+PASS Map text filtering preserves species
+PASS Region change preserves species
+PASS Map link clears stale filters and reveals target
+PASS Chest table index preserves the full location list in map order
+PASS Chest link opens the matching map layer and region
+PASS Route retains its chest table and region
+PASS Mimog shortcut clears the previous chest route filter
+PASS Switching presets clears the generated observation filter
+PASS World inventory scan completed
+PASS Storage returned linked containers
+PASS Base coordinates and stacks
+PASS Mapped containers within 100 m of selected bases
+PASS Base storage map selection
+PASS Dynamic spot searchable after import
+PASS Containers unique
+PASS Guild chest linked
+PASS Real items with positive stacks
+PASS All 22 pages rendered
+PASS Expedition form expands
+PASS Expedition form collapses
+PASS Returning to Palpedia preserves position and controls
+PASS Tab selection updates the correct icon in place
+PASS A different species starts at the top
+PASS Catalog refresh preserves the selected species
+PASS Coordinate search preserves the sign of 604, 261
+PASS Coordinate search preserves the sign of -604, 261
+PASS Negative Y and malformed coordinate handling
+PASS Broad search count and first page match a full reference sort
+PASS Search pagination matches reference order
+PASS Exact Pal name comes first after a filter change
+PASS Upgrade keeps prior tab names, order, visibility and resume behavior
+PASS 6.0 migration preserves all 17 prior positions and appends 5 tools
+PASS Selected roster links to training records
+PASS Trust and favorite flags parsed
+PASS Condensation review excludes favorites, active Pals and high IVs
+PASS Review pin survives recomputation
+PASS Facility and eligibility gates
+PASS Nested conditional egg rates
+PASS Zero, certain and median trial bounds
+PASS Batch subsets cannot exceed totals
+PASS Condensation totals and partial copies
+PASS Fruit rounding and no refunds
+PASS Trust thresholds
+PASS All upgrade items resolve to the offline catalog
+PASS Meal nutrition, SAN and timed bonuses decoded
+PASS Complete max ranking for Kindling
+PASS Complete max ranking for Watering
+PASS Complete max ranking for Planting
+PASS Complete max ranking for Generating Electricity
+PASS Complete max ranking for Handiwork
+PASS Complete max ranking for Gathering
+PASS Complete max ranking for Lumbering
+PASS Complete max ranking for Mining
+PASS Complete max ranking for Medicine Production
+PASS Complete max ranking for Cooling
+PASS Complete max ranking for Transporting
+PASS Complete max ranking for Ranching
+PASS All four slots offer three replacements, excluding selected traits and reusable implants
+PASS Watering pair, exact four-star skill and bonus switch
+PASS Alpha and normal Sekhmet have distinct IDs, ranks and efficiency curves
+PASS Workshop rates at every rank for Alpha Sekhmet
+PASS Workshop rates at every rank for regular Sekhmet
+PASS Solo retains personal efficiency and drops the separate Anubis buff
+PASS No crafting bonus on transport
+PASS Optional mining estimate changes only when enabled
+PASS Workshop remains eligible with extended effects disabled and mining requires four stars
+PASS Optional crafting comparison for Weapon line
+PASS Optional crafting comparison for Ancient Kitchen
+PASS Optional crafting comparison for Material Synthesizer
+PASS Weapon line applies Ribbuny Botan's own bonus
+PASS No station specialty switch disables all personal station effects
+PASS Alpha still leads Handiwork under additive stacking
+PASS Higher output at a lower level can win only in Min/Max
+PASS Solo crew preserves variant and specialty
+PASS Ancient Kitchen gates Kindling after the helper's level
+PASS Ancient Kitchen gates Handiwork after the helper's level
+PASS No crew assignment for an ineligible worker
+PASS Mining without extended bonuses favors Anubis with a deployed Sekhmet
+PASS Owned context reads both Alpha flags and creates no synthetic workers in My Pals  ·  current
+PASS Owned context reads both Alpha flags and creates no synthetic workers in My Pals  ·  projected
+PASS Natural Kindling orders base suitability first
+PASS Movement breaks ties before native level only in Min/Max
+PASS Carrying ignores work speed
+PASS Insomnia and natural night operation
+PASS Food distance and SAN recovery change uptime
+PASS One slot has no imaginary helper
+PASS Shared support consumes a real slot
+PASS Two working jellies support each other on a full base
+PASS Ancient Kitchen facility modifier
+PASS Ancient Kitchen excludes regular Sekhmet’s workshop specialty
+PASS 50-slot assignment has no duplicated or out-of-scope workers
+PASS Every applied support is present
+PASS Current projections agree with Finder
+PASS Projected roster keeps the exact imported individuals
+PASS Average and simultaneous loads
+PASS Supply aggregation, stockout order and projected gap
+PASS World inventory scan completed
+PASS Repeat scans do not inflate history
+PASS Log batch persists to the active profile
+PASS Undo survives reopening
+PASS Watering selector renders the expected leader
+PASS Handiwork shows Alpha Sekhmet separately
+PASS Mining toggle refreshes the ranking without a stale cached leader
+PASS Mining toggle restores Alpha with extension
+PASS Crew interface applies saved target counts
+PASS Crew links to Production
+PASS 100 Cake per hour recipe feeds the forecast
+PASS Load preset is saved
+PASS Individual and build handed to upgrade planner
+PASS Palpedia opens strongest work role
+PASS Strategy tables loaded through pack validation
+PASS Reject a partial strategy replacement
+PASS Offline guides have unique searchable keys
+PASS Reported drop links resolve to items
+PASS Unique unlock and mission IDs mapped
+PASS Synthetic player properties distinguish capture, full release and legacy flags
+PASS 3D flight includes climb, stamina stop and the next day window
+PASS Missing altitude falls back to map distance
+PASS Chest observations and schedules persist
+PASS Glistening relic links to 38 regional chest pins
+PASS Jellroy night rule attached to habitat pins
+PASS Zero hits in 500 keeps a finite Wilson upper bound
+PASS Only valid partial condensation is deducted
+PASS Timed hunger, SAN and controlled Trust test
+PASS Flour and cake stop together on wheat depletion without spending spare eggs
+PASS Continuous input caps downstream output
+PASS An empty chain cannot generate a finished product
+PASS All eleven raid health values reproduced from level, scaling and multipliers
+PASS Cast lock and cooldown share a timed sequence
+PASS Full twelve-trait pool enumerates 495 sets
+PASS Combination search covers all projected species
+PASS Observed expeditions retain zero-reward runs
+PASS Achievement, research, quest and technology indexes
+PASS Available tech costs agree with 1,429 regular plus 187 ancient
+PASS Research recipes resolve to catalog goods
+PASS All expedition drops resolve and quantities are positive
+PASS Every shop offer maps to a Pal or item and valid currency
+PASS No overlapping checklist IDs across 2697 milestones
+PASS Paldeck evidence uses selected roster
+PASS Eleven raid items and eighteen tower profiles
+PASS Dual weakness, single weakness and resistance
+PASS Imported passive effects agree with modeled stats
+PASS Ranked 301 natural movesets and 301 fruit-enabled builds
+PASS Map internal move types, Astralym and both variants
+PASS Imported combat pool uses owned skills and respects dispatched Pals
+PASS Mass deployment has unique owned Pals
+PASS Projected army honors species limits
+PASS Expedition interpolation endpoints and cap
+PASS Required expedition elements reserved before unconstrained picks
+PASS Bounty bundles round up and deduct only spendable funds
+PASS Two goals share ingredients without spending them twice
+PASS Independent goals share batch surplus
+PASS Ryu phase swap changes effective counters
+PASS Towers cap a large party at five
+PASS Owned combat plans preserve exact individual IDs
+PASS Combat passes full team and slab into saved objectives
+PASS Tracker writes through to its own workspace
+PASS Unfinished laboratory research contributes materials
+PASS Reward target handoff
+PASS Merchant list opens farm comparison
+PASS Removing an objective preserves checked-state identity
+PASS Named goals and outcomes survive reopening
+PASS One Pal cannot fill two goal rows
+PASS Goal target and passives reach the breeding editor
+PASS Workers sends the highlighted species and all four recommended passives
+PASS Worker starts with any gender, zero IV limits and no stale attacks or optional traits
+PASS Crew queue includes workers and support once with no combat upgrades
+PASS Crew goal sends its complete recommended build
+PASS Individual crew member opens Breeding
+PASS Current team exports every reserved individual's real passive set
+PASS The imported combat target has a method for every move
+PASS Combat to Goals to Breeding preserves passives and desired moves
+PASS Combat candidate opens a complete draft directly
+PASS Jetragon retains its four traits and three natural moves without impossible inheritance constraints
+PASS Only inheritable natural moves offer a hatch requirement
+PASS Target editor can require Meteorain at hatch
+PASS Previously pinned hatch moves survive a goal transfer and non-inheritable pins are rejected
+PASS Non-native move goes to the actual solver and teachable attack to the fruit plan
+PASS Unsupported moves or passives cannot silently disappear from a build
+PASS Palpedia opens a clean species-only draft
+PASS Finder copies an individual with its actual passives and equipped moves
+PASS Legacy combat goals recover distinct passive sets only from the selected player's roster
+PASS A matching Pal fills one crew position and leaves a second copy in the queue
+PASS A normal worker cannot fulfill an Alpha request
+PASS One disposable cannot pay for two workers and surgery charges the correct fee
+PASS Queued paths respect reserved disposables and repeated copies
+PASS Reusable implants serve both workers without consuming extra stock
+PASS Per-worker surgery caps apply to the combined cost
+PASS Opting out leaves no inventory-specific solver override
+PASS Fresh four-stat quote, 143 Giants
+PASS Rank dropdown recomputes individual goals
+PASS Reject scientific notation and erase stale result
+PASS Comma input, shared rounding
+PASS Combine the entire lower-tier stock
+PASS Original crush-only mode
+PASS Tree Find Pal selects exact individual
+PASS Finder detail and both menus keep the individual selected and use only its species
+PASS Name filter
+PASS All location filters reset within selected player
+PASS Explicit player switch isolates results
+PASS No cross-player fallback from tree
+PASS Multi-Pal quote skips enhanced ranks
+PASS Icons, names, startup and visibility saved
+PASS Tab order persisted
+PASS Plan retained across tabs
+PASS Restoring the layout rebuilds hidden and renamed tabs
+PASS Fresh import rebinds selection and costs
+PASS Manual refresh keeps selected player
+PASS No stale instances
+PASS Roster isolated after update
+PASS Live solver accepts target
+PASS Background search leaves current tab and inputs in place
+PASS Found a real one-step breeding path
+PASS Real solver parent links to current Pal
+PASS A planned breeding result has a wiki action without a tab switch
+PASS Detailed tree opens without losing selection
+PASS Real breeding path transfers expected cakes and final target
+PASS Solver linked a path directly to the goal
+PASS Two missing targets reserve two independent paths
+PASS Re-solve replaces the previous path and persists it
+PASS Two-objective queue saves two routes and releases the solver
+PASS Solver uses an available free implant on a fresh worker
+PASS Second queued target cannot reuse the first disposable or its cached path
+PASS Temporary stock restriction never changes the global surgery preferences
+PASS The valid first crew route survives a later miss
+PASS A finished search with no route releases the previous implant estimate
+PASS Saved path retains a natural move after a real search
+PASS Reloading saved build metadata and exporting the route both retain the move
+PASS When every matching Pal is reserved, the solver supplies a genuinely new worker
+
+Model and solver regression suite
+----------------------------
+PASS MeadowChecks.RankTable 
+PASS MeadowChecks.EdgeCases 
+PASS MeadowChecks.OriginalFormulaAndConversionReplay 
+PASS MeadowChecks.WorkAndHandbooks 
+PASS MeadowChecks.OptimizedRowsMatchScalar 
+PASS MapCoordTests.UIFromWorldCoord_MatchesUnclampedMapLabels -123888 158000 0 0
+PASS MapCoordTests.UIFromWorldCoord_MatchesUnclampedMapLabels -582888 617000 1000 -1000
+PASS MapCoordTests.UIFromWorldCoord_MatchesUnclampedMapLabels 794112 -760000 -2000 2000
+PASS MapCoordTests.UIFromWorldCoord_MatchesUnclampedMapLabels -124117.5 158688.5 1.5 -0.5
+PASS MapCoordTests.NormalizedFromWorldCoord_MatchesUnclampedMainMapBounds 349400 -724400 0 0
+PASS MapCoordTests.NormalizedFromWorldCoord_MatchesUnclampedMainMapBounds -1099400 724400 1 1
+PASS MapCoordTests.NormalizedFromWorldCoord_MatchesUnclampedMainMapBounds -737200 -362200 0.25 0.75
+PASS MapCoordTests.NormalizedFromWorldCoord_MatchesUnclampedMainMapBounds -2548200 -2173200 -1 2
+PASS PalBreedingDBTests.BreedingByParent_ResultsAreCommutative 
+PASS PalBreedingDBTests.BreedingByParent_Specific_KitsunNoctAndFellbat_gives_Bulldosu 
+PASS PalBreedingDBTests.BreedingByParent_Specific_FuddlerAndSuzaku_gives_Souffline 
+PASS PalBreedingDBTests.BreedingByParent_Specific_JormuntideIgnisAndBraloha_gives_WumpoBotan 
+PASS PalBreedingDBTests.BreedingByParent_Specific_ElgroveCrystAndMycora_gives_WumpoBotan 
+PASS PalDBTests.AllPalsUniqueByInternalName 
+PASS PalDBTests.OnlyKnownVariantsShareAnEnglishName 
+PASS PalDBTests.EggSizeIsLargestSizeAllowedByRarity 0 Normal
+PASS PalDBTests.EggSizeIsLargestSizeAllowedByRarity 4 Normal
+PASS PalDBTests.EggSizeIsLargestSizeAllowedByRarity 5 Large
+PASS PalDBTests.EggSizeIsLargestSizeAllowedByRarity 7 Large
+PASS PalDBTests.EggSizeIsLargestSizeAllowedByRarity 8 Huge
+PASS PalDBTests.EggSizeIsLargestSizeAllowedByRarity 20 Huge
+PASS PalDBTests.AttackLevelingRoundTripsThroughJson 
+PASS PalDBTests.WildAttacksFallBackToLevelOneWithoutWildLevelData 
+PASS PalDBTests.PalInstanceRankRoundTripsThroughJson 
+PASS PalDBTests.PalInstanceRankDefaultsToOneWhenMissingFromJson 
+PASS AttackInheritanceSolverTests.Solve_UsesOwnedLearnedAttackWithoutBreeding 
+PASS AttackInheritanceSolverTests.Solve_InheritsAttackWithProbabilityOneFromNeutralMate 
+PASS AttackInheritanceSolverTests.Solve_ReconstructsCombinedAttackPassiveAndIVProbability 
+PASS AttackInheritanceSolverTests.Solve_TransfersAttackThroughIntermediateSpecies 
+PASS AttackInheritanceSolverTests.Solve_GainsRequiredLevelOneAttackWithoutParentCarrier 
+PASS AttackInheritanceSolverTests.Solve_DoesNotTransferNonInheritableAttackButAcceptsOwnedTarget 
+PASS AttackInheritanceSolverTests.Solve_CanIntroduceAttackAfterIrrelevantIntermediate 
+PASS AttackInheritanceSolverTests.Solve_TwoNonInnateAttacksRequireCakeAndNormalizeDuplicateTargets 
+PASS AttackInheritanceSolverTests.Solve_CakeTargetsFourEvenWithAnUndersizedParentPool 
+PASS AttackInheritanceSolverTests.Solve_CakeTransfersAtMostThreeTargetAttacksPerParent 
+PASS AttackInheritanceSolverTests.Solve_CakeAddsInheritedAttacksToTheChildsInnateTargets 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_EmptyBreedingDataReturnsOwnedAndUnreachableCatalogPals 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_CircularBreedingFinishes True
+PASS BreedableCalculatorEdgeCaseTests.Calculate_CircularBreedingFinishes False
+PASS BreedableCalculatorEdgeCaseTests.Calculate_ChildrenWhichAreTheirOwnParentsFinish 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_LongestSpeciesChainReachesTheEnd 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_LongestGenderChainReachesTheEnd 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_UnusualRequiredGendersFollowBreedingResultMatches OPPOSITE_WILDCARD 3
+PASS BreedableCalculatorEdgeCaseTests.Calculate_UnusualRequiredGendersFollowBreedingResultMatches NONE 2
+PASS BreedableCalculatorEdgeCaseTests.Calculate_AnyOwnedGenderDoesNotCrash MALE
+PASS BreedableCalculatorEdgeCaseTests.Calculate_AnyOwnedGenderDoesNotCrash FEMALE
+PASS BreedableCalculatorEdgeCaseTests.Calculate_AnyOwnedGenderDoesNotCrash WILDCARD
+PASS BreedableCalculatorEdgeCaseTests.Calculate_AnyOwnedGenderDoesNotCrash OPPOSITE_WILDCARD
+PASS BreedableCalculatorEdgeCaseTests.Calculate_AnyOwnedGenderDoesNotCrash 0
+PASS BreedableCalculatorEdgeCaseTests.Calculate_AnyOwnedGenderDoesNotCrash 255
+PASS BreedableCalculatorEdgeCaseTests.Calculate_WildcardGenderPalsCanPair 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_OwnedPalMissingFromBreedingDataIsStillListed 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_DuplicateDataHasNoEffect 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_DuringSolverRunDoesNotAffectEither 
+PASS BreedableCalculatorEdgeCaseTests.Calculate_EverySingleSpeciesFinishes True
+PASS BreedableCalculatorEdgeCaseTests.Calculate_EverySingleSpeciesFinishes False
+PASS BreedableCalculatorEdgeCaseTests.Calculate_RandomCollectionsKeepInvariants 
+PASS BreedableCalculatorTests.Calculate_NoOwnedPalsHasNoEntries 
+PASS BreedableCalculatorTests.Calculate_SingleOwnedSpeciesOnlyReachesItself 
+PASS BreedableCalculatorTests.Calculate_OwnedPairProducesChildAtTierOne 
+PASS BreedableCalculatorTests.Calculate_ChainedPairsIncreaseTier 
+PASS BreedableCalculatorTests.Calculate_OwnedSpeciesStaysTierZeroWhenAlsoBreedable 
+PASS BreedableCalculatorTests.Calculate_GenderReversersAllowPairingSameGenders 
+PASS BreedableCalculatorTests.Calculate_SameGendersCannotPairWithoutReversers 
+PASS BreedableCalculatorTests.Calculate_BredPalHasEitherGender 
+PASS BreedableCalculatorTests.Calculate_OwnedPalGainsGenderOnceBred 
+PASS BreedableCalculatorTests.Calculate_GenderSpecificPairsRespectGenders 
+PASS BreedableCalculatorTests.Calculate_GenderReversersAllowEitherGenderSpecificPair 
+PASS BreedableCalculatorTests.Calculate_IgnoresPalsWithoutGenderLikeSolver 
+PASS BreedableCalculatorTests.Calculate_SelfOnlySpeciesIsNotReachableUnlessOwned 
+PASS BreedableCalculatorTests.Calculate_VariantIsHiddenWhenNotOwned PlantSlime_Flower
+PASS BreedableCalculatorTests.Calculate_VariantIsHiddenWhenNotOwned ChickenPal_Gold
+PASS BreedableCalculatorTests.Calculate_VariantIsHiddenWhenOwned PlantSlime_Flower
+PASS BreedableCalculatorTests.Calculate_VariantIsHiddenWhenOwned ChickenPal_Gold
+PASS BreedableCalculatorTests.Calculate_OwnedVariantIsStillUsedAsParent PlantSlime_Flower
+PASS BreedableCalculatorTests.Calculate_OwnedVariantIsStillUsedAsParent ChickenPal_Gold
+PASS BreedableCalculatorTests.Calculate_ParentUsesHighestIVsOfRequiredGender 
+PASS BreedableCalculatorTests.Calculate_ParentComparesAllThreeIVs 
+PASS BreedableCalculatorTests.Calculate_ParentsUseBestGenderArrangement 
+PASS BreedableCalculatorTests.Calculate_ParentWildcardMatchesEitherGender 
+PASS BreedableCalculatorTests.Calculate_ParentRespectsGenderSpecificPairs 
+PASS BreedableCalculatorTests.Calculate_ParentWithEqualIVsIsStable 
+PASS BreedableCalculatorTests.Calculate_BredParentHasNoInstance 
+PASS BreedableCalculatorTests.Calculate_ParentWithoutRequiredGenderNeedsBreeding 
+PASS BreedableCalculatorTests.Calculate_GenderReversersStillPreferRequiredGender 
+PASS BreedableCalculatorTests.Calculate_GenderReversersFallBackToHighestIVsOfOtherGender 
+PASS BreedableCalculatorTests.Calculate_GenderReversersDoNotChooseBredParent 
+PASS BreedableCalculatorTests.Calculate_ChildIVsSpanBothParents 
+PASS BreedableCalculatorTests.Calculate_BredSpeciesHasNoOwnedInstance 
+PASS BreedableCalculatorTests.Calculate_BredParentCarriesIVRangeForward 
+PASS BreedableCalculatorTests.Calculate_OwnedSpeciesUsesHighestIVs 
+PASS BreedableCalculatorTests.Calculate_EverySpeciesAppearsExactlyOnce True
+PASS BreedableCalculatorTests.Calculate_EverySpeciesAppearsExactlyOnce False
+PASS BreedableCalculatorTests.Calculate_SourcesComeFromEarlierTiers True
+PASS BreedableCalculatorTests.Calculate_SourcesComeFromEarlierTiers False
+PASS BreedableCalculatorTests.Calculate_ResultsAreStableBetweenRuns 
+PASS BreedingSolverCharacterizationTests.EmbeddedBreedingData_DistinguishesKatressWixenParentGenders 
+PASS BreedingSolverCharacterizationTests.Solve_UsesGenderSpecificBreedingResult MALE FEMALE Wixen Noct
+PASS BreedingSolverCharacterizationTests.Solve_UsesGenderSpecificBreedingResult FEMALE MALE Katress Ignis
+PASS BreedingSolverCharacterizationTests.Solve_StopsAfterFrontierConverges 
+PASS BreedingSolverCharacterizationTests.Solve_PreservesOwnedAndBredResultEffortTiers 
+PASS BreedingSolverCharacterizationTests.Solve_RespectsMaximumBreedingSteps 
+PASS BreedingSolverCharacterizationTests.Solve_RespectsMaximumEffort 
+PASS BreedingSolverCharacterizationTests.Solve_RespectsMaximumWildPalCount 
+PASS BreedingSolverCharacterizationTests.Solve_RespectsBannedBredPals 
+PASS BreedingSolverCharacterizationTests.Solve_ProducesRequiredPassiveAndIVState 
+PASS BreedingSolverCharacterizationTests.Solve_AppliesConfiguredPassiveSurgeryAfterBreeding 
+PASS BreedingSolverCharacterizationTests.Solve_DoesNotBreedForAffordableSurgeryPassive 
+PASS BreedingSolverCharacterizationTests.Solve_ConsidersAffordableSurgeryPassiveDuringSearchByDefault 
+PASS BreedingSolverCharacterizationTests.Solve_BreedsForSurgeryPassivesWhenCombinedCostExceedsBudget 
+PASS BreedingSolverCharacterizationTests.Solve_DoesNotExceedConfiguredSurgeryCost 
+PASS BreedingSolverCharacterizationTests.Solve_EnforcesRequiredGenderOnWildcardBredResult 
+PASS BreedingSolverCharacterizationTests.Solve_SingleAndMultipleWorkersProduceSameSemanticResults 
+PASS BreedingSolverRequestTests.BreedingSolver_AcceptsUpToSixRequiredAttacks 
+PASS BreedingSolverRequestTests.BreedingSolver_RejectsSevenDistinctRequiredAttacks 
+PASS BreedingSolverRequestTests.Constructor_NormalizesTargetSnapshotWithoutMutatingCaller 
+PASS BreedingSolverRequestTests.PalSpecifier_RequiresCompleteAttackProfileWhenSpecified 
+PASS BreedingSolverRequestTests.Constructor_SnapshotsCollectionsAndRetainsGameSettings 
+PASS BreedingSolverRequestTests.SolverRunContext_UsesFixedRequestDefinition 
+PASS BreedingSolverRequestTests.BreedingSolver_RepeatedRunsDoNotShareMutableRunState 
+PASS BreedingSolverRequestTests.BreedingSolver_ReturnsReadOnlyCompletedResult 
+IV probability: 0.2777778; attempts: 9 (old-model calculation 15); effort: 01:30:00
+PASS IVInheritanceSolverTests.Solve_AllHundredIVsUseCorrectedProbabilityAndEffort 100 100 100 100 100 100 0.2777778 9 15
+IV probability: 0.034722224; attempts: 72 (old-model calculation 120); effort: 12:00:00
+PASS IVInheritanceSolverTests.Solve_AllHundredIVsUseCorrectedProbabilityAndEffort 100 100 100 0 0 0 0.034722224 72 120
+IV probability: 0.034722224; attempts: 72 (old-model calculation 120); effort: 12:00:00
+PASS IVInheritanceSolverTests.Solve_AllHundredIVsUseCorrectedProbabilityAndEffort 100 100 0 0 0 100 0.034722224 72 120
+IV probability: 0.06944445; attempts: 36 (old-model calculation 60); effort: 06:00:00
+PASS IVInheritanceSolverTests.Solve_AllHundredIVsUseCorrectedProbabilityAndEffort 100 100 0 100 0 100 0.06944445 36 60
+PASS IVInheritanceSolverTests.Solve_AlreadyOwnedAllHundredTargetNeedsNoBreeding 
+PASS MeadowImportTests.DefaultsAndTimerBounds 
+PASS MeadowImportTests.PreferencesRoundTrip 
+PASS MeadowImportTests.AutoCheckSkipsButManualReads 
+PASS MeadowImportTests.RaceDuringReadNeverCommits 
+PASS MeadowImportTests.CancellationAfterParse 
+PASS MeadowImportTests.GrowingSaveIsRejectedBeforeParse 
+PASS MeadowImportTests.FileSetChangesAndEmptyFiles 
+PASS MeadowImportTests.StorageLimitWithoutLargeFiles 
+PASS MeadowPerformanceTests.AllIVPatternsMatchOriginal 
+PASS MeadowPerformanceTests.AllPassiveTableCellsMatchBothCakeRules 
+PASS MeadowPerformanceTests.EveryEmbeddedParentPairAndDistanceMatches 
+PASS MeadowPerformanceTests.SetKeyUsesExactOrdinalNamesAndMultiplicity 
+PASS MeadowPerformanceTests.CacheReusesOnlyIdenticalSearch 
+PASS MeadowPerformanceTests.ChangedIVsSettingsPlayerSlotSkillOrTimerInvalidate 
+PASS MeadowPerformanceTests.DisabledCacheAndCancelNeverPopulate 
+PASS MeadowPerformanceTests.ShrinkingAndClearingRamLimitEvicts 
+PASS MeadowPerformanceTests.WorkerCountDoesNotChangeSimpleBestRoute 
+PASS MeadowSixTests.DirectAndGenderReverserParity 
+PASS MeadowSixTests.ZeroBreedingAndMissingSpecies 
+PASS MeadowSixTests.TwoStepRecipeAndBannedChild 
+PASS MeadowSixTests.ShortestMustWidenPastUnqualifiedOwnedTarget 
+PASS MeadowSixTests.WildGenderAndSurgeryRoundtrip 
+PASS MeadowSixTests.AttackAndCakeRecordsSurviveDisk 
+PASS MeadowSixTests.DiskRebindsOwnedAndInvalidates 
+PASS MeadowSixTests.CorruptionCancellationAndWriteFailureFallBack 
+PASS MeadowSixTests.QuotaAndClearProtectOtherFiles 
+PASS MeadowSixTests.IncrementalReadsReparseChangedFilesAndDiscardFailedStages 
+PASS MeadowSixTests.RosterReuseNeedsExactGameKeyAndState 
+PASS MeadowSixTests.PairGridParityForTailsTrianglesAndMultipleTiles 
+PASS MeadowSixTests.DifferentSpeciesWithAndWithoutRestrictionsAgreeOnMinima 
+PASS MeadowSixTests.FullBenchmarkCanVetoFilterWin 
+PASS MeadowSixTests.ConcurrentReadersSeeOneRecipeIndex 
+PASS ParentCombosCalculatorTests.Calculate_OwnedPairHasBothParents 
+PASS ParentCombosCalculatorTests.Calculate_ListsEveryPairForTheChild 
+PASS ParentCombosCalculatorTests.Calculate_SameGendersCannotPairWithoutReversers 
+PASS ParentCombosCalculatorTests.Calculate_GenderReversersAllowPairingSameGenders 
+PASS ParentCombosCalculatorTests.Calculate_PrefersGendersWhichNeedNoReverser MALE
+PASS ParentCombosCalculatorTests.Calculate_PrefersGendersWhichNeedNoReverser FEMALE
+PASS ParentCombosCalculatorTests.Calculate_MissingGenderCanBeBred 
+PASS ParentCombosCalculatorTests.Calculate_GenderSpecificPairsNeedTheirGenders 
+PASS ParentCombosCalculatorTests.Calculate_IncludesPairWithItself 
+PASS ParentCombosCalculatorTests.Calculate_PairWithItselfNeedsTwoPals 
+PASS ParentCombosCalculatorTests.Calculate_ParentOnlyBredFromItselfIsCatchOnly 
+PASS ParentCombosCalculatorTests.FalerisHasAnotherRecipeInVersion29 
+PASS ParentCombosCalculatorTests.Calculate_HidesVariantPairsUnlessThatVariantIsOwned PlantSlime_Flower ChickenPal_Gold
+PASS ParentCombosCalculatorTests.Calculate_HidesVariantPairsUnlessThatVariantIsOwned ChickenPal_Gold PlantSlime_Flower
+PASS ParentCombosCalculatorTests.Calculate_ChildIVsCoverBothParents 
+PASS ParentCombosCalculatorTests.Calculate_UsesHighestIVPals 
+PASS ParentCombosCalculatorTests.Calculate_PrefersPhilanthropistOnlyWhenAsked 
+PASS ParentCombosCalculatorTests.Calculate_PhilanthropistComesAfterTheGenderNeeded 
+PASS ParentCombosCalculatorTests.Calculate_CountsBothPhilanthropistParents 
+PASS ParentCombosCalculatorTests.Calculate_MostOwnedParentsComeFirst 
+PASS ParentCombosCalculatorTests.Calculate_AvailabilityMatchesBreedableResult True
+PASS ParentCombosCalculatorTests.Calculate_AvailabilityMatchesBreedableResult False
+PASS SpecialCakePlanningTests.Solve_AttackRequiredCakeBypassesOrdinaryPassiveVariantLimit 0 Never False
+PASS SpecialCakePlanningTests.Solve_AttackRequiredCakeBypassesOrdinaryPassiveVariantLimit 0 AttackInheritanceOnly True
+PASS SpecialCakePlanningTests.Solve_AttackRequiredCakeBypassesOrdinaryPassiveVariantLimit 0 AttacksAndPassives True
+PASS SpecialCakePlanningTests.Solve_AttackRequiredCakeBypassesOrdinaryPassiveVariantLimit 1 AttackInheritanceOnly True
+PASS SpecialCakePlanningTests.Solve_AttackRequiredCakeBypassesOrdinaryPassiveVariantLimit 4 AttackInheritanceOnly True
+PASS SpecialCakePlanningTests.Solve_OneNonInnateAttackDoesNotIntroduceCakes False
+PASS SpecialCakePlanningTests.Solve_OneNonInnateAttackDoesNotIntroduceCakes True
+PASS SpecialCakePlanningTests.Solve_PassiveOnlyCakeIsAvailableUnderBroadPolicy Never False
+PASS SpecialCakePlanningTests.Solve_PassiveOnlyCakeIsAvailableUnderBroadPolicy AttackInheritanceOnly False
+PASS SpecialCakePlanningTests.Solve_PassiveOnlyCakeIsAvailableUnderBroadPolicy AttacksAndPassives True
+PASS SpecialCakePlanningTests.Solve_BroadPolicyUsesAttackOnlyRulesWithoutRequestedPassives 
+PASS SpecialCakePlanningTests.Solve_IVAndGenderTargetsAloneDoNotIntroduceCakes 
+PASS SpecialCakePlanningTests.Solve_AllPassivesDeferredToSurgeryDoNotIntroduceCakes 
+PASS SpecialCakePlanningTests.Solve_PassiveOnlySearchRetainsCakeUsingIntermediatesAndRecursiveCosts 
+PASS BreedingMechanicsTests.IVInheritanceWeights_PreserveStoredSelectorWeights 
+PASS BreedingMechanicsTests.IVInheritanceWeights_RoundTripAsAnOrderedJsonArray 
+PASS BreedingMechanicsTests.PassiveProbabilityDirect_MatchesDataminedWeights 
+PASS BreedingMechanicsTests.PassiveRandomProbability_MatchesDataminedWeights 
+PASS BreedingMechanicsTests.WildPassiveProbability_MatchesOrdinaryAttemptWeights 
+PASS CandidateExpanderTests.ExpandBatch_UsesGenderSpecificBreedingResult MALE FEMALE Wixen Noct
+PASS CandidateExpanderTests.ExpandBatch_UsesGenderSpecificBreedingResult FEMALE MALE Katress Ignis
+PASS CandidateExpanderTests.ExpandBatch_ProducesRequiredPassiveAndIVState 
+PASS CandidateExpanderTests.ExpandBatch_TreatsKnownZeroIVAsRealValue 
+PASS CandidateExpanderTests.ExpandBatch_ComposesAttackProfilesWithoutEmbeddingAttackEffort 
+PASS CandidateExpanderTests.ExpandBatch_MissingTargetStillEmitsRoutingChild 
+PASS CandidateExpanderTests.ExpandBatch_UsesGenderResolvedCompositeAttack 
+PASS CandidateExpanderTests.ExpandBatch_RetainsCakeOnlyCandidatesWhenAllowed Never False
+PASS CandidateExpanderTests.ExpandBatch_RetainsCakeOnlyCandidatesWhenAllowed AttackInheritanceOnly True
+PASS FinalizationAlternativesTests.KeepsBothExtremesAndCompromiseButRemovesDominatedAlternative 
+PASS FinalizationAlternativesTests.EqualMetricsPreserveDifferentPaths 
+PASS FinalizationAlternativesTests.DifferentInputsOutputsAndResourceRequirementsRemainComparableOnlyWithinTheirCategory 
+PASS FinalizationAlternativesTests.ComparisonMatchesPassiveSetsRegardlessOfOrder 
+PASS FinalizationAlternativesTests.ComparisonSortsParentInputsAndKeepsRepeatedOccurrences 
+PASS InitialPalBuilderTests.Build_CombinesEquivalentOppositeGenderOwnedPals 
+PASS InitialPalBuilderTests.Build_SelectsOwnedInstanceWithFewerIrrelevantPassives 
+PASS InitialPalBuilderTests.Build_PricesWildCandidatesWithGuaranteedPassivesAndRandomCaps 0 4 4 1
+PASS InitialPalBuilderTests.Build_PricesWildCandidatesWithGuaranteedPassivesAndRandomCaps 0 1 1 0.86
+PASS InitialPalBuilderTests.Build_PricesWildCandidatesWithGuaranteedPassivesAndRandomCaps 3 4 1 1
+PASS InitialPalBuilderTests.Build_PricesWildCandidatesWithGuaranteedPassivesAndRandomCaps 3 3 0 0.1
+PASS InitialPalBuilderTests.Build_PricesWildCandidatesWithGuaranteedPassivesAndRandomCaps 3 2 0 0.1
+PASS InitialPalBuilderTests.Build_PricesWildCandidatesWithGuaranteedPassivesAndRandomCaps 4 4 0 1
+PASS InitialPalBuilderTests.Build_PricesWildCandidatesWithGuaranteedPassivesAndRandomCaps 4 3 0 1
+PASS InitialPalBuilderTests.Build_DoesNotReduceTargetAttackIntoIrrelevantAttack 
+PASS InitialPalBuilderTests.Build_OwnedProfileUsesAllLearnedAttacksAndNeutralCapability 
+PASS InitialPalBuilderTests.Build_WildProfileUsesAttacksAvailableAtMinimumWildLevel 
+PASS InitialPalBuilderTests.Build_DifferentGenderProfilesDoNotFormComposite 
+PASS InitialPalBuilderTests.Build_EquivalentGenderProfilesFormComposite 
+PASS InitialPalBuilderTests.WithGuaranteedGender_PreservesAttackProfileCapabilities 
+PASS LevelingTests.OwnedVariantsAreCumulativeDistinctAndPreserveGenderCopies 
+PASS LevelingTests.TrainingSurvivesOwnedReductionWithoutCreatingTrainedComposites 
+PASS LevelingTests.WildVariantsUseMinimumLevelOrOneAndPreserveGenderCopies 
+PASS LevelingTests.KnownAttacksSameLevelAndInactiveTargetsDoNotCreateRedundantTraining 
+PASS LevelingTests.DisablingTrainingKeepsOnlyBaselineOwnedAndWildAttacks 
+PASS LevelingTests.PruningCountsReuseOnceAndPrefersCountBeforeLevels 
+PASS LevelingTests.SolveCanTrainOwnedTargetWithoutBreeding 
+PASS LevelingTests.SolveCanInheritAnAlreadyUnlockedNaturalAttackWithoutTraining 
+PASS LevelingTests.MaterializationReconstructsNaturalNonInheritableAttacks 5
+PASS LevelingTests.MaterializationReconstructsNaturalNonInheritableAttacks 20
+PASS ParallelBatchExecutorTests.BreedingSolver_PublishesImmutableStatusSnapshots 
+PASS ParallelBatchExecutorTests.BreedingSolver_CancellationDuringBatchSetupReachesFinishedStatus 
+PASS ParallelBatchExecutorTests.BreedingSolver_PausedWorkersResumeAndComplete 
+PASS ParallelBatchExecutorTests.BreedingSolver_CancellationReleasesPausedWorkers 
+PASS ParallelBatchExecutorTests.Execute_PropagatesWorkerExceptionToCaller 
+PASS ResultPostProcessorTests.ApplySurgery_AddsMissingRequiredPassive 
+PASS ResultPostProcessorTests.ApplySurgery_CountsRequiredAndOptionalPassivesWithinBudget 
+PASS ResultPostProcessorTests.ApplySurgery_UsesFinalistsDiscardedFromTheSearchFrontier 
+PASS ResultPostProcessorTests.ApplySurgery_PreservesKnownRemovedPassive 
+PASS ResultPostProcessorTests.ApplySurgery_DecomposesCompositeBeforeSurgery 
+PASS ResultPostProcessorTests.Finalize_EnforcesRequiredGender 
+PASS ResultPostProcessorTests.Finalize_DoesNotApplyOrdinaryVariantLimitToOwnedResults 
+PASS ResultPostProcessorTests.Finalize_PreservesDifferentInputChoicesAfterMaterialization 
+PASS ResultPostProcessorTests.Finalize_EvaluatesFasterResultsAboveTheMinimumCakeTier 
+PASS ResultPostProcessorTests.SelectFinalResults_PreservesMaterializedCakeTiers False
+PASS ResultPostProcessorTests.SelectFinalResults_PreservesMaterializedCakeTiers True
+PASS ResultPostProcessorTests.SelectFinalResults_SingleCandidateHonorsCancellation 
+PASS ResultPostProcessorTests.ResultLimitPruning_RejectsNonpositiveLimits 0
+PASS ResultPostProcessorTests.ResultLimitPruning_RejectsNonpositiveLimits -1
+PASS ResultPostProcessorTests.OptimalIVsPruning_RetainsCandidateWithLargeTolerance 
+PASS ResultPostProcessorTests.Finalize_PreservesSeparateExactEffortTiersWithAttacks 
+PASS ResultPostProcessorTests.Finalize_ChecksExactEffortAfterMaterialization 
+PASS ResultPostProcessorTests.Finalize_RecordsGenderAdjustedCakeUseAfterMaterialization 
+PASS ResultPostProcessorTests.Finalize_ContinuesAfterRejectingOneMaterializedFinalist 
+PASS ResultPostProcessorTests.Finalize_SkipsProvenDominatedCandidateBeforeReconstruction 
+PASS ResultPostProcessorTests.Finalize_PreservesAttackDrivenCakeTradeoffs 
+PASS AntiDiagonalLazyCartesianProductTests.TestProductResults 
+PASS AntiDiagonalLazyCartesianProductTests.ChunksAreEmittedInAntiDiagonalOrder 
+PASS AntiDiagonalLazyCartesianProductTests.Unordered_EmitsEachPairOnceIncludingSelfPairs 
+PASS CandidateCostFrontierTests.RetainsOnlyCheapestAndFastestRegardlessOfArrivalOrder 0
+PASS CandidateCostFrontierTests.RetainsOnlyCheapestAndFastestRegardlessOfArrivalOrder 63
+PASS CandidateCostFrontierTests.DraftPathRejectsMiddleTradeoffWithoutAllocatingTree False
+PASS CandidateCostFrontierTests.DraftPathRejectsMiddleTradeoffWithoutAllocatingTree True
+PASS CandidateCostFrontierTests.FullSelectionRetainsOnlyCheapestAndFastest False
+PASS CandidateCostFrontierTests.FullSelectionRetainsOnlyCheapestAndFastest True
+PASS CandidateCostFrontierTests.ReplacingCheapestDoesNotRetirePathStillProvidingFastest 
+PASS CandidateCostFrontierTests.ReplacingOneMaskDoesNotRetireAPathStillProvidingAnotherMask 
+PASS CandidateCostFrontierTests.EmptyAttackOutcomeUsesBitZeroAndSixAttackOutcomeUsesBit63 
+PASS CandidatePreFilterTests.TryAdd_DoesNotMaterializeAnInferiorAttackCandidate 
+PASS CandidatePreFilterTests.RetainedCostCandidates_ExcludesDominatedPaths 
+PASS CandidatePreFilterTests.TryAdd_ReportsOwnershipForTerminalCandidateRejectedFromIteration 
+PASS CandidatePreFilterTests.TryAdd_RetainsSurgeryFinalistRejectedFromIteration 
+PASS CandidatePreFilterTests.TryAdd_RetainsInferiorSurgeryFinalistFromDraftPath 
+PASS CandidateSelectionPolicyTests.SelectFinalResults_SkipsCustomPruningForSingletonGroups 
+PASS CandidateSelectionPolicyTests.SelectFinalResults_PreservesFirstSeenGroupAndCandidateOrder 
+PASS CandidateSelectionPolicyTests.DefaultPolicy_UsesEarlyEffortAndCostComparison 
+PASS CandidateSelectionPolicyTests.DefaultPolicy_OnlyPrimaryImprovementAllowsImmediateObsolescence 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_RetainUniqueEnvelopeContributorsBeyondResultLimit 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_StillApplyExistingPruningToRedundantCandidates 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_SupersetCapabilityCoversRedundantExactMask 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_RetainOverlappingIncomparableProfilesBeyondResultLimit 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_DoNotSplitCapabilitiesByNoopState 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_RetainEachExactChampion 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_DoNotDeduplicateDistinctBredCapabilities 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_PreserveUniqueEarlyCandidates 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_RequireCompleteCoverageForFrontierImprovement 
+PASS CandidateSelectionPolicyTests.ActiveProfiles_CompareMaskCakeAndEffortCapabilities 1 1 5 1 2 10 1 0
+PASS CandidateSelectionPolicyTests.ActiveProfiles_CompareMaskCakeAndEffortCapabilities 1 2 5 1 2 10 1 0
+PASS CandidateSelectionPolicyTests.ActiveProfiles_CompareMaskCakeAndEffortCapabilities 1 0 5 2 0 10 2 2
+PASS CandidateSelectionPolicyTests.ActiveProfiles_AllowExistingEffortPruningForIdenticalCapability 
+PASS CandidateSelectionPolicyTests.ExpansionOrdering_PreservesDiscoveryOrderForEqualPriorities 
+PASS CandidateSelectionPolicyTests.ReverseExpansionPolicy_ChangesPairOrderWithoutChangingSolverResults 
+PASS CandidateSelectionPolicyTests.UnorderedPairSchedulingAvoidsRedundantEarlyDominanceComparisons 
+PASS CandidateSelectionPolicyTests.FinalSelection_UsesCustomStepPriorityWithSpecialCakeOptions 
+PASS EffectivePropertiesKeyTests.PassiveSetKey_IsOrderIndependentAndPreservesDuplicates 
+PASS EffectivePropertiesKeyTests.KeyProvider_GroupsEquivalentDefaultStates 
+PASS EffectivePropertiesKeyTests.FrontierIndex_DoesNotMergeCollidingPassiveHashes 
+PASS EffectivePropertiesKeyTests.FrontierIndex_PrioritizesCoverageAndCakesBeforeEffort 
+PASS EffectivePropertiesKeyTests.KeyProvider_DistinguishesEveryDefaultGroupingDimension 
+PASS EffectivePropertiesKeyTests.WildPalReference_GenderVariantPreservesStructuralPassiveIdentity 
+PASS LazyCartesianProductTests.TestProductResults 
+PASS SearchFrontierCharacterizationTests.Results_PreserveSeparateExactEffortTiers 
+PASS SearchFrontierCharacterizationTests.ResultLimitPruning_LimitsAlternativesToThree 
+PASS SearchFrontierCharacterizationTests.ExpandSingles_ReplacesInferiorCandidateAndReportsDelta 
+PASS SearchFrontierCharacterizationTests.ExpandSingles_ReplacesInferiorCandidateWithSameProperties 
+PASS SearchFrontierCharacterizationTests.AssessCandidate_RequiresCoverageOfEveryIncumbentForGuaranteedImprovement 
+PASS SearchFrontierCharacterizationTests.AssessCandidate_RejectsWhenAnyIncumbentDefinitelyDominates 
+PASS SearchFrontierCharacterizationTests.ExpandSingles_PreservesAttackEnvelopeAcrossPrePruningAndMerge 
+PASS SearchFrontierCharacterizationTests.ExpandPairs_SchedulesOnlyPairsMadeRelevantByAddedCandidate 
+PASS SearchFrontierCharacterizationTests.ExpandSingles_DoesNotRetainCompletedBredTargetWithoutMissingOptionals 
+PASS SearchFrontierCharacterizationTests.ExpandSingles_RetainsBredTargetWhenOptionalPassiveIsStillMissing 
+PASS SearchFrontierCharacterizationTests.ExpandSingles_RemovesObsoleteParentsFromPendingPairSchedule 
+PASS SearchFrontierCharacterizationTests.PreFilter_DoesNotRetireFrontierCandidatesBeforeMerge 
+PASS SearchFrontierCharacterizationTests.ExpandSingles_ObservesAttackEnabledSurgeryTerminal 
+PASS AttackProfileComposerTests.Compose_BaselineContainsOnlyInnateTargets 
+PASS AttackProfileComposerTests.Compose_NormalInheritanceAddsExactlyOneNonInnateAttack 
+PASS AttackProfileComposerTests.Compose_NormalAvailabilityIgnoresParentNoopState 
+PASS AttackProfileComposerTests.Compose_NonInheritableTargetsNeverTransfer 
+PASS AttackProfileComposerTests.Compose_CachesFeasibilitySeparatelyByMethod 
+PASS AttackProfileComposerTests.Compose_CakeOnlyOutcomeFollowsPolicy Never False
+PASS AttackProfileComposerTests.Compose_CakeOnlyOutcomeFollowsPolicy AttackInheritanceOnly True
+PASS AttackProfileComposerTests.Compose_CakeOnlyOutcomeFollowsPolicy AttacksAndPassives True
+PASS AttackProfileComposerTests.Compose_NormalMasksMatchBruteForceAvailability 
+PASS AttackProfileComposerTests.Compose_CakesCannotBeIntroducedForPassivesOrOneNonInnateAttack 
+PASS AttackProfileComposerTests.CakeMasks_MatchBruteForceForEveryParentMaskPair 
+PASS AttackProfileTests.ProfileStoresDistinctExactMasksAndNoopState 
+PASS AttackProfileTests.ProfileInactiveIsDistinctFromAnActiveZeroMask 
+PASS AttackProfileTests.BredEffortHelper_MatchesCharacterizedIncubatorCalculations 
+PASS AttackResultMaterializerTests.Materialize_RecomputesEffortAndCakesFromTheConcreteChoice 
+PASS AttackResultMaterializerTests.Evaluate_MatchesTheSubsequentlyMaterializedResult 
+PASS AttackResultMaterializerTests.Evaluate_UsesRealizedParentEffortDuringFinalization False
+PASS AttackResultMaterializerTests.Evaluate_UsesRealizedParentEffortDuringFinalization True
+PASS AttackResultMaterializerTests.Materialize_NormalInheritanceUsesExactProbability False False 0.5
+PASS AttackResultMaterializerTests.Materialize_NormalInheritanceUsesExactProbability True False 1
+PASS AttackResultMaterializerTests.Materialize_NormalInheritanceUsesExactProbability False True 1
+PASS AttackResultMaterializerTests.Materialize_AppliesGenderAdjustedCakeUseOnlyAfterSearchMatching 
+PASS AttackResultMaterializerTests.Materialize_CakeUsesTheFixedInheritancePassiveProbability 
+PASS AttackResultMaterializerTests.Materialize_CakeOnlyOutcomeAssignsCakesOnEveryRequiredEdge 
+PASS AttackResultMaterializerTests.Materialize_CakeOnlyOutcomeCannotFallBackToNormalInheritance 
+PASS AttackResultMaterializerTests.Materialize_NormalChoiceUsesOnlyOrdinaryPassiveProbability 
+PASS AttackResultMaterializerTests.Materialize_RecursivelyCalculatesParentAndChildEffort 
+PASS AttackResultMaterializerTests.Materialize_PropagatesRecursiveCakeTotalsExplicitly 
+PASS AttackResultMaterializerTests.Materialize_ChoosesLowerActualEffortForEqualSearchWitnesses 
+PASS AttackResultMaterializerTests.Materialize_RejectsCakeForSingleNonInnateAttack 
+PASS AttackResultMaterializerTests.Materialize_UsesReferenceIdentityForMemoization 
+PASS AttackResultMaterializerTests.Materialize_UsesAnyAttackWhenParentHasNoRelevantLearnedAttack 
+PASS AttackResultMaterializerTests.Materialize_UsesAnyAttackForBothParentsWhenChildAttackIsInnate 
+PASS AttackResultMaterializerTests.Materialize_PreservesNoopAttackWhenNormalInheritanceDependsOnIt 
+PASS AttackResultMaterializerTests.Solve_RevalidatesAndMaterializesTheGenderAdjustedProfileEntry 
+3 attacks: evaluation 1.418 ms / 15720 bytes; materialization 0.179 ms / 4584 bytes; 14 states, 51 cache hits, 8 materialized nodes.
+PASS AttackResultMaterializerTests.SharedSubtreesAreEvaluatedOnceAndConstructedOnlyAfterSelection 3
+6 attacks: evaluation 1.721 ms / 200424 bytes; materialization 0.078 ms / 4728 bytes; 48 states, 1129 cache hits, 8 materialized nodes.
+PASS AttackResultMaterializerTests.SharedSubtreesAreEvaluatedOnceAndConstructedOnlyAfterSelection 6
+PASS AttackResultMaterializerTests.Evaluate_PicksTheFasterWitnessForOneFixedPath 
+PASS AttackResultMaterializerTests.EqualMetricWitnessesUseDeterministicProfileTieBreaks 
+PASS AttackResultMaterializerTests.EffortBoundsRemainLowerThroughGenderSurgeryAndTraining False
+PASS AttackResultMaterializerTests.EffortBoundsRemainLowerThroughGenderSurgeryAndTraining True
+PASS AttackTargetContextTests.Settings_CapturesEachCakePolicy 
+PASS AttackTargetContextTests.Settings_RejectsUnknownCakePolicy 
+PASS AttackTargetContextTests.Context_NormalizesDuplicateAttacksWithoutMutatingCaller 
+PASS AttackTargetContextTests.Context_MapsZeroThroughSixTargetsToFullMask 0 0
+PASS AttackTargetContextTests.Context_MapsZeroThroughSixTargetsToFullMask 1 1
+PASS AttackTargetContextTests.Context_MapsZeroThroughSixTargetsToFullMask 2 3
+PASS AttackTargetContextTests.Context_MapsZeroThroughSixTargetsToFullMask 3 7
+PASS AttackTargetContextTests.Context_MapsZeroThroughSixTargetsToFullMask 4 15
+PASS AttackTargetContextTests.Context_MapsZeroThroughSixTargetsToFullMask 5 31
+PASS AttackTargetContextTests.Context_MapsZeroThroughSixTargetsToFullMask 6 63
+PASS AttackTargetContextTests.Context_RejectsMoreThanSixDistinctTargets 
+PASS AttackTargetContextTests.Context_SeparatesInheritableTargets 
+PASS AttackTargetContextTests.Context_CachesLevel1TargetAndNeutralState 
+PASS AttackInheritanceTests.ProbabilityUsesBestLegalOneAttackLoadouts False False False False 0
+PASS AttackInheritanceTests.ProbabilityUsesBestLegalOneAttackLoadouts True False False False 0.5
+PASS AttackInheritanceTests.ProbabilityUsesBestLegalOneAttackLoadouts False True False False 0.5
+PASS AttackInheritanceTests.ProbabilityUsesBestLegalOneAttackLoadouts True True False False 1
+PASS AttackInheritanceTests.ProbabilityUsesBestLegalOneAttackLoadouts True False False True 1
+PASS AttackInheritanceTests.ProbabilityUsesBestLegalOneAttackLoadouts False True True False 1
+PASS CombinatoricsChooseTests.TestChoose 
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities False False False 1 1
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities True False False 2 3
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities False True False 5 9
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities False False True 5 9
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities True True False 7 18
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities True False True 7 18
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities False True True 5 18
+PASS IVProbabilitiesTests.ReferenceModelMatchesDocumentedSubsetProbabilities True True True 5 18
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches False False False
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches True False False
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches False True False
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches False False True
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches True True False
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches True False True
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches False True True
+PASS IVProbabilitiesTests.ProbabilityHelpersMatchReferenceGameBranches True True True
+PASS PassivesProbabilitiesTests_Final0.Parents_None__Desired_None 
+PASS PassivesProbabilitiesTests_Final0.Parents_1__Desired_None 
+PASS PassivesProbabilitiesTests_Final0.Parents_2__Desired_None 
+PASS PassivesProbabilitiesTests_Final0.Parents_3__Desired_None 
+PASS PassivesProbabilitiesTests_Final0.Parents_4__Desired_None 
+PASS PassivesProbabilitiesTests_Final0.Parents_5__Desired_None 
+PASS PassivesProbabilitiesTests_Final1.Parents_None__Desired_None 
+PASS PassivesProbabilitiesTests_Final1.Parents_1__Desired_None 
+PASS PassivesProbabilitiesTests_Final1.Parents_1__Desired_1 
+PASS PassivesProbabilitiesTests_Final1.Parents_2__Desired_None 
+PASS PassivesProbabilitiesTests_Final1.Parents_2__Desired_1 
+PASS PassivesProbabilitiesTests_Final1.Parents_3__Desired_None 
+PASS PassivesProbabilitiesTests_Final1.Parents_3__Desired_1 
+PASS PassivesProbabilitiesTests_Final1.Parents_4__Desired_None 
+PASS PassivesProbabilitiesTests_Final1.Parents_4__Desired_1 
+PASS PassivesProbabilitiesTests_Final1.Parents_5__Desired_None 
+PASS PassivesProbabilitiesTests_Final1.Parents_5__Desired_1 
+PASS PassivesProbabilitiesTests_Final2.Parents_None__Desired_None 
+PASS PassivesProbabilitiesTests_Final2.Parents_1__Desired_None 
+PASS PassivesProbabilitiesTests_Final2.Parents_1__Desired_1 
+PASS PassivesProbabilitiesTests_Final2.Parents_2__Desired_None 
+PASS PassivesProbabilitiesTests_Final2.Parents_2__Desired_1 
+PASS PassivesProbabilitiesTests_Final2.Parents_2__Desired_2 
+PASS PassivesProbabilitiesTests_Final2.Parents_3__Desired_None 
+PASS PassivesProbabilitiesTests_Final2.Parents_3__Desired_1 
+PASS PassivesProbabilitiesTests_Final2.Parents_3__Desired_2 
+PASS PassivesProbabilitiesTests_Final2.Parents_4__Desired_None 
+PASS PassivesProbabilitiesTests_Final2.Parents_4__Desired_1 
+PASS PassivesProbabilitiesTests_Final2.Parents_4__Desired_2 
+PASS PassivesProbabilitiesTests_Final2.Parents_5__Desired_None 
+PASS PassivesProbabilitiesTests_Final2.Parents_5__Desired_1 
+PASS PassivesProbabilitiesTests_Final2.Parents_5__Desired_2 
+PASS PassivesProbabilitiesTests_Final3.Parents_None__Desired_None 
+PASS PassivesProbabilitiesTests_Final3.Parents_1__Desired_None 
+PASS PassivesProbabilitiesTests_Final3.Parents_1__Desired_1 
+PASS PassivesProbabilitiesTests_Final3.Parents_2__Desired_None 
+PASS PassivesProbabilitiesTests_Final3.Parents_2__Desired_1 
+PASS PassivesProbabilitiesTests_Final3.Parents_2__Desired_2 
+PASS PassivesProbabilitiesTests_Final3.Parents_3__Desired_None 
+PASS PassivesProbabilitiesTests_Final3.Parents_3__Desired_1 
+PASS PassivesProbabilitiesTests_Final3.Parents_3__Desired_2 
+PASS PassivesProbabilitiesTests_Final3.Parents_3__Desired_3 
+PASS PassivesProbabilitiesTests_Final3.Parents_4__Desired_None 
+PASS PassivesProbabilitiesTests_Final3.Parents_4__Desired_1 
+PASS PassivesProbabilitiesTests_Final3.Parents_4__Desired_2 
+PASS PassivesProbabilitiesTests_Final3.Parents_4__Desired_3 
+PASS PassivesProbabilitiesTests_Final3.Parents_5__Desired_None 
+PASS PassivesProbabilitiesTests_Final3.Parents_5__Desired_1 
+PASS PassivesProbabilitiesTests_Final3.Parents_5__Desired_2 
+PASS PassivesProbabilitiesTests_Final3.Parents_5__Desired_3 
+PASS PassivesProbabilitiesTests_Final4.Parents_None__Desired_None 
+PASS PassivesProbabilitiesTests_Final4.Parents_1__Desired_None 
+PASS PassivesProbabilitiesTests_Final4.Parents_1__Desired_1 
+PASS PassivesProbabilitiesTests_Final4.Parents_2__Desired_None 
+PASS PassivesProbabilitiesTests_Final4.Parents_2__Desired_1 
+PASS PassivesProbabilitiesTests_Final4.Parents_2__Desired_2 
+PASS PassivesProbabilitiesTests_Final4.Parents_3__Desired_None 
+PASS PassivesProbabilitiesTests_Final4.Parents_3__Desired_1 
+PASS PassivesProbabilitiesTests_Final4.Parents_3__Desired_2 
+PASS PassivesProbabilitiesTests_Final4.Parents_3__Desired_3 
+PASS PassivesProbabilitiesTests_Final4.Parents_4__Desired_None 
+PASS PassivesProbabilitiesTests_Final4.Parents_4__Desired_1 
+PASS PassivesProbabilitiesTests_Final4.Parents_4__Desired_2 
+PASS PassivesProbabilitiesTests_Final4.Parents_4__Desired_3 
+PASS PassivesProbabilitiesTests_Final4.Parents_4__Desired_4 
+PASS PassivesProbabilitiesTests_Final4.Parents_5__Desired_None 
+PASS PassivesProbabilitiesTests_Final4.Parents_5__Desired_1 
+PASS PassivesProbabilitiesTests_Final4.Parents_5__Desired_2 
+PASS PassivesProbabilitiesTests_Final4.Parents_5__Desired_3 
+PASS PassivesProbabilitiesTests_Final4.Parents_5__Desired_4 
+PASS SpecialCakePassiveProbabilitiesTests.FixedFourCannotProduceFewerThanFourPassivesFromFourParentsPassives 
+PASS SpecialCakePassiveProbabilitiesTests.OverrideFourFillsTheShortfallWithoutAnOrdinaryRandomCountRoll 
+PASS SpecialCakePassiveProbabilitiesTests.FixedFourSelectsFourFromLargerParentPool 
+PASS SpecialCakePassiveProbabilitiesTests.OverrideFourCanFillAllSlotsFromRandomPassivesAlone 
+PASS SpecialCakePassiveProbabilitiesTests.FixedRollSmallerThanDesiredPassiveCountIsImpossible 
+PASS SpecialCakePassiveProbabilitiesTests.OverrideIgnoresRandomContributions 1 1 0.2
+PASS SpecialCakePassiveProbabilitiesTests.OverrideIgnoresRandomContributions 2 2 0.4
+PASS SpecialCakePassiveProbabilitiesTests.OverrideIgnoresRandomContributions 4 4 0.8
+PASS SpecialCakePassiveProbabilitiesTests.OverrideIgnoresOrdinaryWeightTablesAndRejectsNonpositiveOverrides 
+PASS BredPalReferenceEffortTests.SameEggSize_SingleFarm_EggsHatchTogether 
+PASS BredPalReferenceEffortTests.MixedEggSizes_SingleFarm_LongestIncubationStartsFirst 
+PASS BredPalReferenceEffortTests.MultipleFarms_ParentsBreedTogether 
+PASS BredPalReferenceEffortTests.SingleIncubator_ParentEffortsAreAdded 
+PASS BredPalReferenceEffortTests.WildParent_EffortsAreAdded 
+PASS SurgeryTablePalReferenceTests.NestedSurgery_CountsEachOperationOnce 
+PASS SurgeryTablePalReferenceTests.ReplacePassive_RemovesThePassiveFromEachIndependentOrdering 
+490 passed, 0 failed
+
+UI library tests
+----------------
+PASS AttackSkillAvailabilityTests.OwnedAttackMustBeWithinBreedingStepLimit 
+PASS AttackSkillAvailabilityTests.SameTypeTargetUsesSameTypeWarningWithoutOwnedCarrier 
+PASS AttackSkillAvailabilityTests.WildMinimumLevelAttackHonorsWildLimitAndAllowedSpecies 
+PASS AttackSkillAvailabilityTests.NonInheritableAttackExposesFilteringFact 
+PASS AttackSkillAvailabilityTests.UnlockedNaturalAttacksAreAvailableWithoutBeingEquipped 
+PASS AttackSkillAvailabilityTests.TrainingMakesFutureOwnedAndWildAttacksAvailable 
+PASS AutoCompleteComboBoxTests.ReplacingItemsPreservesSelectedValueAndBinding 
+PASS AutoCompleteComboBoxTests.ReplacingItemsThroughNullPreservesSelectedValueAndBinding 
+PASS AutoCompleteComboBoxTests.ReplacingItemsThroughNullUsesEmptyReplacementSelection 
+PASS BredReferenceConverterTests.NormalMaterializedInheritanceRoundTripsWithExactEffortAndParentLoadouts 
+PASS BredReferenceConverterTests.InheritAllMaterializedInheritancePreservesGenderAndSpecialCakes 
+PASS BredReferenceConverterTests.MultiGenerationMaterializedInheritanceRoundTripsEveryEdge 
+PASS BreedableToolTests.Run_GroupsCardsByTier 
+PASS BreedableToolTests.Clear_DropsTheLastRunsCards 
+PASS BreedableToolTests.ShowIVs_IsOffByDefault 
+PASS BreedableToolTests.ShowIVs_KeepsTheCards 
+PASS BreedableToolTests.Run_SkipsEmptyGroups 
+PASS BreedableToolTests.Run_OwnedParentHasGenderAndIVs 
+PASS BreedableToolTests.Run_CardShowsIVRange 
+PASS BreedableToolTests.Run_OwnedCardHasBestOwnedPal 
+PASS BreedableToolTests.Run_BredCardHasNoOwnedPal 
+PASS BreedableToolTests.Run_NotReachableCardHasNoIVs 
+PASS BreedableToolTests.Run_BredParentHasNoInstance 
+PASS BreedableToolTests.Search_HighlightsNameMatches sibel
+PASS BreedableToolTests.Search_HighlightsNameMatches SIBELYX
+PASS BreedableToolTests.Search_HighlightsNameMatches   belyx 
+PASS BreedableToolTests.Search_ClearingRemovesHighlights 
+PASS BreedableToolTests.Search_AppliesToNewRuns 
+PASS BreedableToolTests.Run_IsLoadingUntilEveryCardIsShown 
+PASS BreedableToolTests.Run_NewerRunReplacesOneStillLoading 
+PASS BreedableToolTests.Run_ItemsAreSafeToConvertToString 
+PASS BreedingGraphAttackInstructionTests.GraphAssignsNormalizedParentLoadoutsAndChildInstructions 
+PASS BreedingGraphAttackInstructionTests.IntermediateUsesItsDownstreamLoadoutAndSpecialCakesAreAggregated 
+PASS BreedingGraphAttackInstructionTests.TerminalOwnedPalUsesTargetAttacksAndSurgeryParentReceivesLoadout 
+PASS BreedingGraphAttackInstructionTests.WildPalEquipsItsLevelOneLearnedAttacks 
+PASS BreedingGraphAttackInstructionTests.SpecialCakeColumnCollapsesOnlyWhenEveryResultUsesNone 
+PASS BreedingGraphLevelTests.TrainingDescriptionsSurviveResultRoundTripAndGenderCopies 
+PASS BreedingGraphLevelTests.WildLevelDependsOnInstructedAttackAndClearsForAnyAttack 
+PASS BreedingGraphLevelTests.EdgeAttachmentsExcludeBadgeHeight 
+PASS BreedingGraphLevelTests.LevelBadgeAlignsWithMainBodyAndCollapsesWithoutAttackTargets 
+PASS PalInstanceIdentityTests.WorldReaderAndInspectorKeepBothPalsWithTheSameBareGuid 
+PASS PalInstanceIdentityTests.InspectorInfersNativeContainerOwnerOnlyFromPalsConfirmedByRawSlots 
+PASS PalInstanceIdentityTests.SnapshotsPreserveKnownIdsAndKeepLegacyIdsUnknown 
+PASS PalSpecifierAttackTests.AttackSlotsProduceRequiredAttacks 
+PASS PalSpecifierAttackTests.RequiredAttacksRoundTripThroughTargetJson 
+PASS PalSpecifierAttackTests.NullGapsAndDuplicateSlotsNormalizeForTheModel 
+PASS PalSpecifierAttackTests.SingleAttackTargetJsonPopulatesTheFirstSlot 
+PASS PalSpecifierAttackTests.ImportedTargetsWithMoreThanSixAttacksAreRejected 
+PASS PalSpecifierAttackTests.RandomAttackRoundTripsThroughTargetDto 
+PASS PalSpecifierAttackTests.MaterializedParentLoadoutsFollowNormalizedParentOrder 
+PASS PalSpecifierAttackTests.NoAttackResultDisplayKeepsCakeCountAsTotalEggs 
+PASS ParentCombosToolTests.Run_NoChildHasNoGroups 
+PASS ParentCombosToolTests.Child_GroupsCardsByOwnedParents 
+PASS ParentCombosToolTests.Clear_DropsTheCards 
+PASS ParentCombosToolTests.ShowIVs_IsOffByDefault 
+PASS ParentCombosToolTests.OnSelected_ClearsChildAndKeepsSort 
+PASS ParentCombosToolTests.Child_ReadyCardShowsOwnedParentsAndChildIVs 
+PASS ParentCombosToolTests.Child_MarksParentWhichNeedsReverser 
+PASS ParentCombosToolTests.Child_ParentsAreInAlphabeticalOrder 
+PASS ParentCombosToolTests.Child_MissingParentHasHint 
+PASS ParentCombosToolTests.Child_SelfOnlyParentHasCatchOnlyHint 
+PASS ParentCombosToolTests.SelectedSort_PhilanthropistPicksPhilanthropistPals 
+PASS ParentCombosToolTests.ChildOptions_LeaveOutHiddenVariants 
+PASS ParentCombosToolTests.Child_IsLoadingUntilEveryCardIsShown 
+PASS ParentCombosToolTests.Child_NewChildReplacesOneStillLoading 
+PASS ParentCombosToolTests.Sorted_HighestIVsPutsUnreachableLast 
+PASS ParentCombosToolTests.Sorted_ByName 
+PASS ParentCombosToolTests.Sorted_SingleStatThenAverage 
+PASS ParentCombosToolTests.Sorted_MostPhilanthropistThenAverage 
+PASS PassiveSkillAvailabilityTests.OwnedPassiveMustBeWithinBreedingStepLimit 
+PASS PassiveSkillAvailabilityTests.OwnedPassiveOnIncompatiblePalUsesSameTypeWarning 
+PASS PassiveSkillAvailabilityTests.SameTypeTargetUsesSameTypeWarningWithoutOwnedCarrier 
+PASS PassiveSkillAvailabilityTests.WildPassiveHonorsWildLimitAndAllowedSpecies 
+PASS PassiveSkillAvailabilityTests.SurgeryPassiveHonorsAllowedListAndGoldLimit 
+PASS PassiveSkillAvailabilityTests.RelevantSettingChangeRecomputesAvailability 
+PASS PassiveSkillAvailabilityTests.NewTargetShowsWarningsBeforePalSelectionAndRecomputesAfterward 
+PASS PassiveSkillIconTests.RankIconsArePreRenderedFrozenBitmaps 
+PASS PersistenceTests.RefreshingCachedSaveUpdatesContainerGuild 
+PASS PersistenceTests.FreshStorageReceivesCurrentManifest 
+PASS PersistenceTests.LegacyStorageMigratesBeforeManifestCommit 
+PASS PersistenceTests.MigrationRetryKeepsTheSnapshotFromBeforeTheFirstStep 
+PASS PersistenceTests.MigrationBackupUsesTheFirstAvailableNumber 
+PASS PersistenceTests.BackupFailureLeavesTheDataAndManifestUntouched 
+PASS PersistenceTests.CurrentSettingsRequireEveryField 
+PASS PersistenceTests.FutureStorageIsRejectedWithoutChangingFiles 
+PASS PersistenceTests.LegacyTargetAndResultAliasesNormalizeToCurrentDtos 
+PASS PersistenceTests.LegacyTargetFilesAreMigratedBeforeCurrentManifest 
+PASS PersistenceTests.LegacyPalIdentitiesUseInternalNamesAndCurrentDatabaseIds 
+PASS PersistenceTests.TargetIndexInvalidEntriesAreSanitizedInOrder 
+PASS PersistenceTests.V1SettingsReceiveFrozenDisposableImplantsWithoutCurrentReader 
+PASS PersistenceTests.LegacyCustomizationsNormalizeToCurrentDto 
+PASS PersistenceTests.VersionThreeDocumentsGainAttackInheritanceFields 
+PASS PersistenceTests.LegacyAttackSettingsAndTargetsSurviveFormalization 
+PASS PersistenceTests.LegacyTargetIdCannotEscapeTheTargetsDirectory 
+PASS PersistenceTests.EveryProductionPalReferenceVariantRoundTrips 
+PASS PersistenceTests.OwnedPalResultRoundTripPreservesRealSaveLocation 
+PASS PersistenceTests.PalInstanceSnapshotRoundTripPreservesRank 
+PASS PersistenceTests.CustomPalsDefaultToRankOne 
+PASS PersistenceTests.VersionSixMigratesRankOnCustomPalsAndNestedResults 
+PASS PersistenceTests.SavedResultsDeferGraphsAndPreserveSelectionAndCheckmarks 
+PASS PersistenceTests.DeferredGraphFailurePreservesSavedCheckmarksUntilRefresh 
+PASS PersistenceTests.CustomContentsUseTheirOwningContainerLocation 
+PASS PersistenceTests.VersionFiveMigratesLevelRequirementsOnEveryNestedReference 
+PASS PersistenceTests.PassiveCakePolicyMigrationPreservesExistingChoices 6 
+PASS PersistenceTests.PassiveCakePolicyMigrationPreservesExistingChoices 6 False
+PASS PersistenceTests.PassiveCakePolicyMigrationPreservesExistingChoices 6 True
+PASS PersistenceTests.PassiveCakePolicyMigrationPreservesExistingChoices 7 
+PASS PersistenceTests.PassiveCakePolicyMigrationPreservesExistingChoices 7 False
+PASS PersistenceTests.PassiveCakePolicyMigrationPreservesExistingChoices 7 True
+PASS PersistenceTests.VersionNineAddsWildGoldChikipiBanOnce False
+PASS PersistenceTests.VersionNineAddsWildGoldChikipiBanOnce True
+PASS PersistenceTests.VersionEightRemovesOnlyLegacyPalInstanceIds 
+PASS SolverResultSimplificationTests.SimplificationPreservesSlowSpecialCakeSavingOptionsWithinTheCakeLimit 
+PASS SolverResultSimplificationTests.CakeLimitKeepsExactlyTwiceTheFastestPathsCount 
+PASS SolverResultSimplificationTests.CakeLimitUsesTheFastestPathInsteadOfTheCheapest 
+PASS SolverResultSimplificationTests.CakeLimitPrunesAcrossDifferentStepCounts 
+PASS SolverResultSimplificationTests.DifferentFinalPassivesHaveIndependentCakeLimits 
+PASS SolverResultSimplificationTests.TiedFastestPathsUseTheLowerCakeCountRegardlessOfOrder False
+PASS SolverResultSimplificationTests.TiedFastestPathsUseTheLowerCakeCountRegardlessOfOrder True
+PASS SolverResultSimplificationTests.ZeroCakeFastestPathExcludesCakeUsingAlternatives 
+PASS SolverResultSimplificationTests.DoublingCakeLimitDoesNotOverflow 
+PASS SolverResultSimplificationTests.TimeCutoffStillAppliesWithinTheCakeLimit 
+PASS SolverResultSimplificationTests.EmptyResultsRemainEmpty 
+PASS SolverResultSimplificationTests.CachedLocationGroupingMatchesAncestryWalk 
+PASS SolverResultSimplificationTests.BulkGroupingKeepsFirstSeenOrderWhenDeduplicating 
+PASS SolverResultSimplificationTests.InactiveProfilesRemainInTheZeroCakeGroup 
+PASS SolverToolMenuTests.Tools_EmptyByDefault 
+PASS SolverToolMenuTests.OpenTool_OpensTool 
+PASS SolverToolMenuTests.SetTools_Null_ClearsTools 
+PASS SolverToolMenuTests.SetTools_NotifiesTheMenu 
+PASS SolverToolWindowTests.EachWindowCopiesCurrentSolverSettings 
+PASS SpecialCakePersistenceTests.FinalizedOutcomeRoundTripsThroughExistingFields Baseline True
+PASS SpecialCakePersistenceTests.FinalizedOutcomeRoundTripsThroughExistingFields Normal True
+PASS SpecialCakePersistenceTests.FinalizedOutcomeRoundTripsThroughExistingFields InheritAll True
+PASS SpecialCakePersistenceTests.FinalizedOutcomeRoundTripsThroughExistingFields InheritAll False
+PASS SpecialCakeSettingsTests.PassiveCakeUseIsDisabledByDefault 
+PASS SpecialCakeSettingsTests.CheckboxPolicySurvivesApplicationSettingsAndResultSnapshots False
+PASS SpecialCakeSettingsTests.CheckboxPolicySurvivesApplicationSettingsAndResultSnapshots True
+PASS StackPanelExtensionsTests.SpacingFollowsGeneratedItems 
+PASS UILayoutValidationTests.WindowPlacementRejectsObsoleteAndInvalidBounds 
+PASS UILayoutValidationTests.GridLengthsRejectChangedStructure 
+PASS UILayoutValidationTests.GridLengthsShrinkPixelsToPreserveMinimums 
+PASS UILayoutValidationTests.GridLengthsFallBackWhenMinimumsCannotFit 
+PASS UILayoutValidationTests.GridLengthsRejectNonFiniteValues 
+PASS WeblinkTests.UriSupportsXamlBindingAndHyperlinkStyle 
+145 passed, 0 failed

@@ -1,0 +1,11 @@
+<Project>
+ <PropertyGroup>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <DisableFody>true</DisableFody>
+    <NuGetAudit>false</NuGetAudit>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <DefineConstants Condition="'$(MeadowQA)'=='true'">$(DefineConstants);MEADOW_QA</DefineConstants>
+    <Optimize Condition="'$(Configuration)'=='Release_NoBundle'">true</Optimize>
+ </PropertyGroup>
+</Project>

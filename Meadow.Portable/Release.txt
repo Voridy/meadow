@@ -1,0 +1,94 @@
+PalCalc  /  Meadow 9.6
+Windows x64  ·  27 December 2026  ·  Unofficial portable edition
+
+Based on PalCalc by Tyler Camp and contributors
+https://github.com/tylercamp/palcalc/tree/v1.23.2
+
+AI authorship
+
+OpenAI ChatGPT and Codex wrote every Meadow-specific code change.
+No human wrote or edited those changes by hand. Voridy supplied the
+prompts, tried builds and reported problems. AI wrote Meadow's tests,
+documentation and build workflow too. Original PalCalc and third-party
+work are credited in CREDITS.txt.
+
+For GitHub builds, compare the commit and run in Test-results.txt with
+the Actions run that supplied your ZIP. The exact inputs are in Source.zip.
+
+Getting started
+
+1. Extract the entire ZIP to a new writable folder. Keep App, Notices
+   and the text files next to Meadow.exe. Source.zip can stay zipped.
+2. Open Meadow.exe. If the outer launcher cannot find .NET Framework 4.8,
+   start App\Meadow.exe directly. The .NET desktop runtime is bundled.
+   Some saves require the Microsoft Visual C++ x64 runtime.
+3. Choose Explore offline to plan by species. To work from your own Pals,
+   use Local Files to select Level.sav and the matching Players folder.
+4. Open Work optimizer. Select All species, My Pals current or My Pals
+   projected. Use Build a crew when you need a specific number of seats.
+
+Upgrading from 9.4 or 9.5
+
+Keep your old copy. Close both versions and copy the old App\data folder
+into the new App folder before first launch. Include App\meadow.defaults
+and App\meadow.order if present. Leave old program files, logs, caches
+and the rest of the installation behind. No personal world or profile
+is bundled. This is an unsigned Windows 10 1809+ or Windows 11 x64 build.
+
+If a profile needs repair, Meadow makes a dated backup before offering
+to recover it. No opens the profile read-only. Close Meadow before
+restoring any .previous or .damaged-* file. Keep the original folder.
+
+9.6 takes Pals away on expedition out of worker and helper choices.
+Four-star estimates use the 1.1 reference tables. Only actual upgrades
+in your game can confirm the precise levels. Alpha HP and extended
+Mining are adjustable estimates. See Notices\Changes-9.6.txt.
+
+The worker model
+
+* Fresh profiles start with Mozzarina Hamburgers, timed effects, 3% of
+  satiety per working minute, 12 seconds per food trip and 20 seconds
+  per 40 SAN. These are editable estimates. Existing meals are retained.
+* Set your measured hunger and travel under Timing and base conditions.
+  Use Calibrate from a timed trial to enter working seconds, capacity,
+  lost nutrition and SAN. A custom appetite rate from 9.4 stays available.
+* Compare actual work minutes, buff coverage, meals, feed trips, recovery
+  and time asleep. Switch Time food effects off to compare continuous buffs.
+  The two forecasts can favor different workers.
+* In Crop cycle mark any specialist already providing yield or growth
+  when choosing a single extra worker. A crew uses the Pals it deploys.
+* Under Facility context, distinguish a Cold Food Box from machine cooling
+  and Ancient Clinic duty from crafting medicine. Check both roles on
+  paired stations. Use Partner settings to compare job buildings, base
+  helpers, SAN effects and alternative station skill assumptions.
+* Enter distances, handling time and stack size for Transporting. Use the
+  product picker for Ranching. Mixed ranch rankings compare cycle speed.
+* The support planner tests working partners and support-only seats.
+  A crew can try the two jellies on Watering or Prunelia with Lullu
+  on the same crop base. Owned individuals cannot fill two assignments.
+
+Where to find more
+
+Notices\Changes-9.6.txt           Profile recovery and accuracy changes
+Reports\Stability.txt            Regression results from this build
+
+Reports\Worker-rankings.csv       All 763 entries and comparative scenarios
+Reports\Worker-scenarios.csv      Leaders by condition and primary ranch drop
+Notices\Changes-9.5.txt           Formulas, assumptions and migration notes
+Test-results.txt                 Checks run on this release and limits
+CREDITS.txt                      People, projects and sources
+LICENSE.txt                      Terms by component and PalCalc MIT notice
+Notices\Libraries\INDEX.txt       Package versions, authors and notices
+Reports\Component-inventory.csv   Hashes for the Windows binaries
+Notices\Native\README.txt         Native source and build instructions
+Source.zip                       Source tree with Meadow.Portable build notes
+Notices\History\README-9.4.txt    Previous user guide and feature history
+
+Settings and Data Center both open the offline Credits and licenses viewer.
+Read the terms before distributing any part of this package. PalSphere
+catalog data is supplied for non-commercial use under its license.
+https://palsphere.app
+
+Meadow builds on PalCalc by Tyler Camp and contributors. This is an
+independent revision with no claim of endorsement by the upstream project
+or Pocketpair. No telemetry or automatic update service was added.
