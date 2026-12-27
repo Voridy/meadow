@@ -1,0 +1,75 @@
+MEADOW 9.5    /    Sources and adaptations
+
+CREDITS.txt lists the people and projects behind this build. LICENSE.txt
+and Notices/Libraries/INDEX.txt identify the original terms. This file
+links each planning assumption to its reference or test.
+
+Worker forecasts
+
+The local roster comes from the PalCalc v29 database and the bundled
+Fieldbook. The latter incorporates PalSphere data under the terms at
+https://palsphere.app/about#data-license. Its source notes, map credits
+and adaptations are in Notices/Fieldbook.txt. Existing building, partner
+and tier references for all twelve jobs are in Notices/Planning.txt.
+
+PalDB work tables, partner skills and food effects
+https://paldb.cc/en/Kindling
+https://paldb.cc/en/Gathering
+https://paldb.cc/en/Transporting
+https://paldb.cc/en/Mozzarina_Hamburger
+https://paldb.cc/en/Prunelia
+https://paldb.cc/en/Lullu
+https://paldb.cc/en/Sekhmet
+https://paldb.cc/Cutthroat_Sun_Snuffer_Sekhmet
+https://paldb.cc/en/Ancient_Workbench
+https://paldb.cc/en/Ancient_Kitchen
+https://paldb.cc/en/Ancient_Furnace
+https://paldb.cc/en/Ancient_Power_Generator
+
+Hunger estimates and meal timing
+https://palworld.wiki.gg/wiki/Hunger
+https://www.reddit.com/r/Palworld/comments/1e1bk4y/
+https://www.reddit.com/r/Palworld/comments/1yqwgmn/
+The 3% rate is an editable community estimate. The 4.5% rate is a
+sensitivity test. The 12-second food trip and reference cycle are
+planning assumptions. No server save or live telemetry was used.
+
+Crop growth, station tests, medical duty and transport
+https://www.palmods.gg/blog/palworld-lullu-prunelia-crop-bottleneck
+https://www.reddit.com/r/Palworld/comments/1ytuh4i/
+https://www.reddit.com/r/Palworld/comments/1ycmldk/
+https://www.reddit.com/r/PalworldGuide/comments/1vblaov/
+Treat community observations as version-sensitive. Measured reach
+savings default to zero. The 5 m case is an example only.
+
+Earlier research retained with the release
+
+Notices/Fieldbook.txt covers the catalog, map projection, drops,
+wiki contributions and modifications. Notices/Planning.txt preserves
+the older planning assumptions and job-by-job sources. Notices/Strategy.txt
+and Notices/Changes-9.0.txt cover combat, encounters, expeditions, chest
+pools and related references. Notices/Changes-9.4.txt covers compatibility,
+passive skills and Trust. For current worker behavior, use
+Notices/Changes-9.5.txt. Earlier worker defaults are historical.
+
+Attribution of icon files
+
+folder.png    Open icons by Smashicons on Flaticon
+https://www.flaticon.com/free-icons/open
+delete.png    Stop icons by Alfredo Hernandez on Flaticon
+https://www.flaticon.com/free-icons/stop
+Original links and markup are preserved in Notices/Libraries/Icons-original.txt.
+The original entry for the error icon gave no author. No attribution was guessed.
+
+Software and license provenance
+
+The PalCalc About window supplies historical author, tooling, translation
+and dependency references. The tag used for the source comparison is
+https://github.com/tylercamp/palcalc/tree/v1.23.2
+
+Direct runtime references and component versions come from
+App/PalCalc.UI.deps.json, the distributed binaries and the original
+packages. Reports/Component-inventory.csv distinguishes matched packages,
+retained binaries and the newly compiled desktop. Dependency sources and
+licenses are indexed in Notices/Libraries/INDEX.txt. Native source versions
+and hashes appear in Notices/Native/README.txt.

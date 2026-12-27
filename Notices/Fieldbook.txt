@@ -1,0 +1,62 @@
+Meadow field guide 4.5   /   December 23, 2026
+================================================
+
+Unofficial community tool for personal, non-commercial use. Palworld, its
+characters, names and game artwork belong to Pocketpair, Inc. This package
+does not imply sponsorship or endorsement by the game developers or
+the data projects. Retain the credits and included license files.
+
+Data and art sources
+
+PalSphere, https://palsphere.app
+https://github.com/palsphere/palsphere-data
+https://palsphere.app/about#data-license
+English Palworld 1.1 catalog. Species and partner skills, item variants,
+crafting materials, active and passive skill data. The supplied license
+is in PalSphere-license.md. Personal and educational non-commercial use.
+The original game rights are separate.
+
+Pal Atlas, Ryexha and JenAri
+https://github.com/Nifrendil/pal-atlas
+Maps, POI and habitat zones. See PalAtlas-license.txt. Backgrounds were
+converted to JPEG. The two regional coordinate bounds and the PalCalc
+world-coordinate conversion drive the viewer. Duplicate IDs are made
+unique for bookmarks. This viewer does not require the game to be running.
+
+PalCalc, tylercamp and contributors
+https://github.com/tylercamp/palcalc
+See LICENSE.txt and REFERENCES.txt in the release directory. Meadow uses
+the included v29 catalog for roster identities, stats, work attributes,
+skill details, breeding calculations and portrait resources. Some images
+and game data retain their original owners' rights.
+
+helios57, https://github.com/helios57/palworld
+Pal drop associations derived from the combat reference. See the bundled
+Helios-license.txt. Associations can be incomplete or version-dependent.
+Support in a table does not imply a guaranteed drop.
+
+Supplementary facts, acquired December 23, 2026
+Palworld Wiki contributors
+https://palworld.wiki.gg/wiki/Bounty_Targets
+https://palworld.wiki.gg/wiki/Vigilante_Bounty_Officer
+https://palworld.wiki.gg/wiki/Treasure_Chest
+https://palworld.wiki.gg/wiki/Flour
+https://palworld.wiki.gg/wiki/Astralym
+https://palworld.wiki.gg/wiki/Palworld_Wiki:Copyrights
+https://creativecommons.org/licenses/by-sa/4.0/
+Bounty names were matched to token counts and reward costs. Location
+notes and station assignments were condensed or corrected. Any adapted
+wiki text remains under CC BY-SA 4.0 except where marked otherwise.
+Imported wiki articles keep title and source revision when supplied.
+Formatting is simplified, with many templates, citations and images
+removed. Use the original article history for individual contributors.
+The original Meadow guides are independent notes, not a wiki export.
+
+Additional references
+https://paldb.cc/Gumoss
+https://www.palmods.gg/blog/palworld-golden-chikipi-golden-egg
+Special form identification and ranch product. Item values in the pack
+are internal base values. Sale rates can differ.
+
+No user world, player list, inventory or API contact is distributed here.
+No login or server is required for the bundled guide.

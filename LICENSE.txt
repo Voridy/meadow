@@ -1,0 +1,55 @@
+MEADOW 9.5    /    Licensing by component
+27 December 2026
+
+PalCalc code
+
+The original PalCalc license is reproduced below exactly as supplied.
+An unmodified copy is also in Notices/Libraries/PalCalc-MIT.txt. Preserve
+the copyright and permission notice with copies or substantial portions
+of the PalCalc software.
+
+Meadow changes
+
+Meadow is an unofficial modification. This revision preserves the upstream
+permissions for PalCalc. This file grants no new blanket license for the
+complete bundle and makes no transfer of ownership. Confirm the terms for
+independent contributions before incorporating them into another release.
+
+Data, game assets and documentation
+
+PalSphere's compilation has separate credit, link and non-commercial terms.
+See https://palsphere.app and Notices/PalSphere-license.md. For commercial
+use of that compilation, obtain permission under those terms. The Pal Atlas
+and helios57 notices are included in Notices. The Pal Studio provenance and
+license are in Notices/Changes-9.4.txt and Notices/PalStudio-license.txt.
+
+Palworld names, images and assets remain subject to the rights of Pocketpair,
+Inc. and other relevant rights holders. The code license does not grant
+those rights. Applicable adapted Palworld Wiki text remains CC BY-SA 4.0.
+See Notices/Fieldbook.txt for changes, sources and author histories.
+
+Third-party software
+
+The runtime, native decompressor, UI controls and other components have
+their own terms. See Notices/Libraries/INDEX.txt and the original documents
+it identifies. The ooz source includes GPL-3.0-or-later notices. The source
+and its pinned dependency are in Notices/Native. See the component licenses
+when copying, modifying, linking or conveying these materials.
+
+Release scope
+
+This portable build is prepared for personal, non-commercial use and
+private technical evaluation. Credits alone cannot establish clearance
+to republish the bundle. Review the actual code, game assets, data terms
+and compatibility of the licenses for any proposed redistribution.
+
+Original PalCalc MIT notice
+==========================
+
+Copyright 2024, Tyler Camp
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

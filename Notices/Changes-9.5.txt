@@ -1,0 +1,162 @@
+MEADOW 9.5    /    Worker calculations
+27 December 2026    /    Palworld 1.1 catalog
+
+This replaces the earlier work comparison defaults. Results estimate
+steady production with a queue available. They do not predict exact
+server output. Use the same food, path and station on each side of a test.
+
+Reading the rankings
+
+Min/Max compares output at the effective level, then movement and natural
+level. A job cannot exceed level 10. A bonus book or helper beyond the cap
+adds no output. Min/Max off puts natural level first. All species and the
+projected roster use recommended passives. Current roster uses actual traits,
+ranks and upgrades from the selected Pals. The build suggestions remain
+visible in current mode. Early star allocations are estimates.
+
+The default all-species target is 4 stars, up to 10 additional books per
+worker, 20 work souls and Trust 10. The default work multiplier includes
+10% per star and up to 60% from souls. The separate Trust coefficient is
+zero until measured. Night occupies 25% of the schedule. Natural night
+operation and a night passive both give full coverage, without stacking.
+
+Scores use different units by role. The relative grade of 100 means the
+best modeled score for that job, product selection and scenario. Treat a
+gap of 1% or less as a practical tie. The detailed calculations still use
+unrounded numbers. Compact size breaks coverage ties before movement when
+the option is selected. A filter never changes a Pal's underlying rank.
+
+Food and time
+
+Mozzarina Hamburger restores up to 162 nutrition and 20 SAN. Its +50%
+work speed and 25% reduction in SAN loss last 600 seconds. One food
+effect applies at a time. Timed effects are enabled by default.
+
+1. A worker eats at half capacity. Count only the nutrition that fits.
+   A 280-point worker can refill 140 points with one burger. A 600-point
+   worker can use the full 162 points.
+2. Default baseline consumption is 3% of maximum satiety per working
+   minute. Choose fixed points per minute or the earlier appetite-bar
+   method under Timing and base conditions. A timed trial with a known
+   maximum converts measured loss to each rate. Trait hunger percentages
+   add within the trait group. The selected base modifier applies separately.
+3. For a meal that slows hunger, apply that resistance only while the
+   timer lasts. Use full drain for the remaining interval. The food timer
+   starts on return. Travel and rest do not consume hunger in this estimate.
+   Food coverage is the smaller of one and duration divided by work time
+   between meals. Zero drain means no repeat meals and no sustained timed
+   buff. Continuous mode supplies the effect throughout the working period.
+4. Compute visits per working hour. Each visit costs 12 seconds by default.
+   Start at 80 SAN loss per working hour. Apply traits, partner relief,
+   local relief and the covered share of the food effect. Subtract SAN
+   restored by meals. Charge 20 seconds per 40 remaining SAN. This averages
+   recovery and can overstate the value of a meal taken near full SAN.
+5. Divide the awake portion of the hour by one plus downtime per working
+   hour expressed in hours. Scale meals, recovery and travel to wall time.
+   Active seconds plus food trips, recovery and sleep total 3,600 seconds.
+
+Change the measured rates if service duty, raid pauses, blocked paths or
+server settings affect your base. A short uninterrupted batch can behave
+like the continuous comparison. The model does not simulate the timing
+of an individual meal or the first minute after a queue starts.
+
+Kindling comparison at the default settings
+
+Majex works for 9.00 minutes per burger. Loomen works for 10.19 minutes
+and Wixen Noct for 16.67. Timed coverage is 100%, 98.15% and 60%.
+The default model places Majex about 14.3% above Wixen Noct, with Loomen
+within 0.4% of Majex. With uniform full coverage Wixen Noct moves ahead
+of both. With the SAN term disabled the timed gains are about 14.2% for
+Majex and 13.8% for Loomen. These differences come from shared calculations.
+
+Use Reports/Worker-rankings.csv for all 761 eligible catalog job matches
+and two additional Alpha Sekhmet projections. Each row includes the timed
+build, a continuous comparison, a 4.5% drain test and a solo comparison.
+Reports/Worker-scenarios.csv lists leading builds by setting and product.
+Each alternate profile selects its own passives. The in-app same-build
+comparison holds passives fixed to isolate the food change.
+
+Job and facility adjustments
+
+* Kindling, Watering, Electricity, Handiwork, Lumbering, Mining, Medicine
+  and machine Cooling use tier power, work speed, active time and applicable
+  partner or station effects. Planting and Gathering report the raw work
+  index as well as the crop estimate. Tier tables and speed inputs are in
+  WorkEngine.cs. The optional +20% job building applies once to its role.
+  Keep that bonus out of the manual work boost. There is no building factor
+  for transport, ranching or coverage.
+* Jellroy and Jelliette need each other. Each worker's own stars determine
+  its Watering bonus, up to 120%. An unpaired waterer receives no pair
+  bonus. Anubis gains up to 40% with Sekhmet present. Alpha and regular
+  Sekhmet have separate personal workshop skills. Ribbuny Botan specializes
+  in weapon production. Station skill and passive percentages add by default
+  on fresh profiles for Handiwork and Mining. Switch to multiplication for
+  comparison. The 4-star Alpha extension beyond workshops is reported and
+  can be disabled. Personal station skills survive the base bonus switch.
+* The Ancient Kitchen needs separate Kindling and Handiwork 6+ assignments.
+  Both use its modeled 6x factor. The Ancient Workbench needs Handiwork and
+  Medicine 6+. The Ancient Furnace needs Kindling and Cooling 6+. The Ancient
+  Power Generator needs Electricity 6+ with Watering available at any level.
+  Each requirement is checked after helpers. Crew warnings assume matching
+  pairs except for the generator. Individual role scores cannot determine
+  the speed of a multi-stage batch on their own.
+* For a dedicated Ancient Clinic or Cold Food Box use tier times attendance.
+  Extra crafting speed earns no coverage. Clinic duty assumes zero SAN drain
+  unless enabled. These are availability proxies. They do not model individual
+  treatments or spoilage. Disable conflicting jobs in the game.
+
+Crops and helpers
+
+* Prunelia adds up to 35% harvest yield. Lullu adds up to 70% growth speed.
+  Both apply once to a crop cycle, whether the specialist plants or gathers.
+  In single-role mode check the specialists already present to score an
+  additional Pal. In crew mode actual assignments determine the bonuses.
+  The Base Pal Bonuses switch controls these effects. A separately supplied
+  specialist must also exist in an owned roster.
+* The reference rate R uses level 10, +245% passive speed, four stars,
+  maximum configured soul bonus, full food effect and the same station.
+  For growth share g, active work index W and growth bonus b, the relative
+  duration is (1 − g) × R/W + g/(1 + b). Multiply R by the yield factor
+  and divide by that duration. Gathering also scales by (level + 1)/11,
+  normalized to level 10. The default g is 50%. Use zero for a work-only
+  bottleneck. This is a single-stage comparison with growth, without
+  concurrent queue simulation. Do not sum planting and gathering indices.
+* Woolipop or Woolipop Terra can lower hunger. Less frequent meals can
+  shorten buff coverage. Shroomer Noct can reduce allied SAN drain. Enable
+  these options to compare. Where only endpoints are known, intermediate
+  partner strengths are interpolated. Duplicate providers do not stack.
+* The crew planner matches owned individuals once. It checks feasible
+  support sets, tests specialists as active workers, and re-evaluates
+  the resulting team. Allocation is iterative and may miss the global
+  optimum. Species plans can repeat a species. Production uses the manual
+  food rate for support-only seats.
+
+Transport and ranching
+
+* Transport uses empty Run and loaded Transport speeds, converted from
+  cm/s. The default example travels 15 m each way with two seconds of
+  handling. Delivery per minute is 60 times attendance times the smaller
+  of carry capacity and available stack, divided by trip seconds. Work
+  Speed does not increase the load. Uptime mode ranks load times attendance
+  and shows throughput separately. Alpha Eidrolon's extra reach is zero
+  until measured. Enter the distance saved on each leg. A positive value
+  adds the separate Alpha projection. Include detours in actual distances.
+* Thirty ranch producers are grouped by 21 primary products. Ranch scores
+  compare cycle speed for the selected output. The mixed list ignores
+  item value and random loot quantities. Vixy is shown with mixed loot.
+  Dumud Gild can also find coins. Level passives stop helping at level 10.
+
+Preferences from earlier releases
+
+The desktop preserves the selected meal and saved options. A profile with
+the old default of 75 points per hunger icon per hour adopts timed effects
+and percentage drain. A custom appetite rate keeps the earlier model.
+A saved 40-second recovery default moves to 20. Existing stacking choices
+are retained. These defaults remain editable.
+
+Validation and source files
+
+See Test-results.txt for checks executed against this release, REFERENCES.txt
+for study links and CREDITS.txt for attribution. The package includes the
+source and a read-only credits viewer in Settings and Data Center. Existing
+upstream applications and licenses retain their own authors and terms.

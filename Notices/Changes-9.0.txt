@@ -1,0 +1,170 @@
+﻿Meadow 9.0    /    Data provenance and modeling notes
+December 23, 2026
+
+This addendum supersedes the older model notes where they differ.
+Meadow is an unofficial, local community tool. Prior license files and
+credits remain in this folder. Game data belongs to Pocketpair. The
+included reference snapshots are for personal non-commercial use.
+
+Updates and offline reading   /   12–13, 27
+
+PalSphere, https://palsphere.app/data
+https://github.com/palsphere/palsphere-data
+The optional public check reads the manifest at
+https://palsphere.app/data/v1/manifest.json and only requests newer,
+matching sphere-data/v1, game 1.1 datasets. It updates compatible stats,
+moves and recipe quantities for known records. New species, solver rules,
+recipe identities and curated overrides still require a compatible edition.
+Automated checks run at application launch at most daily when enabled.
+A custom URL must serve a complete .meadow pack or a matching delta.
+The application supplies no remote hosting. Only trust known publishers.
+Checksums check integrity, without authenticating a publisher.
+
+Schema 1 now accepts strategy.json in the manifest. It holds Expeditions,
+Progress and Trades. A patch that omits that part keeps the prior one.
+For a full older pack the built-in strategy reference is the fallback.
+After installation, restart. Roll back returns to the prior installed
+snapshot. No executable updates are performed by the data check.
+
+The built-in guide index expands merchants, stations, progress markers,
+expeditions, work roles and regional chest sources. Its text is assembled
+locally. The application does not include a copy of wiki.gg. Optional
+MediaWiki import supports plain and gzip XML. It extracts readable
+main-namespace articles and simplifies formatting. Templates, images,
+scripts, dynamic tables and layout cannot be reconstructed reliably.
+Article bylines retain the source and revision when available.
+https://palworld.wiki.gg/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Travel, loot and acquisition   /   14–16
+
+Habitat windows use species rules from the 1.1 spawn reference
+https://www.palworld.tools/spawn-conditions
+The reference distinguishes night-only species and mixed regional
+schedules. Common habitats outside these groups use the all-day
+classification. Two named night-only Alphas are handled separately.
+The app leaves mixed schedules open for local observations. These
+are spawn windows. A Pal's base sleep schedule is a separate property.
+
+Movement costs combine horizontal and vertical meters where heights
+exist. Flying time is at least the climb or descent time. A recharge
+applies between full flight intervals, with a fresh meter on departure.
+Wait time depends on arrival relative to the specified day cycle. The
+timed greedy search avoids reordering the stops after time windows have
+been applied. Untimed routes also try segment reversals. All distances
+are direct estimates. Solid terrain, navigation meshes, weather, hostile
+zones and server-specific respawns are outside the model.
+
+Regional chest associations link item IDs with possible regional pools.
+Spawner classes and oil-rig coordinate clusters determine candidate
+locations. A region can contain several grades. Empty or ambiguous
+markers are never reported as confirmed item drops. World rolls are
+independent of a stored observation. The included atlas has incomplete
+coverage of unusual chests and randomized loot.
+Reference pool membership from OP.GG, https://op.gg/palworld/chests
+https://op.gg/palworld/chests/grassland-chest
+https://op.gg/palworld/chests/grassland-chest-ii
+https://op.gg/palworld/chests/forest-chest
+https://op.gg/palworld/chests/forest-chest-ii
+https://op.gg/palworld/chests/desert-chest
+https://op.gg/palworld/chests/desert-chest-ii
+https://op.gg/palworld/chests/snowfield-chest
+https://op.gg/palworld/chests/snowfield-chest-ii
+https://op.gg/palworld/chests/volcano-chest
+https://op.gg/palworld/chests/volcano-chest-ii
+https://op.gg/palworld/chests/sakurajima-chest
+https://op.gg/palworld/chests/feybreak-chest
+https://op.gg/palworld/chests/feybreak-chest-ii
+https://op.gg/palworld/chests/sunreach-chest
+https://op.gg/palworld/chests/world-tree-chest
+https://op.gg/palworld/chests/elemental-chest-forest
+https://op.gg/palworld/chests/elemental-chest-desert
+https://op.gg/palworld/chests/elemental-chest-sakurajima
+https://op.gg/palworld/chests/elemental-chest-sky-island
+https://op.gg/palworld/chests/small-oil-rig-chest
+https://op.gg/palworld/chests/small-oil-rig-goal-chest
+https://op.gg/palworld/chests/oil-rig-chest
+https://op.gg/palworld/chests/oil-rig-goal-chest
+https://op.gg/palworld/chests/large-oil-rig-chest
+
+Normal drop links for Petallia Ignis, Snock Terra and Flower Gumoss
+https://paldb.cc/en/Petallia_Ignis
+https://paldb.cc/en/Snock_Terra
+https://palworld.wiki.gg/wiki/Gumoss
+Golden Chikipi has a ranch link. No separate battle drop was assumed.
+
+Hatching, upgrades, crew, supply   /   19–22
+
+The provisional hatch model and its sources remain in Planning.txt.
+Empirical estimates use the exact logged pair, recipe, station, bonuses
+and target. The 95% Wilson interval is for the underlying success rate.
+The chance of one or more successes assumes independent comparable
+attempts. Zero observations of a target cannot establish impossibility.
+
+Rank progress is credited only when the value lies inside the current
+tier. Missing or ambiguous progress defaults to zero. The local test save
+had no partial star field. Overrides in an individual quote apply to that
+quote. The crew optimizer ranks feasible support subsets for each fixed
+assignment. Worker roles then alternate with support estimates. This
+iteration is not a proof of a globally optimal assignment. Measured
+trials should isolate one factor. Trust, meal, SAN and travel effects
+depend on the player's station and settings. Avoid counting a buff twice.
+
+Production tracks linked recipes through successive depletion times.
+When an input is empty, outside uses draw first. Consumer rates scale
+with available supply. It assumes continuous rates and no spoilage unless
+requested as an additional use. Cycles require an external input. Earlier
+flat flow totals have no reliable recipe provenance and remain independent.
+Only linked recipe lines are affected by the shortage simulation.
+
+Combat, expeditions and prices   /   23–24
+
+The eleven starting raid HP figures were cross-checked against HP scaling
+and enemy multipliers in the Pal Studio dataset. HP is the floor of 500
+plus half the level times the sum of base HP and 10, multiplied after
+rounding by the enemy HP rate. The incoming damage multiplier gives the
+guard assumption. Level, AI behavior and patch-specific mechanics remain
+subject to in-game confirmation. Timer comparisons use your own sample.
+A hypothetical damage index cannot predict a clear by itself.
+https://github.com/oMaN-Rod/palstudio/tree/main/data/json
+
+Combination search covers four distinct picks from ten core traits and
+up to two specialists chosen for the strongest attack elements. It
+compares the modeled bonuses, without guaranteeing trait availability,
+inheritance, healing, hitbox behavior or AI move selection. The timed
+rotation counts complete casts, uses cooldowns from cast start and
+prioritizes the largest ready hit. Single-target and tower deployments
+count only the lead in tower mode.
+
+Expedition samples apply only to the same area, item, firepower, time and
+reward modifiers. They override the selected drop's estimated average.
+Base drop assumptions and reward interpolation remain available for
+unmeasured combinations. Economy uses an explicit quote when entered.
+Otherwise the sale estimate is based on the chosen share of base value.
+The recipe comparison prices raw materials at their sale opportunity
+cost and lists available Gold Coin purchase alternatives.
+
+Progress and goals   /   25–26
+
+Pal Studio game IDs, verified by unique title and matching level for
+technology. Only ID mappings are distributed. The 1.1 catalog remains
+the source of display names and requirement information.
+https://github.com/oMaN-Rod/palstudio/tree/main/data/json
+Player field references
+https://github.com/oMaN-Rod/palstudio/blob/main/ps-core/src/domain/player.rs
+https://github.com/KrisCris/Palworld-Pal-Editor/blob/main/src/palworld_pal_editor/core/player_entity.py
+
+Matching player files enable additional progress evidence. Scope is the
+selected players and their visible holdings. A matching achievement
+condition provides evidence, independent of a platform's trophy state.
+Manual checks remain available for research, unknown flags and unmatched
+records. No Steam credentials or server access are needed.
+
+The queue runs the existing solver once per eligible objective. Shortest
+means the fewest breeding steps among published solutions, then estimated
+time. Solver limits still apply. The budget repeats a complete path for
+each missing target, including normal and special cakes and surgery gold.
+It may overstate repeated work if you reuse intermediates. Goals tied
+to a specific existing Pal keep their reservation. Choose a separate
+replacement plan to breed alternatives. Teaching moves and leveling
+remain separate tasks. Rerun estimates after changing the save.

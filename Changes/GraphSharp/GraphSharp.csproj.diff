@@ -1,0 +1,13 @@
+diff --git a/GraphSharp/GraphSharp.csproj b/GraphSharp/GraphSharp.csproj
+index c5c487740312256083c8f07cca3b4c61ff58c14e..8dd150e7538e33821e073897a76945c8699d36bf 100644
+--- a/GraphSharp/GraphSharp.csproj
++++ b/GraphSharp/GraphSharp.csproj
+@@ -1,7 +1,7 @@
+ <Project Sdk="Microsoft.NET.Sdk">
+ 
+   <PropertyGroup>
+-    <TargetFramework>net9.0-windows</TargetFramework>
++    <TargetFramework>net10.0-windows</TargetFramework>
+     <ImplicitUsings>enable</ImplicitUsings>
+ 	<UseWPF>true</UseWPF>
+ 	<CETCompat>false</CETCompat> <!-- https://github.com/tylercamp/palcalc/issues/85 -->

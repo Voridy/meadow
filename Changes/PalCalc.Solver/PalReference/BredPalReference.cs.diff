@@ -1,0 +1,31 @@
+diff --git a/PalCalc.Solver/PalReference/BredPalReference.cs b/PalCalc.Solver/PalReference/BredPalReference.cs
+index 40b55b2cd93615133d20ca19f06c9c53e691a0d6..31f4b2948ce36473b0f72f09f1639df4e3464cb4 100644
+--- a/PalCalc.Solver/PalReference/BredPalReference.cs
++++ b/PalCalc.Solver/PalReference/BredPalReference.cs
+@@ -48,6 +48,8 @@ namespace PalCalc.Solver.PalReference
+                 Parent2 = parent1;
+             }
+ 
++            TotalCost = Parent1.TotalCost + Parent2.TotalCost;
++            NumTotalWildPals = Parent1.NumTotalWildPals + Parent2.NumTotalWildPals;
+             TotalRequiredLevels = Parent1.TotalRequiredLevels + Parent2.TotalRequiredLevels;
+ 
+             IVs = ivs;
+@@ -150,7 +152,7 @@ namespace PalCalc.Solver.PalReference
+             }
+         }
+ 
+-        public int TotalCost => Parent1.TotalCost + Parent2.TotalCost;
++        public int TotalCost { get; }
+         public int SelfSpecialCakes => recordedSpecialCakes ?? Outcome.SpecialCakesFor(AvgRequiredBreedings);
+         public int ExpectedSpecialCakes { get; private set; }
+         public int BaseSpecialCakes { get; private set; }
+@@ -172,7 +174,7 @@ namespace PalCalc.Solver.PalReference
+ 
+         public int NumTotalEggs => AvgRequiredBreedings + Parent1.NumTotalEggs + Parent2.NumTotalEggs;
+ 
+-        public int NumTotalWildPals => Parent1.NumTotalWildPals + Parent2.NumTotalWildPals;
++        public int NumTotalWildPals { get; }
+ 
+         public List<PassiveSkill> EffectivePassives { get; }
+ 

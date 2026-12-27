@@ -1,0 +1,23 @@
+diff --git a/PalCalc.Model/PassiveSkill.cs b/PalCalc.Model/PassiveSkill.cs
+index 0a98c324719812e3d5e8d5d471f180a27cf4012e..da2e294b35e061f9eacad419a0b331f00c18752a 100644
+--- a/PalCalc.Model/PassiveSkill.cs
++++ b/PalCalc.Model/PassiveSkill.cs
+@@ -9,10 +9,18 @@ namespace PalCalc.Model
+ {
+     public class PassiveSkill
+     {
++        // Numeric identities for solver set comparisons. Equal ordinal names share
++        // an ID, including all random placeholders. They are never persisted.
++        private static readonly System.Collections.Concurrent.ConcurrentDictionary<string,int> codes =
++            new(StringComparer.Ordinal);
++        private static int nextCode;
++        [JsonIgnore] internal int SetCode { get; }
++
+         public PassiveSkill(string name, string internalName, int rank)
+         {
+             Name = name;
+             InternalName = internalName;
++            SetCode = internalName == null ? 0 : codes.GetOrAdd(internalName, static _ => Interlocked.Increment(ref nextCode));
+             Rank = rank;
+         }
+ 

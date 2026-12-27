@@ -1,0 +1,28 @@
+diff --git a/PalCalc.UI/View/AboutWindow.xaml b/PalCalc.UI/View/AboutWindow.xaml
+index c47cd211aa7ef8ce3cb7e9a91e11c94e20f251d3..573c4366b8c4e7ec097f8a066b467ae44d58ff87 100644
+--- a/PalCalc.UI/View/AboutWindow.xaml
++++ b/PalCalc.UI/View/AboutWindow.xaml
+@@ -79,7 +79,7 @@
+         </TextBlock>
+         <TextBlock>
+             Xbox save support based on
+-            <v:Weblink Uri="https://github.com/Tom60chat/Xbox-Live-Save-Exporter">Xbox-Live-Save-Exporter</v:Weblink>
++            <v:Weblink Uri="https://github.com/Tom60chat/Xbox-Live-Save-Exporter">Xbox-Live-Save-Exporter</v:Weblink> (Tom60, ISC)
+         </TextBlock>
+ 
+         <Separator />
+@@ -108,11 +108,13 @@
+         </TextBlock>
+         <TextBlock>
+             <v:Weblink Uri="https://github.com/zao/ooz">ooz/libooz by zao/rarten</v:Weblink>
+-            (No license stated)
++            (GPL-3.0-or-later notice in kraken.cpp, see Notices/Native)
+         </TextBlock>
+ 
+         <Separator />
+ 
++        <Label FontWeight="Bold" FontSize="12">Meadow 9.5</Label>
++        <TextBlock TextWrapping="Wrap">Unofficial revision of PalCalc by Tyler Camp and contributors. For the complete credits, open Settings in Meadow or read CREDITS.txt in the release folder.</TextBlock>
+         <Label FontWeight="Bold" FontSize="12">Translations</Label>
+         <vu:GridTable Margin="0,8,0,0" RowSpacing="8">
+             <vu:GridTable.Columns>

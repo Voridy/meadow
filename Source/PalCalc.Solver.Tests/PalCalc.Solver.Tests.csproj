@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Platforms>x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="MSTest" Version="3.6.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PalCalc.Solver\PalCalc.Solver.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+    <Compile Include="../PalCalc.SaveReader/SaveFile/IncrementalSaveParts.cs" Link="IncrementalSaveParts.cs" />
+    <Compile Include="../PalCalc.UI/Meadow/RosterDelta.cs" Link="RosterDelta.cs" />
+    <Compile Include="../PalCalc.UI/Meadow/RefreshCore.cs" Link="RefreshCore.cs" />
+    <Compile Include="../PalCalc.UI/Meadow/DiskBudget.cs" Link="DiskBudget.cs" />
+  </ItemGroup>
+
+</Project>

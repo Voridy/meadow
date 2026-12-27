@@ -1,0 +1,200 @@
+MEADOW 9.5    /    Component credits and license index
+=====================================================
+
+Open CREDITS.txt for contributors, art, references and data. The release
+inventory gives the package, license path, file hash and verification for
+every EXE and DLL. The names and versions below follow the runtime manifest.
+The desktop keeps assembly identity 3.0.0.0 and has file version 9.5.0.0.
+All paths in this index start in Notices/Libraries.
+
+Windows desktop and save support
+--------------------------------
+
+AdonisUI.ClassicTheme  1.17.1
+benruehl
+MIT    /    AdonisUI.txt
+https://github.com/benruehl/adonis-ui
+
+AdonisUI  1.17.1
+benruehl
+MIT    /    AdonisUI.txt
+https://github.com/benruehl/adonis-ui
+
+CommunityToolkit.Mvvm  8.2.2
+Microsoft
+MIT    /    CommunityToolkit.Mvvm.txt + CommunityToolkit-ThirdPartyNotices.txt
+https://github.com/CommunityToolkit/dotnet
+
+ControlzEx  7.0.0
+Jan Karger, Bastian Schmidt, James Willock
+MIT    /    ControlzEx.txt
+https://github.com/ControlzEx/ControlzEx
+
+DotNetKit.Wpf.AutoCompleteComboBox  1.6.0
+vain0x
+MIT    /    DotNetKit.txt
+https://github.com/vain0x/DotNetKit.Wpf.AutoCompleteComboBox
+
+FuzzySharp  2.0.2
+Jacob Bayer (FuzzyWuzzy algorithm by SeatGeek)
+MIT    /    FuzzySharp.txt
+https://github.com/JakeBayer/FuzzySharp
+
+gong-wpf-dragdrop  4.0.0
+Jan Karger, Steven Kirk, mitchell.jon
+BSD-3-Clause    /    gong-wpf-dragdrop.txt
+https://github.com/punker76/gong-wpf-dragdrop
+
+GraphSharp.Controls  1.0.0
+GraphSharp contributors, modified in PalCalc
+Apache-2.0 as referenced by PalCalc    /    GraphSharp.txt
+https://github.com/NinetailLabs/GraphSharp
+
+GraphSharp  1.0.0
+GraphSharp contributors, modified in PalCalc
+Apache-2.0 as referenced by PalCalc    /    GraphSharp.txt
+https://github.com/NinetailLabs/GraphSharp
+
+Material.Icons.WPF  2.1.9
+SKProCH
+MIT    /    Material.Icons.txt + MaterialDesignIcons.txt + Apache-2.0.txt
+https://github.com/SKProCH/Material.Icons
+
+Material.Icons  2.1.9
+SKProCH
+MIT    /    Material.Icons.txt + MaterialDesignIcons.txt + Apache-2.0.txt
+https://github.com/SKProCH/Material.Icons
+
+Meadow launcher  9.5 package
+Meadow launcher and Windows apphost from 9.4
+See release scope and runtime terms    /    ../../LICENSE.txt
+See Meadow.Launcher in Source.zip
+
+Meadow.Desktop  3.0.0
+Meadow community revision, built with ChatGPT and Codex
+See scope in LICENSE.txt    /    ../../LICENSE.txt
+Local source in Source.zip
+
+Microsoft.Xaml.Behaviors.Wpf  1.1.77
+Microsoft
+MIT    /    Microsoft.Xaml.Behaviors.Wpf.txt
+https://github.com/microsoft/XamlBehaviorsWpf
+
+Newtonsoft.Json  13.0.3
+James Newton-King
+MIT    /    Newtonsoft.Json.txt
+https://github.com/JamesNK/Newtonsoft.Json
+
+ooz  0.2.3
+Powzix, zao, rarten and contributors, with SIMDe
+GPL-3.0-or-later notices and file-specific terms    /    ooz.txt + GPL-3.0.txt + SIMDe.txt + ../Native/README.txt
+https://github.com/zao/ooz/releases/tag/v0.2.3
+
+PalCalc.Model  1.0.0
+Tyler Camp and contributors
+MIT for PalCalc code, embedded components separately    /    PalCalc-MIT.txt
+https://github.com/tylercamp/palcalc
+
+PalCalc.SaveReader  1.0.0
+Tyler Camp and contributors
+MIT for PalCalc code, embedded components separately    /    PalCalc-MIT.txt
+https://github.com/tylercamp/palcalc
+
+PalCalc.Solver  1.0.0
+Tyler Camp and contributors
+MIT for PalCalc code, embedded components separately    /    PalCalc-MIT.txt
+https://github.com/tylercamp/palcalc
+
+PalCalc.UI  2.0.6
+Tyler Camp and contributors
+MIT for PalCalc code, embedded components separately    /    PalCalc-MIT.txt
+https://github.com/tylercamp/palcalc
+
+QuickGraph.NETStandard  3.8.0
+YaccConstructor and contributors, .NET Standard port by Deepak Battini
+Ms-PL    /    QuickGraph.NETStandard.txt
+https://github.com/deepakkumar1984/QuickGraph.NETStandard
+
+Microsoft.NETCore.App.Runtime.win-x64  10.0.16
+Microsoft and .NET contributors
+MIT and third-party terms    /    ../microsoft.netcore.app.runtime.win-x64/10.0.16/
+https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.16
+
+Microsoft.Windows.SDK.NET.Ref  10.0.17763.57
+Microsoft
+Microsoft Windows SDK terms    /    Windows-SDK.rtf + Windows-SDK.txt (reading copy)
+https://aka.ms/WinSDKProjectURL
+
+Microsoft.WindowsDesktop.App.Runtime.win-x64  10.0.16
+Microsoft and .NET contributors
+MIT and third-party terms    /    ../microsoft.windowsdesktop.app.runtime.win-x64/10.0.16/ + WPF-ThirdPartyNotices.txt
+https://www.nuget.org/packages/Microsoft.WindowsDesktop.App.Runtime.win-x64/10.0.16
+
+Serilog.Exceptions  8.4.0
+Muhammad Rehan Saeed (RehanSaeed.com)
+MIT    /    Serilog.Exceptions.txt
+https://github.com/RehanSaeed/Serilog.Exceptions
+
+Serilog.Expressions  4.0.0
+Serilog Contributors
+Apache-2.0    /    Serilog.txt + Apache-2.0.txt
+https://github.com/serilog/serilog-expressions
+
+Serilog.Sinks.Async  1.5.0
+Jezz Santos,Serilog Contributors
+Apache-2.0    /    Serilog.txt + Apache-2.0.txt
+https://github.com/serilog/serilog-sinks-async
+
+Serilog.Sinks.Console  5.0.1
+Serilog Contributors
+Apache-2.0    /    Serilog.txt + Apache-2.0.txt
+https://github.com/serilog/serilog-sinks-console
+
+Serilog.Sinks.Debug  2.0.0
+Serilog Contributors
+Apache-2.0    /    Serilog.txt + Apache-2.0.txt
+https://github.com/serilog/serilog-sinks-debug
+
+Serilog.Sinks.File  5.0.0
+Serilog Contributors
+Apache-2.0    /    Serilog.txt + Apache-2.0.txt
+https://github.com/serilog/serilog-sinks-file
+
+Serilog  3.1.1
+Serilog Contributors
+Apache-2.0    /    Serilog.txt + Apache-2.0.txt
+https://github.com/serilog/serilog
+
+SharpVectors.Wpf  1.8.5
+Elinam LLC (Japan)
+BSD-3-Clause    /    SharpVectors.Wpf.txt
+https://github.com/ElinamLLC/SharpVectors
+
+SharpZipLib  1.4.2
+ICSharpCode
+MIT    /    SharpZipLib.txt
+https://github.com/icsharpcode/SharpZipLib
+
+VirtualizingWrapPanel  2.1.1
+sbaeumlisberger
+MIT    /    VirtualizingWrapPanel.txt
+https://github.com/sbaeumlisberger/VirtualizingWrapPanel
+
+Additional notices and source references
+----------------------------------------
+
+Pictogrammers and contributors    /    MaterialDesignIcons.txt and Apache-2.0.txt
+Smashicons and Alfredo Hernandez    /    Icons-original.txt
+Jun Siang Cheah (cheahjs) and contributors    /    palworld-save-tools.txt
+Tom60 and contributors    /    Xbox-Live-Save-Exporter.txt
+FabianFG and the CUE4Parse contributors    /    CUE4Parse.txt
+morluto and REA contributors    /    REA.txt
+Wiki contributors    /    CC-BY-SA-4.0.txt
+Data and art provenance    /    ../Fieldbook.txt, ../Planning.txt, ../Strategy.txt,
+../Changes-9.0.txt, ../Changes-9.4.txt and ../Changes-9.5.txt.
+The SDK reading copy is a text conversion. Windows-SDK.rtf is the original.
+Original Microsoft terms    https://aka.ms/WinSDKLicenseURL
+
+Project licenses are included as found. Code references, tools used by the
+upstream project and dependencies at runtime are distinguished in CREDITS.txt.
+No ownership of a dependency or permission over game assets is implied.

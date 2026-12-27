@@ -1,0 +1,114 @@
+MEADOW 9.5
+Credits and acknowledgments  /  27 December 2026
+
+Original application
+
+Tyler Camp (tylercamp) created PalCalc. Meadow builds on the PalCalc
+Windows application, save reader, breeding solver, data model, database,
+game references, UI infrastructure, documentation and test suites.
+
+https://github.com/tylercamp/palcalc
+https://github.com/tylercamp/palcalc/tree/v1.23.2
+https://github.com/tylercamp/palcalc/graphs/contributors
+
+The upstream contributor list includes tylercamp, sethkf, Narugakuruga,
+MR-KOKOS, Fusionette, zechs83, Elderly-Emre, yknn-888, leonidasIIV,
+moroa2017, kevitkotw and yhpop2918. The repository history records their
+respective contributions. PalCalc's MIT notice is preserved in LICENSE.txt.
+
+The original PalCalc translation acknowledgments are preserved here.
+
+Simplified Chinese    在这251秒赌上我的一起 and Narugakuruga
+Korean                moroa2017
+Turkish               Elderly-Emre
+Japanese              yknn-888
+
+Meadow
+
+This is an independent community revision. Development, research,
+documentation and testing for this revision used OpenAI ChatGPT and Codex.
+Meadow's changes include the planning interface, worker projections,
+roster and inventory views, offline reference tools and additional tests.
+No upstream maintainer, game publisher or data project is represented as
+having authored, approved or supported these changes.
+
+Game, data and images
+
+Pocketpair, Inc. owns Palworld and its game assets, including character
+designs, in-game artwork and game identifiers. Other marks belong to their
+respective owners. The game asset rights are separate from project code.
+https://www.pocketpair.jp/
+
+PalSphere supplies structured species, skill, item and recipe information.
+Credit and link required. The catalog license covers non-commercial uses
+under its terms. See Notices/PalSphere-license.md.
+https://palsphere.app
+https://github.com/palsphere/palsphere-data
+
+Pal Atlas by Ryexha and JenAri supplies map backgrounds, habitat zones
+and points of interest. Meadow converts backgrounds to JPEG and adapts
+coordinates and identifiers. See Notices/PalAtlas-license.txt.
+https://github.com/Nifrendil/pal-atlas
+
+helios57 supplies Pal drop references. See Notices/Helios-license.txt.
+https://github.com/helios57/palworld
+
+Pal Studio by oMaN-Rod and contributors supplies reference identifiers
+and numeric Trust growth rates. See Notices/Changes-9.4.txt and
+Notices/PalStudio-license.txt for attribution and the upstream GPL terms.
+https://github.com/oMaN-Rod/palstudio
+
+Palworld Wiki contributors provide bounty, item, station, skill and other
+references. Adaptations include shortened text, formatting changes and
+matching entries to catalog IDs. Adapted wiki text retains CC BY-SA 4.0
+where applicable. Article histories identify individual editors.
+https://palworld.wiki.gg/
+https://creativecommons.org/licenses/by-sa/4.0/
+See Notices/Fieldbook.txt and Notices/Libraries/CC-BY-SA-4.0.txt.
+
+PalCalc research and tools
+
+Jun Siang Cheah (cheahjs) and the palworld-save-tools contributors
+provided the basis for PalCalc's save parsing. Tom60's Xbox-Live-Save-
+Exporter informed Xbox save support. FabianFG and the CUE4Parse project
+supported upstream database and icon generation. PalCalc credits REA
+by morluto for mechanics research. The upstream project also acknowledges
+the Palworld community's research into passive inheritance.
+https://github.com/cheahjs/palworld-save-tools
+https://github.com/Tom60chat/Xbox-Live-Save-Exporter
+https://github.com/FabianFG/CUE4Parse
+https://github.com/morluto/rea
+https://www.reddit.com/r/Palworld/comments/1af9in7/
+
+Powzix, zao, rarten and contributors developed ooz, used for native
+decompression. The pinned SIMDe dependency carries its own MIT notice.
+The exact native source and build information are in Notices/Native.
+https://github.com/zao/ooz/releases/tag/v0.2.3
+https://github.com/simd-everywhere/simde
+
+Interface and libraries
+
+Smashicons and Alfredo Hernandez created the open and stop icons on
+Flaticon. Pictogrammers and contributors created Material Design Icons.
+SKProCH supplies Material.Icons and its WPF integration.
+https://www.flaticon.com/free-icons/open
+https://www.flaticon.com/free-icons/stop
+https://pictogrammers.com/library/mdi/
+
+AdonisUI by Benjamin Rühl, DotNetKit by vain0x, GraphSharp contributors,
+YaccConstructor and Deepak Battini's QuickGraph projects, Microsoft and
+the .NET community, James Newton-King, Jacob Bayer, the Serilog projects
+and other maintainers are credited by component in Notices/Libraries/INDEX.txt.
+That index gives each package version, authors, terms and source. See
+Reports/Component-inventory.csv for individual files and hashes.
+
+Additional references
+
+PalDB, Palbreed, Palpedia, Palworld Tools, PalMods, PinDrop, GameWith,
+OP.GG, CardNexus, Lantern Outpost, Palworld Endgame, the Steam community,
+and players sharing measurements on r/Palworld and r/PalworldGuide informed
+the planning tools. REFERENCES.txt points to the individual studies and
+earlier research records. The forecasts are independent estimates.
+
+For permissions, start with LICENSE.txt and the original notices. When
+sharing material, keep the notices relevant to every component included.

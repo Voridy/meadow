@@ -1,0 +1,13 @@
+diff --git a/PalCalc.UI/ViewModel/Solver/SolverControlsViewModel.cs b/PalCalc.UI/ViewModel/Solver/SolverControlsViewModel.cs
+index e30def4835e687fe70054c8fd658f877d5c85275..a3f89801632b35d9e101a3ec0247d614fc99e9e6 100644
+--- a/PalCalc.UI/ViewModel/Solver/SolverControlsViewModel.cs
++++ b/PalCalc.UI/ViewModel/Solver/SolverControlsViewModel.cs
+@@ -300,7 +300,7 @@ namespace PalCalc.UI.ViewModel.Solver
+                 maxInputIrrelevantPassives: MaxInputIrrelevantPassives,
+                 maxBredIrrelevantPassives: MaxBredIrrelevantPassives,
+                 maxEffort: TimeSpan.MaxValue,
+-                maxThreads: MaxThreads,
++                maxThreads: Meadow.PerformanceOptions.Current.Workers(MaxThreads),
+ 
+                 maxSurgeryCost: MaxGoldCost,
+                 allowedSurgeryPassives: PalDB.LoadEmbedded().SurgeryPassiveSkills.Except(BannedSurgeryPassives).ToList(),

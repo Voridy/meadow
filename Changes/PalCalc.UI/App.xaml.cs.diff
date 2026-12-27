@@ -1,0 +1,28 @@
+diff --git a/PalCalc.UI/App.xaml.cs b/PalCalc.UI/App.xaml.cs
+index 7462638bcf357d92117df5e14b0948b36c78d9af..df10acde7ca73f3a7708b4f4c6c1a07ca511f613 100644
+--- a/PalCalc.UI/App.xaml.cs
++++ b/PalCalc.UI/App.xaml.cs
+@@ -1,4 +1,4 @@
+-﻿using AdonisUI.Controls;
++using AdonisUI.Controls;
+ using PalCalc.Model;
+ using PalCalc.SaveReader;
+ using PalCalc.UI.Localization;
+@@ -54,7 +54,7 @@ namespace PalCalc.UI
+                 .MinimumLevel.Verbose()
+                 .PalCommon()
+ #if RELEASE
+-                .WriteTo.File(Logging.MessageFormat, $"{LogFolder}/log.txt", rollingInterval: RollingInterval.Day, levelSwitch: PCDebug.FileLogLevel)
++                // Meadow keeps the most recent error only.
+ #endif
+                 .CreateLogger();
+ 
+@@ -134,7 +134,7 @@ namespace PalCalc.UI
+             logger.Fatal(e.ExceptionObject as Exception, "An unhandled error occurred");
+ 
+             Serilog.Log.CloseAndFlush();
+-            var logZip = CrashSupport.PrepareSupportFile();
++            var logZip = "See meadow.log";
+ 
+             var message = $"An unhandled error occurred.\n\nPlease find the generated ZIP file to send with any support questions:\n\n{logZip}";
+ 

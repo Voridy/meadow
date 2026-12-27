@@ -1,0 +1,87 @@
+diff --git a/PalCalc.UI/ViewModel/Solver/PalSourceViewModel.cs b/PalCalc.UI/ViewModel/Solver/PalSourceViewModel.cs
+index 150c6db7ac715ae1f0b79b36dbb9644914c9e991..9d225eb37ee314d964ebf0a6bfa9038127f6fe63 100644
+--- a/PalCalc.UI/ViewModel/Solver/PalSourceViewModel.cs
++++ b/PalCalc.UI/ViewModel/Solver/PalSourceViewModel.cs
+@@ -1,4 +1,4 @@
+-﻿using CommunityToolkit.Mvvm.ComponentModel;
++using CommunityToolkit.Mvvm.ComponentModel;
+ using PalCalc.Model;
+ using PalCalc.UI.ViewModel.SaveSelection;
+ using System;
+@@ -35,7 +35,23 @@ namespace PalCalc.UI.ViewModel.Solver
+         private void OnCustomPalsChanged(object sender, PropertyChangedEventArgs e) =>
+             OnPropertyChanged(nameof(AvailablePals));
+ 
+-        public PalSourceTreeViewModel PlayerSources { get; }
++        public PalSourceTreeViewModel PlayerSources { get; private set; }
++
++        internal Action PrepareRefresh(PalCalc.UI.Model.CachedSaveGame snapshot)
++        {
++            var ids = SerializedSelectionIds.ToList();
++            var selections = ids.Select(id => IPalSourceTreeSelection.SingleFromId(snapshot,id)).OfType<IPalSourceTreeSelection>().ToList();
++            var updated = new PalSourceTreeViewModel(snapshot) { Selections = selections };
++            return () =>
++            {
++                PropertyChangedEventManager.RemoveHandler(PlayerSources, OnTreeSelectionChanged, nameof(PlayerSources.Selections));
++                PlayerSources = updated;
++                PropertyChangedEventManager.AddHandler(updated, OnTreeSelectionChanged, nameof(PlayerSources.Selections));
++                PersistedSelectionIds = ids;
++                OnPropertyChanged(nameof(PlayerSources));
++                OnPropertyChanged(nameof(AvailablePals));
++            };
++        }
+ 
+         // a separate copy with the same selections and filters, so that changing it doesn't change this one
+         public PalSourceViewModel Copy() =>
+@@ -75,50 +91,6 @@ namespace PalCalc.UI.ViewModel.Solver
+         [ObservableProperty]
+         private bool includeExpeditionPals = true;
+ 
+-        public IEnumerable<PalInstance> AvailablePals
+-        {
+-            get
+-            {
+-                if (PlayerSources?.Selections != null)
+-                {
+-                    var cachedSave = sourceSave.CachedValue;
+-                    var selections = PlayerSources.Selections;
+-                    foreach (var pal in cachedSave.OwnedPals)
+-                    {
+-                        if (!selections.Any(s => s.Matches(cachedSave, pal)))
+-                            continue;
+-
+-                        if (pal.Location.Type == LocationType.GlobalPalStorage)
+-                            continue;
+-
+-                        if (!IncludeBasePals && pal.Location.Type == LocationType.Base)
+-                            continue;
+-
+-                        if (!IncludeCagedPals && pal.Location.Type == LocationType.ViewingCage)
+-                            continue;
+-
+-                        if (!IncludeExpeditionPals && pal.IsOnExpedition)
+-                            continue;
+-
+-                        yield return pal;
+-                    }
+-                }
+-
+-                if (IncludeGlobalStoragePals)
+-                {
+-                    foreach (var pal in sourceSave.CachedValue.OwnedPals.Where(p => p.Location.Type == LocationType.GlobalPalStorage))
+-                    {
+-                        yield return pal;
+-                    }
+-                }
+-
+-                if (IncludeCustomPals)
+-                {
+-                    foreach (var pal in sourceSave.Customizations.CustomContainers.SelectMany(c => c.Contents))
+-                        if (pal.IsValid)
+-                            yield return pal.ModelObject;
+-                }
+-            }
+-        }
++        public IEnumerable<PalInstance> AvailablePals => Meadow.Boot.Scope(this,sourceSave);
+     }
+ }

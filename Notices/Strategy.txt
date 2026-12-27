@@ -1,0 +1,135 @@
+﻿Historical 8.0 notes. For the 9.0 release see Changes-9.0.txt.
+
+PalCalc Meadow 8.0     /     Strategy references     /     23 December 2026
+==========================================================================
+
+The Windows application embeds Meadow.Portable/Data/Strategy.json. These
+tables, the original PalCalc v29 database, and the included Fieldbook are
+sufficient for the new pages. No online query, server, account or API
+key is used for the calculations. The optional Fieldbook updater works
+independently. It does not update the embedded strategy tables.
+
+All rankings are local planning estimates. Numerical checks verify the
+implementation against its inputs. They do not measure game-engine DPS,
+guarantee raid clears or guarantee loot. Palworld is owned by Pocketpair.
+See Fieldbook.txt and Planning.txt for credits and the earlier models.
+
+23   Combat
+-----------
+
+Profiles cover 11 raid variants, 9 normal towers and 9 hard towers.
+The practice targets add single-element comparisons. The starting HP,
+level and reduction fields on slab raids use PalDB's reference table.
+Its page labels the snapshot 1.0.5. Some guides report other values.
+The raid mechanics and tower reference were checked against 1.1 guides.
+Use the reduction override if the game differs. A transformation can
+restore health or change incoming attacks. Compare both stages separately.
+
+The model uses the bundled species stats and move power, cooldown, level
+and fruit flags. It maps PalCalc's internal elements to the English names.
+Astralym uses its eight published level-up skills. Imported records use
+known or unlocked moves. Projections apply the level limit. An added
+fruit is a proposed lesson. Self-destruct moves are excluded.
+
+For each core stat, scale the base by (1 + 0.003 x IV). HP uses 500
+plus half the level times (the scaled base + 10). Attack and defense
+use 100 and 50 plus the scaled base times 0.075 times level. Round
+down at each stage, with 5% per star and 3% per known soul rank. Treat
+unknown enhancement ranks as zero. This is a common reference formula.
+Changes to enhancement curves can change the estimates.
+
+The score models a single connecting hit before target defense and
+adjusts it for the configured hit rate. A good matchup contributes
+1.5x per type and the resistance heuristic uses half damage. Same-type
+bonus is 1.2x. The top three sustained moves share the animation time
+budget. Opening burst uses their summed hit indices. Survival weights
+HP and defense against the listed types. It excludes regeneration,
+shield uptime and actual boss attack mixes. The templates apply parsed
+attack, defense, cooldown and matching attack-type lines. They do not
+simulate every passive, availability, partner buffs, animation behavior
+or multi-hit geometry. Best set compares the templates in BattleModel.cs.
+A repeated-species lineup maximizes the modeled score under a copy cap.
+Owned lineups preserve individual identities in the local goal file.
+
+https://paldb.cc/en/Raid
+https://www.palworld.tools/raids
+https://lanternoutpost.com/palworld/tower-bosses-ranked/
+https://palworld.wiki.gg/wiki/Pal_Stats
+https://paldb.cc/en/Astralym
+https://www.palworld.tools/damage-calculator
+
+24   Expeditions and economy
+----------------------------
+
+The 19 expedition records include run times, recommended power, element
+requirements, unlock hints and expected drops. Within each reward slot,
+normalize the rounded weights and multiply by the mean quantity and the
+slot's probability. Add repeated slots. Multiply by the estimated reward
+factor and divide by the adjusted duration. Mean yield can be fractional.
+The number of runs shown is a budget at that mean rather than a guarantee.
+Rounding, special loot rules and research can affect the actual result.
+
+Firepower uses floor((HP / 5 + attack + defense) x (stars + 1)^2).
+There is no extra passive modifier. Imported rosters omit dispatched
+Pals. The Idle filter further restricts candidates to Palbox storage.
+Manual mode accepts observed firepower and matching count. Interpolate
+between factors 1, 1.49, 2.19, 4 and 10 at power ratios 1, 2, 3, 5 and 10.
+Below 1 or short of a type quota, estimate zero. Cap at 10 before the
+reward setting. The Max yield control fills +34.8%. Confirm the separate
+time adjustment and the actual unlock at your station.
+
+Of the 694 offers, 583 are gold listings including 108 Pal quotes. The
+remaining 111 are exchange listings for Dog Coins, bounty tokens and
+arena tickets. All 694 map to a catalog item or Pal. Prices and merchant
+rotations may change. Gold discounts round up per bundle. Reference
+Pal prices vary by level. Sale % defaults to a planning assumption of
+10% of catalog value. Use observed sale prices where available.
+The bounty table uses the map's 32 targets. Missing world markers,
+rotations and future content can affect coverage.
+
+https://www.palworld.tools/expeditions
+https://cardnexus.app/palworld/game/expeditions
+https://www.palworld.tools/merchants
+https://paldb.cc/en/Medal_Merchant
+https://paldb.cc/en/Bounty_Merchant
+https://paldb.cc/en/Arena_Merchant
+
+25   Progress
+-------------
+
+The bundled tracker combines evidence from the selected save scope
+with manual completion flags. A Pal or schematic currently visible in
+the save is shown as present. Remembering a match preserves it across
+future changes. Meadow does not read Steam achievements or write game
+unlocks. The tracker does not infer full capture history from a Palbox.
+Technology points combine regular and ancient costs only for the total.
+Use the actual in-game tree to check prerequisites and currency type.
+Side quests with repeated titles have separate identifiers. Research
+project numbers follow the source ordering. Each has its own materials.
+Collectibles are limited to mapped records in the local Fieldbook.
+They may be a subset of the total available in game.
+
+https://www.palworld.tools/quests
+https://palworldendgame.com/en/guides/steam-achievements
+https://steamcommunity.com/stats/1623730/achievements
+https://paldb.cc/en/Technologies
+https://paldb.cc/en/Pal_Labor_Research_Laboratory
+
+26   Goals
+----------
+
+Use a separate plan for alternative approaches. The active plan combines
+all unfinished orders and training budgets. Reuse actual stocks and extra
+batch output only once. The Source list contains raw shortages and items
+marked Gather in Craft. Make shows gross batch quantities. Each linked
+Craft view models one order separately. Production rates use the saved
+net output per hour. Changing a recipe changes the next plan calculation.
+Marking a row done manually releases its whole budget. Progress flags are
+recorded separately. Training assumes ordinary feeder copies, no partial
+star credit, one cake per feeder, direct soul costs and 10 IV points per
+fruit. A new unit is budgeted from zero. The player must still earn levels
+and verify traits, special-cake eligibility and breeding results. A solved
+tree carries its own expected cake counts. Verify the graph for required
+genders, surgery, IVs, moves and other conditions. A fresh goal does not
+automatically run the breeding solver.
+

@@ -1,0 +1,13 @@
+diff --git a/PalCalc.UI/AppWindow.xaml b/PalCalc.UI/AppWindow.xaml
+index 65cf9c7b653a52e384714af303325f9991efdaac..5ddaa371f2b7cbe5e3b7a3c8949f9e3844b1f55f 100644
+--- a/PalCalc.UI/AppWindow.xaml
++++ b/PalCalc.UI/AppWindow.xaml
+@@ -16,7 +16,7 @@
+                              Width="1280" Height="720"
+                              MinWidth="480" MinHeight="360"
+                              behaviors:WindowPlacementBehavior.Key="MainWindow"
+-                             IconVisibility="Collapsed">
++                             Icon="Meadow/Meadow.ico" IconVisibility="Visible">
+     <Window.Resources>
+         <vmc:ValueVisibilityConverter x:Key="VVC" />
+     </Window.Resources>

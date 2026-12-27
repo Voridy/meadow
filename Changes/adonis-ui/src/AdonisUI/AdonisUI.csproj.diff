@@ -1,0 +1,13 @@
+diff --git a/adonis-ui/src/AdonisUI/AdonisUI.csproj b/adonis-ui/src/AdonisUI/AdonisUI.csproj
+index 3d030619adff65b0eb1de31b745f7f187610007b..6aad49deee409977dd4eff45424bd7909eb12f20 100644
+--- a/adonis-ui/src/AdonisUI/AdonisUI.csproj
++++ b/adonis-ui/src/AdonisUI/AdonisUI.csproj
+@@ -1,7 +1,7 @@
+ <Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+   <!-- Build Settings -->
+   <PropertyGroup>
+-    <TargetFrameworks>net9.0-windows</TargetFrameworks>
++    <TargetFrameworks>net10.0-windows</TargetFrameworks>
+     <LangVersion>latest</LangVersion>
+     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+     <GenerateDocumentationFile>true</GenerateDocumentationFile>

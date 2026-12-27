@@ -1,0 +1,195 @@
+﻿Meadow 9.2     /     Planning models     /     Palworld 1.1
+===========================================================
+
+The original solver and Fieldbook data remain separate from these models.
+See Fieldbook.txt for the original data and artwork credits. The links
+below are references. Using any of the five new tools works offline.
+
+Palbox
+------
+The active roster follows the selected players and storage filters.
+Counts track individuals in the current selection. A matching build
+uses species, sex, all three IVs and a sorted passive set. Moves and
+levels can still differ. The review protects at least one copy of each
+sex and each passive within a species per owner, plus flagged favorites,
+pins, Alpha and Lucky Pals, named Pals, level 40+, detected investment,
+singletons, only passive sources, and selected IV and rarity thresholds.
+Meadow holds back active, non-Palbox and ambiguous records. Missing
+linked training records require manual review. Verify unique active
+moves, game favorites and breeding plans before consuming any Pal.
+
+Mutations
+---------
+Given M as mutation probability, E as the share that can become Radiant,
+R as the conditional Radiant probability, and T as the target share of
+the Radiant pool, the per-egg target probability is M × E × R × T.
+Breeding Farm sets R to zero. For independent eggs with probability p,
+the chance of at least one success after n is 1 − (1 − p)^n. The mean
+wait is 1/p. Percentile thresholds round upward to whole eggs.
+
+The current community estimate uses 1% normally or 3% with Extravagant
+Vegetable Cake, plus 2 percentage points for Victor at base. Golden
+Chikipi gets five of 265 weight units in the estimated Radiant pool.
+The two same-species example pairs use an optimistic 100% eligibility
+assumption. Other pairs need the share of ordinary mutations that would
+produce Aegidron or Eidrolon Ignis. For a standard target the default
+weight is one only if eligible. The full pool membership, 60% Radiant
+roll and species weights remain provisional. Set target share to zero
+for an excluded Pal. Ordinary offspring come from PalCalc's separate
+pair table. Vegetables double the egg count only in the Vegetable Cake
+preset. The time estimate models laying cycles and omits incubation.
+https://www.palpedia.net/breeding/mutations
+https://palworld.wiki.gg/wiki/Breeding
+
+Upgrade planning
+----------------
+The standard cumulative uncondensed-copy ladder is 0 / 4 / 12 / 24 / 48.
+Partial progress is manual. Adjust for custom world settings or condensed
+donors outside this estimate. Trust points come from a linked record or
+your override. A regular peach contributes 20,000 points, a little one
+2,000. The planner uses regular stock first, then little peaches and
+rounds any uncovered amount up to a regular peach. Fruit goals use
+ten points each and round up. Soul tiers reuse the Soul Calculator.
+Surgery costs and item references use the included PalCalc passive
+catalog. The app does not model the value of parents or free time.
+https://palworld.wiki.gg/wiki/Pal_Essence_Condenser
+https://www.palworld.tools/trust
+https://www.palworld.tools/upgrades
+https://palworld.wiki.gg/wiki/Kinship_Peach
+https://palworld.wiki.gg/wiki/Little_Kinship_Peach
+https://palworld.wiki.gg/wiki/Power_Fruit
+
+Work comparison
+---------------
+A score of 100 marks the highest modeled output in the selected job.
+The score depends on the roster, station, support and upgrades.
+Solo and supported indices in the top card use the same raw scale.
+Compare them within a single job.
+
+With Min/Max disabled, the first key is natural suitability. Ideal
+and projected builds add no new training. Owned investments stay in
+place. With Min/Max enabled, the first key is sustained output. Tier
+power includes effective suitability, handbooks and eligible helpers.
+Movement breaks output ties, then natural level. The current roster
+keeps imported skills. Projected workers keep their actual Alpha flag.
+
+The model estimates active fraction as awake share divided by one
+plus feeding and recovery seconds per active hour divided by 3,600.
+The initial scenario uses 25% night, 75 nutrition per hunger icon per
+active hour, 80 SAN per active hour, 12 seconds per meal and 40 seconds
+of recovery per 40 unrecovered SAN. These inputs are calibration
+assumptions. They do not measure your world. Measure a stationary
+worker for a full day/night cycle and enter your own rates. Feeding
+assumes a half-empty hunger bar and allows for wasted nutrition. Meals
+restore SAN. This can favor more frequent eating where it prevents
+long breaks. Work mode, clinic, beds and hot springs can be reflected
+in SAN relief, night and recovery settings. Food boosts initially
+assume full coverage. Switch on timed coverage for a frequency and
+duration estimate.
+
+Output multiplies tier power by active fraction, work-speed factors,
+applicable partners and station effects. Work modifiers from passives
+are added together. Star, soul, food, Trust and station groups multiply.
+Default calibration is 10% per star and 60% at work soul rank 20.
+Trust is shown and costed. Its work coefficient starts at zero until
+you enter a measured value. Partial-star level allocations are estimates.
+Transport uses capacity and uptime. Carry speed breaks ties. Ranch and cooling scores are work indices. Actual drop tables,
+ranch animation delays, preservation timers, distances and assignment
+failures can change the practical result.
+
+Worker builds compare four-passive combinations in the work pool.
+Equivalent night effects share one trial. Each fallback is evaluated
+with the other three picks fixed. Reusable implants already held or
+marked unlocked are excluded from replacements. Disposables can recur.
+Partner effects count once and suitability caps at 10. A specific
+helper can benefit several workers. Where the source gives a range,
+intermediate stars are interpolated unless a per-star table is available.
+Jellroy and Jelliette use the worker's own stars. Automatic Handiwork
+assumes a production workbench. At zero through four stars, regular
+Sekhmet gains 30, 36, 42, 48 or 60 percent personal workshop efficiency.
+Alpha Sekhmet gains 200, 220, 260, 320 or 400 percent. The separate
+20, 24, 28, 32 or 40 percent support for Anubis requires a Sekhmet.
+Neither form needs Anubis to activate its personal skill. Worker
+projections only split the forms for Handiwork and Mining.
+
+The four-star Alpha extension is enabled by default for reported
+interactions with other crafting stations and Mining. It is especially
+uncertain for Mining and the Ancient Kitchen. Turn off "4★ Alpha
+beyond workshops" to limit the effect to workshops. The Weapon line
+context also applies Ribbuny Botan's personal skill. No station
+specialty disables the modeled personal bonus in both jobs.
+For Handiwork and Mining, the default formula multiplies the passive
+factor by the skill factor. In Partner settings the additive comparison
+adds both percentages before applying the other factors. At +215%
+from passives and +400% from the skill the factors are 15.75 and 7.15
+respectively. The app cannot infer the actual stacking behavior in
+your game. The choice affects estimates for these jobs only.
+
+The kitchen requires Kindling 6 and Handiwork 6 in separate slots.
+Each role's minimum is checked after the helper level. The kitchen
+scenario includes its +500% facility work bonus. Enter only extra
+modifiers in Work boost. Confirm assignments in the game.
+
+Community observations and comparison tables
+https://www.palmods.gg/blog/palworld-alpha-sekhmet-synthesizer
+https://palbreed.app/work/handiwork
+https://palbreed.app/work/mining
+https://www.reddit.com/r/Palworld/comments/1vdi8oq/
+
+For imported rosters the assignment solver maximizes filled positions
+and role quality across the requested slots. It uses one column per Pal.
+Meadow compares candidate crews and recalculates with the
+partners actually present. Helper selection is a heuristic. It does
+not enumerate all possible groups, base layouts or paths. A support
+slot's food cost uses the manual rate in Production.
+
+https://www.palworld.tools/work/kindling
+https://www.palworld.tools/work/watering
+https://www.palworld.tools/work/planting
+https://www.palworld.tools/work/electricity
+https://www.palworld.tools/work/handiwork
+https://www.palworld.tools/work/gathering
+https://www.palworld.tools/work/lumbering
+https://www.palworld.tools/work/mining
+https://www.palworld.tools/work/medicine
+https://www.palworld.tools/work/cooling
+https://www.palworld.tools/work/transporting
+https://www.palworld.tools/work/farming
+https://www.palworld.tools/sanity
+https://palworld.wiki.gg/wiki/Workload
+https://palworld.wiki.gg/wiki/Jellroy
+https://paldb.cc/en/Sekhmet
+https://paldb.cc/en/Ancient_Kitchen
+
+Production
+----------
+Saved stock includes linked selected storage and shared guild stock.
+Individual bags need the matching player files. Overrides are local
+to this plan. Recipe expansion uses whole batches and the methods
+chosen in Craft. For a stable plan the balance at h hours equals
+opening quantity plus h times hourly production less hourly use.
+A deficit is an unmet requirement. Projected outputs assume continued
+inputs. The forecast does not stop other machines when a resource
+runs out. Include spoilage or other spending in use rates.
+
+Measured trends use elapsed wall time between different world saves.
+Moving stacks into or out of linked storage changes the observed rate.
+Generation, transport, wastage and sales cannot be separated from a
+single net difference. No history older than the first scan is available.
+Electricity inputs use energy units per second. Average demand includes
+duty cycle. Peak assumes all nonzero-duty devices are active together.
+Measure the combined inputs on your own base and account for outages.
+https://paldb.cc/en/Power_Generator
+https://paldb.cc/en/Ancient_Power_Generator
+https://paldb.cc/en/Crude_Oil_Extractor
+https://paldb.cc/en/Electric_Furnace
+https://paldb.cc/en/Electric_Kitchen
+https://paldb.cc/en/Production_Assembly_Line_II
+https://paldb.cc/en/Weapon_Assembly_Line_II
+https://paldb.cc/en/Sphere_Assembly_Line_II
+https://paldb.cc/en/Electric_Medicine_Workbench
+https://paldb.cc/en/Electric_Heater
+https://paldb.cc/en/Electric_Cooler
+https://paldb.cc/en/Electric_Egg_Incubator
+https://paldb.cc/en/Refrigerated_Crusher
+

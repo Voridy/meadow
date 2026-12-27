@@ -1,0 +1,71 @@
+diff --git a/PalCalc.Solver/BreedingSolver.cs b/PalCalc.Solver/BreedingSolver.cs
+index 8772d49a902b25db56709cb94384cbe0a4935655..db3b2890c4e909047abdcab60a506d204d202789 100644
+--- a/PalCalc.Solver/BreedingSolver.cs
++++ b/PalCalc.Solver/BreedingSolver.cs
+@@ -2,31 +2,46 @@ using PalCalc.Solver.Processing;
+ 
+ namespace PalCalc.Solver;
+ 
+-/// <summary>
+-/// Runs a full breeding-path search and reports progress through status
+-/// snapshots. The request supplies all run-specific data and constraints.
+-/// </summary>
++/// <summary>Runs a breeding search and reports progress on worker threads.</summary>
+ public sealed class BreedingSolver
+ {
+     public event Action<SolverStatus> StatusUpdated;
+-
+     public TimeSpan StatusUpdateInterval { get; set; } = TimeSpan.FromMilliseconds(100);
+ 
+-    public BreedingSolverResult Solve(
+-        BreedingSolverRequest request,
+-        SolverStateController controller
+-    )
++    public BreedingSolverResult Solve(BreedingSolverRequest request,SolverStateController controller)
+     {
+-        var context = SolverRunContext.Create(request, controller);
+-        var run = new SolverRun(
+-            context,
+-            status => StatusUpdated?.Invoke(status),
+-            StatusUpdateInterval
+-        );
+-
+-        return new(
+-            run.Execute(),
+-            controller.CancellationToken.IsCancellationRequested
+-        );
++        ArgumentNullException.ThrowIfNull(request);
++        ArgumentNullException.ThrowIfNull(controller);
++        var s=request.Settings;
++        controller.ResetMetrics();
++        bool accelerated=controller.Style!=SearchStyle.Reference && s.BreedingDB.IsEmbedded &&
++            s.MaxBreedingSteps is >=0 and <65535 && s.MaxSolverIterations is >=0 and <65535 &&
++            s.BreedingDB.BreedingByParent.ContainsKey(request.CapturedTarget.Pal);
++        using var plan=accelerated ? new ReversePlan(request,controller) : null;
++        bool shortest=plan!=null && controller.Style==SearchStyle.Shortest;
++        int maximum=shortest?Math.Min(s.MaxBreedingSteps,65534):s.MaxBreedingSteps;
++        int limit=shortest?Math.Min(maximum,plan.Minimum):maximum;
++        long earlier=0;
++        while(true)
++        {
++            long previous=earlier;
++            controller.ActiveBudget=limit;
++            var run=new SolverRun(SolverRunContext.Create(request,controller),status=>{
++                earlier=previous+status.TotalWorkProcessedCount;
++                StatusUpdated?.Invoke(status with {TotalWorkProcessedCount=earlier});
++            },StatusUpdateInterval,plan,limit);
++            var answers=run.Execute();
++            bool canceled=controller.CancellationToken.IsCancellationRequested;
++            if(!shortest||canceled)return new(answers,canceled);
++            if(answers.Count>0)
++            {
++                var min=answers.Min(r=>r.NumTotalBreedingSteps);
++                return new(answers.Where(r=>r.NumTotalBreedingSteps==min),false);
++            }
++            if(limit>=maximum || plan.Minimum==ReversePlan.Infinity || s.MaxSolverIterations==0)
++                return new(answers,false);
++            // Test every viable step budget so intermediate lengths cannot be skipped.
++            limit++;
++        }
+     }
+ }

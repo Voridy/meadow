@@ -1,0 +1,124 @@
+﻿PalCalc Meadow 9.4    /    December 23, 2026
+============================================
+
+Passive sources
+---------------
+
+The reference view covers 301 species, 125 standard traits and the 45,452
+parent rows in the v29 snapshot. It first checks surgery, fixed carriers,
+valid egg lines and the game's random pool. Tower partner effects stay out
+of ordinary projected builds. Lucky and Whopper use compatible known source
+lines. Rare encounters, mutations or modded traits outside those reference
+lines can be missed. An actual learned trait remains visible on its owner.
+
+For a loaded world, the first choice is to keep an existing trait. Next,
+Meadow checks a selected carrier and its possible mates, including the
+opposite parent in every generation. Current breeding limits, exclusions,
+gender reversals and expeditions affect the result. A route shows a possible
+line for a single trait. It cannot guarantee a particular sex or inheritance
+roll, or that four individually reachable traits can be combined. Find path
+checks the full target using the configured solver. Optional wild catches
+can open additional paths there.
+
+When there is no compatible donor, the recommendation checks held implants
+against the surgery table. Gold-only services have no item requirement.
+A disposable is spent on each direct application. A reusable key is needed
+only once, though its service fee applies per Pal. Manual reusable unlocks
+and Craft overrides also count. A different Pal of the same species can be
+used in place of the target if it already has the trait. It cannot transfer
+its trait without a viable pair. With Optimize breeding cost enabled the
+solver can choose an implant to shorten a route even when a donor exists.
+
+The item catalog contains 33 extra implant records without a supported
+surgery entry. These can no longer supply a recommended operation. Existing
+save items remain inspectable. For example, Xenolord can pass Invader along
+compatible lines. Jetragon has a same-species-only recipe and there is no
+usable Invader implant. Divine Dragon gives the same Dragon boost and is
+native to Jetragon. The hover distinguishes this from an unavailable mate,
+a missing key or a breeding depth limit.
+
+Combat model
+------------
+
+Select the target type or phase before comparing builds. With the default
+Best legal set, the optimizer enumerates distinct four-slot combinations
+of relevant combat effects. It preserves Homeostasis on the quest Astralym.
+It also searches up to three moves together, starting from learned and
+level-up attacks. Optional fruit moves require both the fruit flag and a
+matching item record. Self-destruct and unscored attacks are excluded.
+Fewer than three native attacks can leave slots open until fruits are enabled.
+
+The value of each move depends on attack, power, element, same-type bonus,
+passive bonuses, contact rate and the encounter's reduction. Default same
+type is 1.5. Each advantage contributes a factor of 1.5 and resistance 0.5,
+with opposing advantages canceling. The projection applies species-specific
+Trust growth, IVs, level, stars, souls and optional Awakening. Negative
+stat effects and slower cooldowns count on current builds. Projected builds
+assume full IVs, +20 souls and four stars, even in individual upgrade mode.
+Current uses known or unlocked moves and keeps actual passives. Unknown
+Trust or soul ranks count as zero. Alpha HP, food and temporary buffs are
+omitted. The Panthalus damage multiplier is included. A base can deploy
+one Panthalus and one Astralym. Tower parties exclude Panthalus.
+
+The sustained index distributes a shared cast capacity among the strongest
+hits, with individual cooldowns limiting each move. The separate timer
+simulation uses the strongest ready move at each decision. Burst scores
+one use of each selected move. Durability scales with HP and defense divided
+by average incoming type exposure. Balanced ranks sustained damage times
+the square root of durability. Survival ranks durability times sustained
+damage to the power 0.2. Drain, regeneration and control resistance serve
+as tie-breaks. The Life steal preset requires a drain trait where possible.
+
+Scores compare builds under these assumptions. They do not predict measured
+boss HP loss. Enemy defense, AI timing, multi-hit geometry, status effects,
+healing uptime, party synergies and mounted attacks can change results.
+Use the live sample for clear-time estimates. The raid reduction references
+are inherited from the earlier snapshot. Adjust them for your world.
+
+Reports
+-------
+
+Passive-eligibility.csv has a column per passive. Each cell lists a possible
+source class or Unavailable. It is an offline reference, independent of
+your stock. Passive-sources.csv includes passive effects, item IDs, prices,
+acquisition instructions and which traits participate in combat scoring.
+
+Combat-builds.csv includes all 301 species in each of 45 encounter phases
+across 39 profiles, with four ranking priorities and two fruit settings.
+Filter Encounter, Phase, Priority and Fruits allowed together before sorting
+by Rank. The rank is blank for a barred deployment. A blank move slot means
+no additional scored move is available in that pool. Each row is a separate
+Lv 80 projection using 100 IVs, four stars, +20 souls, Trust 10, no Awakening,
+80 percent contact, two seconds per cast and no weak point multiplier.
+The reports contain no player data.
+
+References
+----------
+
+The original 9.3 package supplied PalCalc v29, the breeding database,
+PalSphere 1.1 records and Meadow's Fieldbook. See Fieldbook.txt and
+Strategy.txt for credits, earlier encounter sources and version details.
+The 9.4 rules above supersede the earlier combat template and score notes.
+
+Surgery, item sources, acquisition and passive effects
+https://pindrop.gg/palworld/implants
+https://pindrop.gg/palworld/passive-skills/invader
+https://www.palmods.gg/guides/passives
+https://gamewith.ai/palworld/en/breeding?child=JetDragon
+https://palworld.wiki.gg/wiki/Lucky_Pals
+https://palworld.wiki.gg/wiki/Whopper
+https://palworld.wiki.gg/wiki/Xenolord
+
+Special species, deployment and damage
+https://palworld.wiki.gg/wiki/Astralym
+https://palworld.wiki.gg/wiki/Panthalus
+https://www.palmods.gg/guides/elements
+https://palworld.wiki.gg/wiki/Pal_Stats
+https://www.palmods.gg/guides/whats-new/awakening
+
+Species Trust growth values matched to the 301 bundled internal IDs
+PalStudio by oMaN-Rod and contributors
+https://github.com/oMaN-Rod/palstudio/blob/main/data/json/pals.json
+Data blob 180e9e99b7d33ea5291350586a91378386c33103
+Numeric rates in PalCalc.UI/Meadow/TrustGrowth.cs. The upstream license is
+included in PalStudio-license.txt. The project uses its own C# calculations.

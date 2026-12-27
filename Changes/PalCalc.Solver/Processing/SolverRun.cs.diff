@@ -1,0 +1,32 @@
+diff --git a/PalCalc.Solver/Processing/SolverRun.cs b/PalCalc.Solver/Processing/SolverRun.cs
+index 703605e556b63c1d9df7a3a3df8fecd06510a43f..dbea6a209f54a2e3047b694580cd38a7d22289b1 100644
+--- a/PalCalc.Solver/Processing/SolverRun.cs
++++ b/PalCalc.Solver/Processing/SolverRun.cs
+@@ -12,7 +12,9 @@ namespace PalCalc.Solver.Processing
+     internal sealed class SolverRun(
+         SolverRunContext context,
+         Action<SolverStatus> stateUpdated,
+-        TimeSpan stateUpdateInterval
++        TimeSpan stateUpdateInterval,
++        ReversePlan plan=null,
++        int budget=int.MaxValue
+     )
+     {
+         private static readonly ILogger logger = Log.ForContext<SolverRun>();
+@@ -54,12 +56,14 @@ namespace PalCalc.Solver.Processing
+                 context.SelectionPolicy
+             );
+             surgeryFinalists?.Observe(frontier.CurrentContent);
+-            var batchExecutor = new ParallelBatchExecutor(context, stateUpdateInterval);
++            var batchExecutor = new ParallelBatchExecutor(context, stateUpdateInterval,plan,budget);
+ 
+             // Repeatedly breed newly useful parent pairs. Each pass only
+             // schedules combinations introduced by the previous frontier change.
+ 
+-            for (int s = 0; s < settings.MaxSolverIterations; s++)
++            int iterations=plan==null ? settings.MaxSolverIterations : Math.Min(budget,settings.MaxSolverIterations);
++            if(plan!=null && (plan.Minimum==ReversePlan.Infinity || plan.Minimum>budget))iterations=0;
++            for (int s = 0; s < iterations; s++)
+             {
+                 if (controller.CancellationToken.IsCancellationRequested) break;
+ 

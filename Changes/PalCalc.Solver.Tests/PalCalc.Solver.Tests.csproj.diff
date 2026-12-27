@@ -1,0 +1,24 @@
+diff --git a/PalCalc.Solver.Tests/PalCalc.Solver.Tests.csproj b/PalCalc.Solver.Tests/PalCalc.Solver.Tests.csproj
+index b39d936f3f43e742cdcbc415a5e1270cbfec2505..2728454df3ea2afcabe997bf0ef14eb6aa723554 100644
+--- a/PalCalc.Solver.Tests/PalCalc.Solver.Tests.csproj
++++ b/PalCalc.Solver.Tests/PalCalc.Solver.Tests.csproj
+@@ -1,7 +1,7 @@
+ <Project Sdk="Microsoft.NET.Sdk">
+ 
+   <PropertyGroup>
+-    <TargetFramework>net9.0</TargetFramework>
++    <TargetFramework>net10.0</TargetFramework>
+     <LangVersion>latest</LangVersion>
+     <ImplicitUsings>enable</ImplicitUsings>
+     <Nullable>enable</Nullable>
+@@ -19,6 +19,10 @@
+ 
+   <ItemGroup>
+     <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
++    <Compile Include="../PalCalc.SaveReader/SaveFile/IncrementalSaveParts.cs" Link="IncrementalSaveParts.cs" />
++    <Compile Include="../PalCalc.UI/Meadow/RosterDelta.cs" Link="RosterDelta.cs" />
++    <Compile Include="../PalCalc.UI/Meadow/RefreshCore.cs" Link="RefreshCore.cs" />
++    <Compile Include="../PalCalc.UI/Meadow/DiskBudget.cs" Link="DiskBudget.cs" />
+   </ItemGroup>
+ 
+ </Project>

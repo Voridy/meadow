@@ -1,0 +1,67 @@
+diff --git a/PalCalc.Solver/Processing/Search/EffectivePropertiesKey.cs b/PalCalc.Solver/Processing/Search/EffectivePropertiesKey.cs
+index 6ae11bfdcc9658ee7ce2a31f25306a3f6f5384fa..6675f1787bbd3edffcbb0b67e97e6d92f775a630 100644
+--- a/PalCalc.Solver/Processing/Search/EffectivePropertiesKey.cs
++++ b/PalCalc.Solver/Processing/Search/EffectivePropertiesKey.cs
+@@ -8,10 +8,10 @@ internal readonly struct PassiveSetKey : IEquatable<PassiveSetKey>
+ {
+     private const int Capacity = 4;
+ 
+-    private readonly string passive0;
+-    private readonly string passive1;
+-    private readonly string passive2;
+-    private readonly string passive3;
++    private readonly int passive0;
++    private readonly int passive1;
++    private readonly int passive2;
++    private readonly int passive3;
+     private readonly int hashCode;
+ 
+     public PassiveSetKey(IReadOnlyList<PassiveSkill> passives)
+@@ -27,12 +27,12 @@ internal readonly struct PassiveSetKey : IEquatable<PassiveSetKey>
+         }
+ 
+         Count = (byte)passives.Count;
+-        passive0 = passives.Count > 0 ? passives[0].InternalName : null;
+-        passive1 = passives.Count > 1 ? passives[1].InternalName : null;
+-        passive2 = passives.Count > 2 ? passives[2].InternalName : null;
+-        passive3 = passives.Count > 3 ? passives[3].InternalName : null;
++        passive0 = passives.Count > 0 ? passives[0].SetCode : 0;
++        passive1 = passives.Count > 1 ? passives[1].SetCode : 0;
++        passive2 = passives.Count > 2 ? passives[2].SetCode : 0;
++        passive3 = passives.Count > 3 ? passives[3].SetCode : 0;
+ 
+-        // Sorting network for four values. Missing values are null and remain at
++        // Sorting network for four values. Missing values are zero and remain at
+         // the end. This avoids allocating a temporary collection in the hot path.
+         Sort(ref passive0, ref passive1);
+         Sort(ref passive2, ref passive3);
+@@ -55,10 +55,10 @@ internal readonly struct PassiveSetKey : IEquatable<PassiveSetKey>
+ 
+     public bool Equals(PassiveSetKey other) =>
+         Count == other.Count &&
+-        StringComparer.Ordinal.Equals(passive0, other.passive0) &&
+-        StringComparer.Ordinal.Equals(passive1, other.passive1) &&
+-        StringComparer.Ordinal.Equals(passive2, other.passive2) &&
+-        StringComparer.Ordinal.Equals(passive3, other.passive3);
++        passive0 == other.passive0 &&
++        passive1 == other.passive1 &&
++        passive2 == other.passive2 &&
++        passive3 == other.passive3;
+ 
+     public override bool Equals(object obj) =>
+         obj is PassiveSetKey other && Equals(other);
+@@ -71,11 +71,11 @@ internal readonly struct PassiveSetKey : IEquatable<PassiveSetKey>
+     public static bool operator !=(PassiveSetKey left, PassiveSetKey right) =>
+         !left.Equals(right);
+ 
+-    private static void Sort(ref string left, ref string right)
++    private static void Sort(ref int left, ref int right)
+     {
+         if (
+-            right != null &&
+-            (left == null || string.CompareOrdinal(left, right) > 0)
++            right != 0 &&
++            (left == 0 || left > right)
+         )
+         {
+             (left, right) = (right, left);

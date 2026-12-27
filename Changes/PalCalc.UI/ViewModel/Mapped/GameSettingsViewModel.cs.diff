@@ -1,0 +1,19 @@
+diff --git a/PalCalc.UI/ViewModel/Mapped/GameSettingsViewModel.cs b/PalCalc.UI/ViewModel/Mapped/GameSettingsViewModel.cs
+index 2335c8557f036ef4d06563bd0e05c9914b9a0634..84c428a13657e9e7b008583a64b2b289f2b7605c 100644
+--- a/PalCalc.UI/ViewModel/Mapped/GameSettingsViewModel.cs
++++ b/PalCalc.UI/ViewModel/Mapped/GameSettingsViewModel.cs
+@@ -1,4 +1,4 @@
+-﻿using CommunityToolkit.Mvvm.ComponentModel;
++using CommunityToolkit.Mvvm.ComponentModel;
+ using Newtonsoft.Json;
+ using PalCalc.Model;
+ using PalCalc.SaveReader;
+@@ -138,7 +138,7 @@ namespace PalCalc.UI.ViewModel.Mapped
+             if (Storage.DEBUG_DisableStorage) return;
+ 
+             var json = ToJson();
+-            File.WriteAllText(Storage.GameSettingsPath(forSave), json);
++            Meadow.DiskBudget.TrySave(Storage.GameSettingsPath(forSave), json);
+         }
+ 
+         public static GameSettingsViewModel Load(ISaveGame forSave)

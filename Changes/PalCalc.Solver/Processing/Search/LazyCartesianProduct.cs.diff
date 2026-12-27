@@ -1,0 +1,12 @@
+diff --git a/PalCalc.Solver/Processing/Search/LazyCartesianProduct.cs b/PalCalc.Solver/Processing/Search/LazyCartesianProduct.cs
+index 04d89dea1a84209c173c3a88f13c7cbd01344afd..080fe4e2646710e0af326cd5b95e9d371c8d477a 100644
+--- a/PalCalc.Solver/Processing/Search/LazyCartesianProduct.cs
++++ b/PalCalc.Solver/Processing/Search/LazyCartesianProduct.cs
+@@ -96,6 +96,7 @@ namespace PalCalc.Solver.Processing.Search
+             innerProducts = products.ToList();
+         }
+ 
++        internal IEnumerable<ILazyCartesianProduct<T>> Parts => innerProducts;
+         public long Count => innerProducts.Sum(p => p.Count);
+ 
+         public IEnumerable<IEnumerable<(T, T)>> Chunks(int chunkSize)

@@ -1,0 +1,25 @@
+diff --git a/PalCalc.Model.Tests/PalDBTests.cs b/PalCalc.Model.Tests/PalDBTests.cs
+index d645c174b7405ce602e2978e350ae3ed88d5f00b..0cf986eaaf9ac05c7466d1c6e71eecc7f6dc10ff 100644
+--- a/PalCalc.Model.Tests/PalDBTests.cs
++++ b/PalCalc.Model.Tests/PalDBTests.cs
+@@ -23,15 +23,16 @@ namespace PalCalc.Model.Tests
+         }
+ 
+         [TestMethod]
+-        public void AllPalsUniqueByEnglishName()
++        public void OnlyKnownVariantsShareAnEnglishName()
+         {
+             var groups = paldb.Pals
+                 .GroupBy(p => p.Name)
+                 .Where(g => g.Count() > 1)
+-                .Where(g => g.Key != "Gumoss") // (Pals known to have variants with the same exact name)
+-                .ToList();
++                .ToDictionary(g => g.Key, g => g.Select(p => p.InternalName).ToArray());
+ 
+-            Assert.IsEmpty(groups, $"Expected no duplicate pals by english name, found duplicates of {string.Join(", ", groups.Select(g => g.Key))}");
++            CollectionAssert.AreEquivalent(new[] { "Gumoss", "Chikipi" }, groups.Keys.ToArray());
++            CollectionAssert.AreEquivalent(new[] { "PlantSlime", "PlantSlime_Flower" }, groups["Gumoss"]);
++            CollectionAssert.AreEquivalent(new[] { "ChickenPal", "ChickenPal_Gold" }, groups["Chikipi"]);
+         }
+ 
+         [TestMethod]
