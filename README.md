@@ -2,7 +2,7 @@
 
 An unofficial revision of [Tyler Camp’s PalCalc](https://github.com/tylercamp/palcalc/tree/v1.23.2) for Windows. Meadow adds tools for planning a base, finding Pals in a save, comparing builds and tracking upgrades.
 
-**[Browse all 154 files](FILES.md)** · [Worker calculations](Source/PalCalc.UI/Meadow/WorkEngine.cs) · [Changes to existing PalCalc files](Changes/) · [Original review ZIP](Meadow-9.5-Source-Review.zip)
+**[Browse all 154 files](FILES.md)** · [Worker calculations](Source/PalCalc.UI/Meadow/WorkEngine.cs) · [Changes to existing PalCalc files](Changes/) · [Review ZIP](Meadow-9.5-Source-Review.zip)
 
 ## Where to start
 
@@ -23,7 +23,7 @@ The [model notes](Notices/Changes-9.5.txt) explain the assumptions. The [worker 
 
 The [file index](FILES.md) covers 104 additions and 50 modified files compared with [PalCalc v1.23.2](https://github.com/tylercamp/palcalc/tree/e83083f33d8cb03bcf23ccfc617a97f569af2883). The **Source** links show the resulting files. Each modified file also has a **Diff** link with added and removed lines.
 
-This repository is for code review. The original ZIP contains the combined patch. Building the complete application also requires the other upstream files, data inputs, generated Trust rates, images and Windows dependencies. The ZIP and this source view omit those resources.
+This repository is for code review. The review ZIP contains the combined patch. Building the complete application also requires the other upstream files, data inputs, generated Trust rates, images and Windows dependencies. The ZIP and this source view omit those resources.
 
 [Credits](CREDITS.txt) · [License terms](LICENSE.txt) · [Component notices](Notices/Libraries/INDEX.txt) · [Research references](REFERENCES.txt)
 

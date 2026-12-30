@@ -25,8 +25,7 @@ Japanese              yknn-888
 
 Meadow
 
-This is an independent community revision. Development, research,
-documentation and testing for this revision used OpenAI ChatGPT and Codex.
+This is an independent community revision.
 Meadow's changes include the planning interface, worker projections,
 roster and inventory views, offline reference tools and additional tests.
 No upstream maintainer, game publisher or data project is represented as
