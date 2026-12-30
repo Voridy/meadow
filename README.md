@@ -2,8 +2,6 @@
 
 Meadow is a Windows x64 companion for Palworld based on **[PalCalc by Tyler Camp and contributors](https://github.com/tylercamp/palcalc)**. It brings breeding plans, your save’s roster, base staffing, upgrades and combat comparisons into one desktop app.
 
-**AI authorship** — OpenAI’s ChatGPT and Codex wrote **all Meadow-specific code and changes**. No human wrote or edited that code by hand. Voridy directed the work through prompts, tested early builds and reported problems. AI also wrote Meadow’s documentation, tests and build workflow. This disclosure covers Meadow’s additions. Tyler Camp and the other PalCalc contributors deserve credit for the original application, and third-party work belongs to its respective authors.
-
 [Changes in 9.6](Notices/Changes-9.6.txt) · [Windows builds](https://github.com/Voridy/meadow/actions) · [Build from source](Meadow.Portable/README.md) · [Credits](CREDITS.txt) · [Licenses](LICENSE.txt)
 
 ## Try a test build

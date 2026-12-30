@@ -10,8 +10,6 @@ using System.Windows.Threading;
 
 namespace PalCalc.UI.View.Utils
 {
-    // (thanks again chatgpt)
-
     public class PopupToolTipTrigger : ContentControl
     {
         private Popup _popup;

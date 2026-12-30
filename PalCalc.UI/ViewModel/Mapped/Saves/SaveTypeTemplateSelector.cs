@@ -1,5 +1,4 @@
-﻿using ABI.Windows.AI.MachineLearning;
-using PalCalc.UI.ViewModel.SaveSelection;
+﻿using PalCalc.UI.ViewModel.SaveSelection;
 using System;
 using System.Collections.Generic;
 using System.Linq;

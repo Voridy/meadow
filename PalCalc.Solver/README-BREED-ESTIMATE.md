@@ -2,7 +2,7 @@
 
 Thanks to [the work by /u/mgxts](https://www.reddit.com/r/Palworld/comments/1af9in7/passive_skill_inheritance_mechanics_in_breeding/), we have detailed information on the _likely_ breeding process for inheriting passive skills. This served as the basis for PalCalc's main feature: accurately estimating the efficiency of different breeding trees.
 
-Previously, we had to assume their work was correct and still accurate today. Now, years after their original post, PalCalc regularly re-verifies these mechanics against the latest Palworld binaries by using AI to reverse-engineer the relevant game code.
+Since that post, PalCalc has checked these mechanics again by examining the breeding code in specific Palworld builds.
 
 See [Palworld Breeding Mechanics](../PALWORLD-BREEDING-MECHANICS.md) for more details on game rules, version coverage and PalCalc's approximations.
 

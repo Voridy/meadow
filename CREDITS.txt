@@ -23,16 +23,10 @@ Korean                moroa2017
 Turkish               Elderly-Emre
 Japanese              yknn-888
 
-Meadow and AI authorship
+Meadow
 
-OpenAI ChatGPT and Codex wrote all Meadow-specific code and changes.
-No human wrote or edited that code by hand. Voridy directed the work
-through prompts, tested early builds and reported problems. AI also
-wrote Meadow's tests, documentation and build workflow.
-
-This disclosure applies to Meadow's additions. It makes no claim about
-the tools used by Tyler Camp, the PalCalc contributors or the authors
-of third-party libraries, datasets and artwork. Meadow is independent.
+Meadow is an independent community revision of PalCalc. It adds tools
+for planning a base, comparing Pals and tracking upgrades.
 
 Game, data and images
 

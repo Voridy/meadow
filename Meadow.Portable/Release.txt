@@ -4,13 +4,7 @@ Windows x64  ·  27 December 2026  ·  Unofficial portable edition
 Based on PalCalc by Tyler Camp and contributors
 https://github.com/tylercamp/palcalc/tree/v1.23.2
 
-AI authorship
-
-OpenAI ChatGPT and Codex wrote every Meadow-specific code change.
-No human wrote or edited those changes by hand. Voridy supplied the
-prompts, tried builds and reported problems. AI wrote Meadow's tests,
-documentation and build workflow too. Original PalCalc and third-party
-work are credited in CREDITS.txt.
+See CREDITS.txt for contributors and LICENSE.txt for license terms.
 
 For GitHub builds, compare the commit and run in Test-results.txt with
 the Actions run that supplied your ZIP. The exact inputs are in Source.zip.

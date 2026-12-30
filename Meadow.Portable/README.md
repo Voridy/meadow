@@ -34,7 +34,7 @@ Zero indicates success. The package contains a source snapshot, a component inve
 
 ## GitHub
 
-The Windows workflow runs on a manual request, main pushes, matching tags and pull requests. It records the source commit in the build report, tests the actual archive and uploads the outputs as a workflow artifact. Compare the package digest printed on the run page to the downloaded ZIP. The workflow uses pinned action revisions. See the [AI authorship disclosure and upstream attribution](../README.md). It has read-only repository permissions and does not create releases or change visibility. Review all third-party terms before redistribution.
+The Windows workflow runs on a manual request, main pushes, matching tags and pull requests. It records the source commit in the build report, tests the actual archive and uploads the outputs as a workflow artifact. Compare the package digest printed on the run page to the downloaded ZIP. The workflow uses pinned action revisions. It has read-only repository permissions and does not create releases or change visibility. See [credits and acknowledgments](../CREDITS.txt). Review all third-party terms before redistribution.
 
 ## Further testing
 

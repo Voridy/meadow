@@ -8,7 +8,6 @@ using System.Windows.Threading;
 
 namespace PalCalc.UI.View.Utils
 {
-    // ty chatgpt
     public static class StackPanelExtensions
     {
         private static readonly ConditionalWeakTable<StackPanel, Action> stopTrackingItems = new();

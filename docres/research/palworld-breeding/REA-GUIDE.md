@@ -479,11 +479,10 @@ launch environment. Preserve resource-failure diagnostics and correct the REA
 launch environment before repeating an expensive import.
 
 Use the live `binary_session` diagnostics to check what the server actually
-received. Updating a different client's MCP registration, including a Codex
-registration when the active connection is launched by ChatGPT, does not prove
-that the active server received its environment block. After a restart still
-reports a missing setting, resolve that launch/configuration mismatch instead
-of repeating restarts or reinstalling healthy tools.
+received. Check the MCP registration in the client that launched the active
+server. Changing another client's registration won't update that server's
+environment. If a setting is still missing after a restart, check the launch
+configuration before restarting again or reinstalling tools.
 
 For an owned launcher, set the intended heap, analyzer profile and SDK/client
 deadlines explicitly before connecting. `update_analysis_settings` can raise

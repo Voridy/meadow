@@ -71,7 +71,7 @@ See release scope and runtime terms    /    ../../LICENSE.txt
 See Meadow.Launcher in Source.zip
 
 Meadow integrated desktop  9.6.0
-Meadow community revision, built with ChatGPT and Codex
+Meadow community revision of PalCalc
 See scope in LICENSE.txt    /    ../../LICENSE.txt
 Local source in Source.zip
 

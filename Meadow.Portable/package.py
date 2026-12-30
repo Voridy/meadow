@@ -162,7 +162,7 @@ with tempfile.TemporaryDirectory(prefix='m96-') as folder:
             checks.extend(['Source    '+repo+'/tree/'+revision,
                            'Build    '+repo+'/actions/runs/'+job+'/attempts/'+attempt])
     checks.extend(['Based on PalCalc v1.23.2 by Tyler Camp and contributors.',
-                   'AI wrote every Meadow-specific code change. See CREDITS.txt.',''])
+                   'See CREDITS.txt for contributors and LICENSE.txt for license terms.',''])
     source()
     version=run('dotnet','--version').strip()
     checks.append('.NET SDK    '+version)

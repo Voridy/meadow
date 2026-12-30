@@ -5,8 +5,6 @@ using System.Windows.Media.Imaging;
 
 namespace PalCalc.UI.View.Utils
 {
-    // (ty chatgpt)
-
     public class MapPanel : Panel
     {
         // Attached properties to indicate the position in the map's coordinate space

@@ -1472,7 +1472,6 @@ docres/research/palworld-breeding/assessments/1.0.5.102999/evidence.md
 docres/research/palworld-breeding/assessments/1.1.0.106683/assessment.md
 docres/research/palworld-breeding/assessments/1.1.0.106683/evidence.md
 docres/research/palworld-breeding/palworld-breeding-review/SKILL.md
-docres/research/palworld-breeding/palworld-breeding-review/agents/openai.yaml
 docres/research/palworld-breeding/palworld-breeding-review/references/review-notes.md
 docres/research/palworld-breeding/tools/pe_probe.py
 docres/research/palworld-breeding/tools/test_pe_probe.py

@@ -13,8 +13,6 @@ using Serilog;
 
 namespace PalCalc.UI.View.Utils
 {
-    // (ty chatgpt)
-
     public class InverseDoubleConverter : IValueConverter
     {
         public object Convert(object value, Type targetType, object parameter, CultureInfo culture)

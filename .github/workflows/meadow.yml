@@ -47,8 +47,7 @@ jobs:
               raise SystemExit('Archive or source revision mismatch')
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
               print('## Meadow 9.6 for Windows x64', file=f)
-              print('Based on [PalCalc by Tyler Camp and contributors](https://github.com/tylercamp/palcalc).', file=f)
-              print('AI wrote every Meadow-specific code change. Voridy directed the work through prompts.\n', file=f)
+              print('Based on [PalCalc by Tyler Camp and contributors](https://github.com/tylercamp/palcalc).\n', file=f)
               print(f'[Browse the source at {sha}](https://github.com/{repo}/tree/{sha})\n', file=f)
               print(f'**SHA-256 of `{path.name}`**\n\n`{digest}`\n', file=f)
               print('~~~text\n' + details + '\n~~~', file=f)

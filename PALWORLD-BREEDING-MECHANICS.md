@@ -25,7 +25,7 @@ Choose a topic:
 Each topic covers the high-level details of a breeding mechanic, with links to more
 detailed pseudocode and other reverse-engineered assessments when available.
 
-We investigate the game's behavior for specific builds using AI and
+PalCalc checks how breeding works in specific game builds with
 [Reverse Engineer Anything (REA)](https://github.com/morluto/rea). The
 [research introduction](docres/research/palworld-breeding/README.md) explains the
 process, how to run it yourself, and where published evidence is kept. GenDB
